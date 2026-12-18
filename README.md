@@ -2,9 +2,9 @@
 
 在 KiCad 中复现两处短路的定位、局部改线和复检，再用相同的输入比较几何规则、微调模型和中文项目经验表。
 
-[**哈基米解说 · 4 分 05 秒 · 三款千问 PCB 实测**](https://github.com/retrt11/pcb-route-lab/releases/download/v1.0.0/PCB-Route-Lab-Hajimi.mp4) · [制作脚本与字幕](media/final/) · [发布包](https://github.com/retrt11/pcb-route-lab/releases/tag/v1.0.0) · [安装与复现实验](docs/SETUP.md) · [提交自己的预测](benchmark/说明.md)
+[**曼波解说 · 4 分钟 · 三款千问 PCB 实测**](https://github.com/retrt11/pcb-route-lab/releases/download/v1.0.0/PCB-Route-Lab-Mambo.mp4) · [制作脚本与字幕](media/final/) · [发布包](https://github.com/retrt11/pcb-route-lab/releases/tag/v1.0.0) · [安装与复现实验](docs/SETUP.md) · [提交自己的预测](benchmark/说明.md)
 
-[![我把 AI 关了，线反而更短了？三款千问 PCB 实测](media/final/hajimi-cover.png)](https://github.com/retrt11/pcb-route-lab/releases/download/v1.0.0/PCB-Route-Lab-Hajimi.mp4)
+[![我把 AI 关了，线反而更短了？三款千问 PCB 实测](media/final/mambo-cover.png)](https://github.com/retrt11/pcb-route-lab/releases/download/v1.0.0/PCB-Route-Lab-Mambo.mp4)
 
 **PCB Route Lab** is a local KiCad repair tool and a reproducible benchmark for constrained routing and Chinese instruction following. Replay the published predictions with Python alone. KiCad 10 and two Python packages enable the rule-based demo. Running the Qwen4 model is optional.
 

@@ -1,4 +1,4 @@
-"""Original Qwen3 TTS female narration, dialogue editing, stereo foley, and subtitles."""
+"""Master the Mandarin Mambo voice, original score, foley and timed subtitles."""
 from pathlib import Path
 import numpy as np,json,math,sys,re,os,subprocess as sp
 from scipy.signal import butter,sosfilt,resample_poly
@@ -9,11 +9,8 @@ meter=pyln.Meter(R)
 def bpf(x,f,kind='highpass'):
     return sosfilt(butter(2,f,fs=R,btype=kind,output='sos'),x)
 def read(n):
-    use_alt={'cast','trap'}
-    key=n+'2' if n in use_alt and Path('takes/'+n+'2.wav').exists() else n
-    x,s=sf.read('takes/'+key+'.wav');assert s==R
-    if key!=n and (len(x)>9.98*R or len(x)<R*1.9):x,s=sf.read('takes/'+n+'.wav')
-    x=bpf(x,78)
+    x,s=sf.read('takes/'+n+'.wav');assert s==R
+    x=bpf(x,85)
     # Keep consonants and breaths, trim only dead air.
     e=np.sqrt(np.maximum(0,uniform_filter1d(x*x,240)))
     q=np.flatnonzero(e>np.percentile(e,96)*.024)
@@ -32,19 +29,10 @@ def read(n):
     edges=np.diff(np.r_[False,quiet,False].astype(int))
     mask=np.ones(len(x),bool)
     for a,b in zip(np.where(edges==1)[0],np.where(edges==-1)[0]):
-        if b-a>41:mask[(a+17)*240:(b-17)*240]=False
+        if b-a>36:mask[(a+15)*240:(b-15)*240]=False
     x=x[mask]
-    # Slightly relax the three fastest phrases; keep natural pitch.
-    rates={'all':.90,'raw':.86,'guarded':.86,'save':.90,'strict':.89,'reveal':.91,'memo':.94,'oops':.96,'fair':.90,'ask':.92,'punch':.94}
-    speed=rates.get(n,.935)
-    chars=sum(len(re.sub('[，。？！、 ]','',a)) for a in next(k for k in spec if k[0]==n)[1:])
-    speed=np.clip(max(speed,len(x)/R*4.08/chars/1.115),.875,1.14)
-    if n=='cast' and len(x)>R*10:speed=1.36
-    if n=='trap' and len(x)>R*9:speed=1.42
-    print('chosen',n,key,len(x)/R,flush=True)
-    if speed!=1:
-        cmd=[imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-f','f32le','-ar',str(R),'-ac','1','-i','pipe:0','-af','asetrate=26760,aresample=24000,atempo='+str(speed)+',apad=pad_dur=0.045','-f','f32le','pipe:1']
-        x=np.frombuffer(sp.run(cmd,input=x.astype('f4').tobytes(),capture_output=True,check=True).stdout,dtype='f4').astype(float)
+    # Leave the voice model's original pitch and speech rate intact.
+    x=np.pad(x,(0,620))
     x[:220]*=np.linspace(0,1,220);x[-550:]*=np.linspace(1,0,550)
     return x
 def split(x,phrases):
@@ -63,7 +51,7 @@ def stamp(t):
 spec=json.loads(Path('pieces.json').read_text(encoding='utf8'))
 gaps={'hook':.39,'open':.28,'short':.43,'check':.32,'choose':.43,'clear':.42,'why':.32,'rules':.28,'number':.48,'all':.28,'twist':.82,'shift':.38,'memo':.4,'card':.34,'ask':2.25,'cast':.24,'reveal':.43,'south':.59,'agree':.4,'trap':1.15,'oops':.45,'guard':.52,'score':.4,'raw':.69,'stops':.43,'flash':.24,'fail':.82,'rulesfirst':.28,'guarded':.59,'strict':.6,'fair':.43,'save':.38,'end':.51,'out':.72,'punch':1.88}
 wait=[gaps.get(k[0],.29) for k in spec]
-pairs=[('零点零八毫米','0.08 毫米'),('零点二毫米','0.20 毫米'),('零点八五毫米','0.85 毫米'),('五十二份','52 份'),('四十八份','48 份'),('一百四十四道','144 道'),('七十七道','77 道'),('九十八','98'),('一百二十二','122'),('九十六次','96 次'),('五十四次','54 次'),('十一份','11 份'),('一百二十三','123'),('一百三十二','132'),('一百三十九','139'),('一百三十六种','136 种'),('三十一种','31 种'),('十二次','12 次')]
+pairs=[('左边是二十七','左边是 27B'),('中间是闪电版','中间是 Flash-Next'),('右边是我微调过的三十五','右边是我微调过的 35B'),('中间的闪电版','中间的 Flash-Next'),('十一块','11 块'),('一百三十六种提问','136 种提问'),('两次，四次，和八次','2 次、4 次和 8 次'),('八根线','8 根线'),('零点零八毫米','0.08 毫米'),('零点二毫米','0.20 毫米'),('零点八五毫米','0.85 毫米'),('五十二份','52 份'),('四十八份','48 份'),('一百四十四道','144 道'),('七十七道','77 道'),('九十八','98'),('一百二十二','122'),('九十六次','96 次'),('五十四次','54 次'),('十一份','11 份'),('一百二十三','123'),('一百三十二','132'),('一百三十九','139'),('一百三十六种','136 种'),('三十一种','31 种'),('十二次','12 次')]
 alt={}
 for _,*ss in spec:
     for s in ss:
@@ -78,15 +66,14 @@ for i,(n,*ss) in enumerate(spec):
         sub=dict(s=alt.get(s,s).rstrip('。 ，'),t=round(start+cut[j]-.055,3),end=round(start+cut[j+1]+(.10 if j==len(ss)-1 else -.058),3))
         subs.append(sub);allsub.append(sub)
     t=start+len(x)/R+wait[i]
-    # Put the following scene on the same video frame grid for independent mastering.
-    if n=='guard':t=149.8397+round((t-149.8397)*25)/25
+
     L.append(dict(name=n,start=round(start-.10,4),end=round(t-.10,4),subs=subs,voice=round(start,4)))
     out.append((start,x));print(n,round(start,2),round(len(x)/R,2),[round(k,2) for k in cut])
     start=t
 L[0]['start']=0;L[-1]['end']=math.ceil(start*25)/25
 for a,b in zip(allsub,allsub[1:]):a['end']=min(a['end'],round(b['t']-.006,3))
 Path('edit.json').write_text(json.dumps(L,indent=1,ensure_ascii=False),encoding='utf8')
-Path('PCB-Route-Lab-Hajimi.zh-CN.srt').write_text('\n\n'.join(f"{k+1}\n{stamp(v['t'])} --> {stamp(v['end'])}\n{v['s']}" for k,v in enumerate(allsub))+'\n',encoding='utf8')
+Path('PCB-Route-Lab-Mambo.zh-CN.srt').write_text('\n\n'.join(f"{k+1}\n{stamp(v['t'])} --> {stamp(v['end'])}\n{v['s']}" for k,v in enumerate(allsub))+'\n',encoding='utf8')
 count=round(L[-1]['end']*R);vox=np.zeros(count);fx=np.zeros((count,2));bed=np.zeros_like(fx)
 for t,x in out:vox[round(t*R):round(t*R)+len(x)]+=x
 rng=np.random.default_rng(3512)
@@ -138,6 +125,4 @@ master*=10**((-15.8-meter.integrated_loudness(master))/20)
 peak=maximum_filter1d(np.max(np.abs(master),axis=1),size=1488)
 g=np.minimum(1,.826/(peak+1e-8));master*=uniform_filter1d(g,size=650)[:,None]
 sf.write('mix.wav',master,R,subtype='PCM_24');sf.write('voice.wav',vox,R,subtype='PCM_24')
-frames=vox[:count//960*960].reshape(-1,960)
-np.save('speech.npy',np.minimum(1,(np.mean(frames**2,axis=1)**.5/.098)**.78))
 print('length',count/R,'LUFS',meter.integrated_loudness(master),'peak',np.max(np.abs(master)),flush=True)

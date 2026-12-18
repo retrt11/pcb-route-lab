@@ -2,12 +2,12 @@
 from pathlib import Path
 import av,numpy as np,scipy.signal as sg,pyloudnorm as pyln,hashlib,json,re
 from PIL import Image
-P=Path('PCB-Route-Lab-Hajimi.mp4'); x=av.open(str(P))
+P=Path('PCB-Route-Lab-Mambo.mp4'); x=av.open(str(P))
 v=x.streams.video[0];a=x.streams.audio[0]
 assert (v.width,v.height,v.average_rate)==(1920,1080,25)
 assert v.codec_context.name=='h264' and a.codec_context.name=='aac'
 assert a.rate==48000
-v.thread_type='AUTO';v.codec_context.thread_count=5
+v.codec_context.thread_type='AUTO';v.codec_context.thread_count=5
 L=json.loads(Path('edit.json').read_text(encoding='utf8'))
 nsubs=sum(len(z['subs']) for z in L)
 cuts=[z['start']*.28+z['end']*.72 for z in L]
@@ -30,7 +30,7 @@ assert abs(len(u)/48000-cnt/25)<.06
 lu=pyln.Meter(48000).integrated_loudness(u)
 tp=max(float(abs(sg.resample_poly(u[k:k+96000],4,1,axis=0)).max()) for k in range(0,len(u),96000))
 assert -18<lu<-13 and tp<.98,(lu,tp)
-srt=Path('PCB-Route-Lab-Hajimi.zh-CN.srt').read_text(encoding='utf8')
+srt=Path('PCB-Route-Lab-Mambo.zh-CN.srt').read_text(encoding='utf8')
 stamps=re.findall(r'(\d\d):(\d\d):(\d\d),(\d\d\d)',srt)
 ts=[int(h)*3600+int(m)*60+int(s)+int(ms)/1000 for h,m,s,ms in stamps]
 assert len(ts)==2*nsubs and ts==sorted(ts) and ts[-1]<cnt/25

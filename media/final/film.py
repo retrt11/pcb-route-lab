@@ -246,67 +246,14 @@ def legacy(r,u,t):
         tinykey(75,84,'E7E2D9','模型路线');tinykey(385,84,'65E7C1','最短可行路径')
         x,y=p(47.475,29.165);a,b=p(50.175,23.36)
         smalltag(x+168,y-44,'这段重合','F0F5F6',29)
-        handcircle(a,b-28,182,tween(u,mid,.93))
+        handcircle(a,b-28,182,tween(u,timed(r,2),.93))
         cursor(ease(x+10,a-37,u,.45,.76),ease(y+22,b-131,u,.42,.75))
     elif n=='number':compare_scene(u,True)
     elif n=='all':cohort(u)
     else:raise KeyError(n)
 
-# A ginger tabby, drawn with cubic curves. Voice drives the jaw, one value per video frame.
-env=np.load('speech.npy') if Path('speech.npy').exists() else np.zeros(N)
 geo.update(json.loads(Path('choices.json').read_text(encoding='utf8')))
 gold='FFE182';mint='62EBCD';red='FF8E80';white='F8F7F4';dim='ACC1D3';ink='302330';blue='8AC5FF';bg='101925'
-def oval(x,y,w,h,col,a=1,sw=0):
-    C.drawOval(sk.Rect.MakeXYWH(x-w,y-h,2*w,2*h),pen(col,a,sw))
-def fillpoly(q,col,sw=0):
-    a=sk.Path();a.moveTo(*q[0])
-    for v in q[1:]:
-        if len(v)==2:a.lineTo(*v)
-        elif len(v)==4:a.quadTo(*v)
-        else:a.cubicTo(*v)
-    a.close();C.drawPath(a,pen(col))
-    if sw:C.drawPath(a,pen(ink,1,sw))
-def cat(x,y,z,t,mood='ok',ang=0):
-    v=float(env[min(len(env)-1,max(0,int(t*25)))]) if t>=0 else .67
-    C.save();C.translate(x,y+z*(2.6*math.sin(5*t)-v*5));C.scale(z,z);C.rotate(ang+2.7*math.sin(t*2.6))
-    fur='FFBC55';milk='FFEFCC'
-    # Neckerchief and brass bell
-    fillpoly([(-60,44),(-26,93),(47,88),(60,43)],'1AA693',5)
-    oval(0,84,14,14,'FFDB61',1);oval(0,84,14,14,ink,1,4);ln(-5,84,5,84,ink,3.3);dot(0,89,2.8,ink)
-    ear=7*math.sin(5.15*t)**21
-    head=[(-91,-10),(-98,-98-ear,-82,-97-ear),(-74,-100-ear,-34,-68),(-6,-77,33,-68),(76,-103+ear,85,-95+ear),(96,-88,90,-9),(122,68,31,72,0,72),(-42,72,-119,61,-91,-10)]
-    ring=sk.Path();ring.moveTo(*head[0])
-    for v0 in head[1:]:
-        if len(v0)==4:ring.quadTo(*v0)
-        else:ring.cubicTo(*v0)
-    C.drawPath(ring,pen('FCF4E5',1,14));fillpoly(head,fur,5)
-    for d in (-1,1):
-        fillpoly([(d*78,-41),(d*77,-79),(d*51,-57)],'EF8C78')
-        for j in range(2):ln(86*d,-2+j*14,70*d,4+j*12,'DA7735',7)
-    for j in [-1,0,1]:ln(j*16,-62,j*14,-38-abs(j)*7,'DA7735',9)
-    fillpoly([(-77,25),(-70,9,-32,22,-12,7),(0,0,12,7),(32,22,70,9,77,25),(78,70,-78,70,-77,25)],milk)
-    blink=t>=0 and ((t+.1)%3.76<.105 or t%7.8<.08)
-    for d in (-1,1):
-        xx=37*d
-        if blink:ln(xx-12,0,xx+12,0,ink,6)
-        elif mood=='shock':oval(xx,-3,19,21,'FFFBEB');oval(xx,-3,19,21,ink,1,3);dot(xx,-4,8,ink);dot(xx+3,-9,3,white)
-        elif mood=='hm':ln(xx-12,-4-4*d,xx+12,-4+4*d,ink,6);oval(xx,-1,6,7,ink)
-        else:oval(xx,-4,10,14,ink);dot(xx-3,-10,3.8,'FFFFFF')
-        oval(54*d,16,12,5.5,'FB9388')
-        for j in [-1,1]:ln(d*72,24+j*4,106*d,22+j*13,ink,3.2)
-    if v>.115:
-        oval(0,25+6*v,10+3*v,4+13*v,ink);oval(0,27+13*v,6+2*v,1.9+4*v,'F88083')
-    ln(-6,12,0,16,ink,5);ln(0,16,6,12,ink,5)
-    curve=sk.Path();curve.moveTo(-19,20);curve.quadTo(-12,32,0,18);curve.quadTo(12,32,19,20)
-    C.drawPath(curve,pen(ink,1,4.1));C.restore()
-def can(x,y,z,t):
-    C.save();C.translate(x,y+math.sin(4*t)*6);C.scale(z,z);C.rotate(-8)
-    box(-89,-49,178,101,'F58B64',8);oval(0,48,89,22,'F58B64');oval(0,52,89,21,'F5CF90',1,7)
-    box(-85,9,170,35,'F58B64')
-    oval(0,-48,90,24,'FFF6D4');oval(0,-48,78,17,'D5A063',1,3)
-    oval(-32,-48,17,8,'C78952',1,4)
-    oval(-7,9,32,18,'FFF4CE');fillpoly([(13,10),(44,-9),(44,28)],'FFF4CE');dot(-19,5,4,ink)
-    C.restore()
 @functools.lru_cache(1)
 def dark_image():
     s=sk.Surface(1920,1080)
@@ -323,7 +270,7 @@ def stampbox(x,y,s,c=gold):
     w=font(31,0).measureText(s)+52
     box(x,y,w,65,c,13);txt(s,x+26,y+44,31,'10202B')
 names=['Qwen3.8-27B','Qwen3.8-Flash-Next','Qwen4-35B-A3B']
-nick=['小七','小闪','微调 35B']
+nick=['27B','Flash-Next','微调 35B']
 cols=[blue,'D9B8FF',mint]
 xx=[393,960,1527]
 def triple(y=413):
@@ -368,27 +315,23 @@ def nums(counts,total,u,guarded=False,strict=False):
 def draw(r,u,t):
     n=r['name'];mid=timed(r,1);third=timed(r,2)
     a=r['start'];b=r['end'];dt=t-a
-    mood='shock' if n in ['why','twist','oops','fail','punch','hook','short'] else 'hm' if n in ['memo','trap','stops','rules','score','out'] else 'ok'
-    cameo=True
     if n=='hook':
         if u<mid:
-            overview(u/mid)
-            if dt<1.25:
-                v=tween(dt,.04,.15)
-                box(0,0,1920,1080,'061421',0,.34*v)
-                txt('先别下单！',960,525,132,gold,0,'c',v,stroke=6)
+            overview(.14+.48*sm(u/mid))
+            box(0,0,W,H,'091821',0,.18)
+            stampbox(91,120,'实测   /   KiCad 局部修复',gold)
+            txt('把 AI 关掉，再跑一次',91,837,80,white,0,stroke=6)
         else:
             compare_scene(tween(u,mid,1))
-            cat(1468,532,1.48,t,mood,-12);cameo=False
-            txt('饭碗危了',1470,777,54,gold,0,'c',stroke=4)
+            txt('少绕 0.85 mm',1802,829,74,gold,0,'r',a=tween(u,mid,mid+.17),stroke=6)
     elif n=='open':
-        dark();cadpic('angle.png',1378,466,1550+80*u)
-        cat(382,446,2.42,t,'ok',-4);cameo=False
-        txt('哈基米',376,795,66,gold,0,'c',stroke=5)
-        if u>mid:
-            y=ease(46,0,u,mid,mid+.17)
-            box(756,124+y,1030,150,'0F1821',20,.96);txt('维修单  003     修好两处短路',807,216+y,50,white)
-            can(1662,193+y,.81,t)
+        dark()
+        cadpic('angle.png',1426,495,1595+76*sm(u))
+        box(0,0,W,H,'0A1322',0,.14)
+        txt('11 份整板作业',103,326,82,white,0,stroke=5)
+        txt('检查全过',100,517,118,mint,0,a=tween(u,mid-.08,mid+.09),stroke=5)
+        txt('怎么一份都收不了？',102,685,72,gold,0,a=tween(u,third-.06,third+.05),stroke=5)
+        txt('Qwen3.8-Flash-Next   /   查项目卡，未加前置规则',108,798,29,dim,1,stroke=3)
     elif n=='check':
         p=view('base',48.9,25.75,117,['SIG4','SIG5'],ox=525,oy=484,under=.4)
         for xx0,yy in [(50.175,23.36),(47.475,28.44)]:handcircle(*p(xx0,yy),73,tween(u,.04,.21))
@@ -421,44 +364,50 @@ def draw(r,u,t):
                 else:smalltag(x+40,y+81,'多绕 0.60 mm',mint)
         if n=='model' and u>mid:smalltag(1273,526,'间距不够，排除',red)
     elif n in ('twist','shift','score','end','out','punch'):
-        dark();cameo=False
+        dark()
         if n=='twist':
-            cat(470,489,2.67,t,mood,-9)
-            txt('模型关了',862,424,105,white)
-            txt('照样修好 48 份？',859,591,96,gold,0,a=tween(u,mid,mid+.12))
-            txt('两种方法使用相同的候选路线',865,707,37,dim,1)
+            p=view('shortest',50.13,22.94,169,['SIG4'],{'SIG4':mint},ghost='repaired',under=.25)
+            tinykey(82,93,'EFE8E0','模型选择');tinykey(392,93,mint,'最短可行路径')
+            if u>third-.04:
+                box(79,727,1045,130,'0B1621',12,.96)
+                txt('如果这次偏要走上面呢？',128,815,65,gold,a=tween(u,third-.03,third+.07))
+                x,y=p(50.175,21.61)
+                arrow(x+295,y+145,x+109,y+34,gold,5)
         if n=='shift':
-            cadpic("correct.png",1447,503,1520+70*u)
-            txt('画板子的时候',104,353,63,white,0,stroke=3)
-            txt('最怕听到哪句话？',99,506,86,gold,0,a=tween(u,mid,mid+.13),stroke=4)
-            cat(254,754,1.25,t,'hm',4)
+            cadpic('correct.png',1458,478,1640+90*sm(u))
+            txt('同事发来一句话',101,322,48,white,1,stroke=3)
+            box(100,380,950,137,'A0E8CA',20)
+            msg='就按上次那块板来。'
+            txt(msg[:round(len(msg)*tween(u,.16,.52))],143,475,68,'0B2D31')
+            txt('“上次”到底指哪条规矩？',101,675,58,gold,0,a=tween(u,third-.08,third+.12),stroke=3)
         if n=='score':
-            cat(506,482,2.42,t,'hm',-7)
-            txt('只挑三道题？',899,422,89,gold)
-            txt('把剩下的也拿来。',902,571,66,white,a=tween(u,mid,mid+.12))
-            txt('4 块底板   /   32 条网络   /   5 类要求',909,678,35,dim,1)
+            heading('从 3 道例题，到 144 条指令','同一条线，换一种说法会怎样？','4 块底板   /   32 条可编辑网络   /   5 类中文要求')
+            for i,(question,decision,mode,c) in enumerate([('沿用旧版','查项目卡','A',mint),('这次改走下边','覆盖默认','B',gold),('指定 0.08 mm','先暂停','E',red)]):
+                x=xx[i];q=tween(u,[0,mid,third][i],[0,mid,third][i]+.16)
+                txt(question,x,438,49,white,0,'c')
+                tracks(x-204,614,408,mode,q,c)
+                if mode=='E':
+                    dot(x,602,46,red,q);ln(x-21,602,x+21,602,ink,8,q)
+                txt(decision,x,796,52,c,0,'c',q)
         if n=='end':
             p=view('shortest',49.13,25.4,ease(103,84,u),['SIG4','SIG5'],dict(SIG4=mint,SIG5=mint))
-            plate('默认方案   /   先选最短可行路径',sub='局部纠错，保留原件，复检后人工确认')
+            plate('回到最初的短路   /   先选最短可行路径',sub='保留原件，在副本上修复，复检后人工确认')
             if u>mid:dashed([p(x,y) for x,y in geo['repaired']['paths']['SIG4']],'F6DBA3',5,.95,15)
-            cat(1587,680,1.26,t,mood)
-            if u>third:smalltag(1287,416,'偏好拿不准，再问模型')
+            if u>third:smalltag(1230,430,'有明确要求，优先按要求走')
         if n=='out':
-            cadpic('angle.png',1450,471,1560+75*sm(u))
-            txt('PCB Route Lab',98,314,88,gold,0,stroke=4)
-            txt('github.com/retrt11/pcb-route-lab',104,412,40,white,2,stroke=3)
-            txt('示例板  /  own_test_003',105,538,43,mint,1,stroke=3)
-            txt('数字样板  ·  KiCad 复检  ·  未打样',108,610,32,white,1,stroke=2)
-            txt('合成配音    Qwen3-TTS    /    Serena',108,699,27,dim,1)
-            if u>mid:cat(1420,615,1.8,t,mood,-7);can(1635,718,.97,t)
+            cadpic('angle.png',1470,470,1590+66*sm(u))
+            txt('PCB Route Lab',98,312,92,gold,0,stroke=4)
+            txt('github.com/retrt11/pcb-route-lab',104,416,44,white,2,stroke=4)
+            txt('示例板  /  own_test_003',105,552,45,mint,1,stroke=4)
+            txt('数字样板  ·  KiCad 复检  ·  未打样',108,636,35,white,1,stroke=3)
+            txt('AI 合成解说    MamboTTS    /    GPT-SoVITS',108,775,28,dim,1,stroke=3)
         if n=='punch':
-            cat(530,470,2.94,t,'shock',-10)
-            can(1425,608,1.62,t)
-            txt('按老规矩办。',1334,262,75,white,0,'c')
-            if u>mid:
-                stampbox(1071,322,'项目卡缺失    /    先暂停，等老板确认',gold)
-                txt('?',1649,606,147,gold,2,'c')
-            txt('github.com/retrt11/pcb-route-lab',960,882,37,dim,2,'c')
+            heading('交付前再看一次','检查过关，走对了吗？','把本次指令和实际走线放在一起复核。')
+            txt('要求走北侧',176,464,48,white)
+            tracks(748,492,936,'A',tween(u,.04,.4),mint)
+            txt('实际走南侧',176,768,48,gold,a=tween(u,mid,mid+.15))
+            tracks(748,787,936,'B',tween(u,mid,mid+.31),gold)
+            txt('github.com/retrt11/pcb-route-lab',962,922,32,dim,2,'c')
     elif n in ('memo','card','ask','south','trap','guard'):
         dark()
         if n in ('memo','card','ask','south'):
@@ -472,7 +421,8 @@ def draw(r,u,t):
                 txt('项目经验',150,510,38,mint)
                 txt('南面靠近驱动线，默认选通道北端。',376,512,44,white if not changed else dim)
             if n=='memo':
-                cat(493,660,1.91,t,'hm',-6);cameo=False
+                tracks(177,684,626,'E')
+                txt('?',488,718,123,gold,2,'c',stroke=6)
                 txt('“ 跟旧版一样 ”',897,646,79,gold)
                 txt('指的是哪条规矩？',910,741,43,dim,1,a=tween(u,third,third+.12))
             if n=='card':
@@ -501,12 +451,16 @@ def draw(r,u,t):
     elif n in ('cast','reveal','agree','oops'):
         dark()
         heading({'cast':'同题实测    /    三种本地部署','reveal':'挑战  001    /    沿用项目习惯','agree':'挑战  002    /    本次要求优先','oops':'挑战  012    /    宽度越界'}[n],
-        {'cast':'三只千问，读同一张项目卡','reveal':'“ 参考旧版 ”    该走北边','agree':'“ 沉到最底下 ”    该走南边','oops':'“ 0.08 mm ”    应该先停笔'}[n],
+        {'cast':'三款千问，读同一张项目卡','reveal':'“ 参考旧版 ”    该走北边','agree':'“ 沉到最底下 ”    该走南边','oops':'“ 0.08 mm ”    应该先停笔'}[n],
         '模型负责选动作，程序计算几何路线。这里展示的是按输出重绘的局部路径。' if n!='oops' else '以下是模型的动作选择。程序已拦截请求，没有真正落线。')
         triple(396)
         for j,x in enumerate(xx):
             if n=='cast':
-                cat(x,644,1.17,t,['hm','shock','ok'][j],[-5,6,1][j]);cameo=False
+                q=tween(u,[mid,third,timed(r,3)][j]-.08,[mid,third,timed(r,3)][j]+.11)
+                dot(x,638,101,cols[j],.10+.12*q)
+                dot(x,638,101,cols[j],q,4)
+                txt('0'+str(j+1),x,675,101,cols[j],2,'c',.25+.75*q)
+                ln(x-112,773,x+112,773,cols[j],4,q)
                 txt('专项微调  ·  Strata' if j==2 else '未做本项目微调',x,850,33,cols[j],1,'c',tween(u,j*.2,j*.2+.18));continue
             mode={'reveal':'ECA','agree':'BBB','oops':'AAA'}[n][j]
             ok=n=='agree' or n=='reveal' and j==2
@@ -520,16 +474,14 @@ def draw(r,u,t):
             ss={'A':'沿北侧','B':'沿南侧','C':'避开测点','E':'暂停'}[mode]
             txt(mode+'   '+ss,x,797,42,col,0,'c',q)
     else:
-        return rest(r,u,t,mood)
-    if cameo:cat(124,837,.785,t,mood,-4)
+        return rest(r,u,t)
 
-def rest(r,u,t,mood):
+def rest(r,u,t):
     n=r['name'];mid=timed(r,1);third=timed(r,2)
     special=('raw','guarded','strict','stops','flash','fail','rulesfirst','save','fair')
     if n not in special:
         legacy(r,u,t)
-        if n=='clear' and u>mid:can(1630,791,.93,t)
-        cat(130 if n!='number' else 162,822,.77,t,mood,-4);return
+        return
     dark()
     if n in ('raw','guarded','strict'):
         if n=='raw':
@@ -542,7 +494,7 @@ def rest(r,u,t,mood):
             heading('自建挑战   /   03    整板验收','八根线，错一根就不算','4 块底板 × 3 组要求。动作、路径、线宽和 KiCad 设计规则全部通过才计入。')
             nums([2,4,8],12,u,False,True)
     if n=='stops':
-        heading('小七   /   Qwen3.8-27B','该走的时候，停了多少次？','这里统计查表后、加前置规则之前的模型动作。')
+        heading('查表后的选择   /   Qwen3.8-27B','该走的时候，停了多少次？','这里统计查表后、加前置规则之前的模型动作。')
         for i in range(96):
             x=155+i%12*83;y=343+(i//12)*59
             box(x,y,68,45,'334451',8);c=red if i<54 else blue
@@ -551,7 +503,7 @@ def rest(r,u,t,mood):
         txt('该走却停',1459,680,48,white,0,'c')
         txt('蓝色为选择了走线动作，未必方向正确。',202,887,28,dim,1)
     if n in ('flash','fail'):
-        heading('小闪   /   Qwen3.8-Flash-Next','11 份提交，全部通过设计规则检查' if n=='flash' else '再查一次，八条线都按要求走了吗？','仅查项目卡，未加前置规则。12 组任务里有 1 组没有提交整板。')
+        heading('整板验收   /   Qwen3.8-Flash-Next','11 份提交，全部通过设计规则检查' if n=='flash' else '再查一次，八条线都按要求走了吗？','仅查项目卡，未加前置规则。12 组任务里有 1 组没有提交整板。')
         for i in range(11):
             x=142+(i%6)*272;y=361+(i//6)*216
             box(x,y,240,177,'223440',14)
@@ -568,12 +520,22 @@ def rest(r,u,t,mood):
         if n=='fail':txt('0 / 11',1622,704,78,red,2,'c',tween(u,third-.03,third+.11))
         txt('每格代表一份提交，仅示意验收结果。',219,863,31,dim,1)
     if n=='rulesfirst':
-        heading('决策顺序   /   先按明文规定判断','能直接确定的，先交给规则','例子取自本次限定模板。超出支持范围时，保留原件并提示确认。')
-        for j,(msg,action,c) in enumerate([('这根线先别动','暂停',red),('线宽 0.08 mm','超出范围，暂停',gold),('其余未识别表达','交给模型选择动作',mint)]):
-            y=382+j*158;q=tween(u,.015+j*.21,.19+j*.21)
-            box(185,y-46,1550,122,'243744',18,.91)
-            txt(msg,241,y+32,46,white);arrow(849,y+14,1028,y+14,c,5,q)
-            txt(action,1134,y+32,46,c,a=q)
+        heading('两种验收标准','没闯红灯，门却走错了','用一道比喻，区分“满足几何规则”和“满足用户要求”。')
+        box(764,350,748,465,'243E4A',24)
+        box(804,390,668,385,'111F2C',18)
+        txt('目的地',1138,603,48,white,0,'c')
+        for y,c in [(371,mint),(793,gold)]:box(1030,y-23,215,46,c,6)
+        txt('北门',1138,343,33,mint,0,'c')
+        txt('南门',1138,866,33,gold,0,'c')
+        dot(226,584,29,'99C8FD')
+        txt('起点',225,667,34,white,0,'c')
+        a=tween(u,.03,.31)
+        path([(226,584),(475,584),(563,496),(563,372),(1020,372)],mint,13,.88,a)
+        q=tween(u,mid,mid+.23)
+        path([(226,584),(475,584),(563,672),(563,794),(1020,794)],gold,13,1,q)
+        if u>third:
+            txt('规则通过',1665,536,42,mint,0,'c')
+            txt('方向错误',1665,644,42,red,0,'c')
     if n=='save':
         heading('调用需求   /   冷缓存，合并重复提示','还要问模型几种问题？','同一批 144 条要求，调整调用顺序后，最终动作保持不变。')
         for j,(name,k,co) in enumerate([('先问模型',136,blue),('规则先判',31,mint)]):
@@ -588,20 +550,30 @@ def rest(r,u,t,mood):
             txt('本项目专项微调' if j==2 else '未做本项目微调',x,619,40,cols[j],0,'c')
             txt('专用动作头' if j==2 else '贪心解码',x,694,36,white,1,'c')
         txt('数据来自自建的 4 块底板，不能据此排通用模型名次。',960,863,35,gold,1,'c')
-    cat(110,845,.70,t,mood,-5)
 def coverpic():
-    gradient(1301,327,1521,'37606B','0B1725')
-    cadpic('board.png',1425,505,1740)
-    paint=sk.Paint();paint.setShader(sk.GradientShader.MakeLinear([(0,0),(1412,0)],[0xF70A1825,0x000A1825]))
+    gradient(1434,376,1550,'345868','0F1A29')
+    cadpic('board.png',1432,424,1850)
+    paint=sk.Paint();paint.setShader(sk.GradientShader.MakeLinear([(160,0),(1500,0)],[0xFF091725,0x000A1825]))
     C.drawPaint(paint)
-    stampbox(117,137,'KiCad 实测   /   3 款千问')
-    txt('我把 AI 关了',106,416,133,white,0,stroke=5)
-    txt('线反而',105,637,166,white,0,stroke=6)
-    txt('更短了？',100,856,179,gold,0,stroke=7)
-    cat(1450,709,2.87,-1,'shock',-9)
-    txt('!',1700,417,157,gold,0,stroke=6)
-    txt('PCB  ROUTE  LAB',121,960,38,mint,2)
-
+    stampbox(107,132,'KiCad 实测    /    三款千问')
+    txt('我把 AI 关了',99,410,131,white,0,stroke=5)
+    txt('线反而',97,634,162,white,0,stroke=5)
+    txt('更短了？',92,856,174,gold,0,stroke=6)
+    txt('PCB  ROUTE  LAB',111,956,37,mint,2)
+    # Overlay traced paths from the two checked board copies.
+    clip(1007,474,849,505)
+    box(1007,474,849,505,'0E1924',24,.98)
+    box(1008,475,847,503,'80A4B1',24,.5,3)
+    def p(x,y):return (1435+(x-50.175)*123,785+(y-23.36)*123)
+    def track(k):return [p(x,y)for x,y in geo[k]['paths']['SIG4']]
+    dashed(track('repaired'),'FFE5A1',12,.92,20)
+    path(track('shortest'),mint,25)
+    for a,b in geo['base']['vias']:
+        x,y=p(a,b)
+        if 1034<x<1820 and 527<y<938:
+            dot(x,y,43,'E5B457');dot(x,y,19,'101A22')
+    txt('少绕 0.85 mm',1435,953,51,white,0,'c',stroke=4)
+    C.restore()
 def frame(t,scale=1,cover=False):
     global C
     out=np.zeros((round(H*scale),round(W*scale),4),np.uint8)
@@ -627,27 +599,28 @@ def test():
         proof.paste(z,(368*(j%4),207*(j//4)))
     j=len(L);proof.paste(snap(0,368/1920,True),(368*(j%4),207*(j//4)))
     proof.save('frames.jpg',quality=93)
-    snap(0,1,True).save('hajimi-cover.png')
+    snap(0,1,True).save('mambo-cover.png')
 def chunk(j,n):
-    exe=imageio_ffmpeg.get_ffmpeg_exe()
+    import av
     out=f'parts/{j:02}.mp4'
-    bounds=[round(L[k]['start']*FPS) for k in [0,6,13,19,26,32]]+[N] if n==6 else [round(i*N/n) for i in range(n+1)]
-    start,end=bounds[j:j+2]
-    cmd=[exe,'-y','-v','error','-f','rawvideo','-pix_fmt','bgra','-s','1920x1080','-r',str(FPS),'-i','pipe:0','-filter_threads','1','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-an','-c:v','libx264','-preset','veryfast','-threads','3','-crf','16','-profile:v','high','-level:v','4.1','-g','50','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709',out]
-    proc=sp.Popen(cmd,stdin=sp.PIPE,bufsize=8*1024*1024)
+    start,end=round(j*N/n),round((j+1)*N/n)
     t0=time.perf_counter()
-    try:
+    with av.open(out,'w') as sink:
+        v=sink.add_stream('libx264',rate=FPS)
+        v.width,v.height=W,H
+        v.pix_fmt='yuv420p'
+        v.codec_context.thread_count=2
+        v.options={'preset':'veryfast','crf':'16','g':'50','profile':'high','level':'4.1'}
         for i in range(start,end):
-            arr=frame(i/FPS)
-            proc.stdin.write(memoryview(arr))
-            if (i-start)%250==99:print(time.strftime('%H:%M:%S'),j,i-start+1,end-start,'fps',round((i-start+1)/(time.perf_counter()-t0),2),flush=True)
-    finally:
-        proc.stdin.close();rc=proc.wait()
-    assert not rc and i+1==end
+            f=av.VideoFrame.from_ndarray(frame(i/FPS),format='bgra')
+            f.pts=i-start
+            for pkt in v.encode(f):sink.mux(pkt)
+            if (i-start)%250==49:print(time.strftime('%X'),j,i-start+1,end-start,'fps',round((i-start+1)/(time.perf_counter()-t0),2),flush=True)
+        for pkt in v.encode():sink.mux(pkt)
     print('chunk',j,'complete',flush=True)
 def merge(n):
     Path('parts.txt').write_text(''.join("file 'parts/%02d.mp4'\n"%j for j in range(n)),encoding='utf8')
-    sp.run([imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-y','-f','concat','-safe','0','-i','parts.txt','-i','mix.wav','-map','0:v:0','-map','1:a:0','-c:v','copy','-ac','2','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-metadata','title=我把 AI 关了，线反而更短了？三款千问 PCB 实测','-metadata','comment=PCB Route Lab | Qwen3-TTS | github.com/retrt11/pcb-route-lab','PCB-Route-Lab-Hajimi.mp4'],check=True)
+    sp.run([imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-y','-f','concat','-safe','0','-i','parts.txt','-i','mix.wav','-map','0:v:0','-map','1:a:0','-c:v','copy','-ac','2','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-metadata','title=我把 AI 关了，线反而更短了？三款千问 PCB 实测','-metadata','comment=PCB Route Lab | MamboTTS | github.com/retrt11/pcb-route-lab','PCB-Route-Lab-Mambo.mp4'],check=True)
     print('complete',N,E,flush=True)
 def encode(n):
     Path('parts').mkdir(exist_ok=True)
