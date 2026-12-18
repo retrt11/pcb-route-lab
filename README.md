@@ -63,6 +63,8 @@ Windows 用户也可以运行 `python -X utf8 src/desktop.py`，点击“载入�
 
 ![经验查表前后的实测结果](results/pcb_instruction.png)
 
+[下载逐题走线对照页](https://github.com/retrt11/pcb-route-lab/raw/refs/heads/main/reference/qwen38/逐题看走线.html)后用浏览器离线打开，可切换查表和规则，筛选误执行、误停或有分歧的结果。页面按归档动作重建两个选路区段的真实折点，纵向放大。从 [生成脚本](reference/qwen38/viewer.py) 所在目录运行脚本即可重建页面。
+
 **同一批中文要求，换两款本地部署。** [Qwen3.8-Flash-Next 与 27B 的配对实测](reference/qwen38/)中，读取相同项目备注后，两款模型分别答对 98/144 和 77/144。加入同一套冻结规则后升至 132/144 和 123/144。若要求整板上八路动作、路径、线宽和 KiCad 检查全部正确，分别完成 4/12 与 2/12。两种量化与引擎不同，结果仅适用于本次部署。可查看[分组图](reference/qwen38/comparison.png)、[逐题 CSV](reference/qwen38/paired.csv) 与关闭查表的对照。
 
 **固定八通道布线。** 自建 504 块板，每板 16 个窗口，共 8,064 个不同窗口。端点固定，模型给每个窗口选 A–D 行，程序拼接 45° 折线。Qwen4‑35B‑A3B 主干冻结，只更新末端混合器、归一化和 4 个输出词表行，共 4,210,688 个参数。验证损失第 13 轮最低，第 25 轮早停。

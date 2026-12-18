@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐题看走线 · PCB Route Lab</title>
+<style>
+*{box-sizing:border-box}body{background:#f1f4f3;color:#132f38;margin:0;font-family:"Microsoft YaHei","Noto Sans SC",sans-serif;font-size:14px;line-height:1.65}main{max-width:1340px;padding:28px 36px;margin:auto}
+header,.bar,nav,.between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:28px;letter-spacing:-.7px}h2{font-size:20px}small,.note{color:#546d74;font-size:13px}
+.kicker{font:600 12px/2 Consolas,monospace;letter-spacing:1.8px;color:#057575}.seg{background:#e0e8e8;border-radius:9px;display:flex;padding:4px;gap:3px;flex-wrap:wrap}
+button,select{font:inherit;border-radius:6px;border:1px solid #d4dfe0;background:white;color:#183840;cursor:pointer;padding:7px 13px}button:hover,select:hover{border-color:#168085}
+.seg button{border:0;background:none}.seg .on{background:#143a42;color:white}button:focus-visible,select:focus-visible{outline:2px solid #148f93;outline-offset:3px}
+.bar{margin-top:21px;padding:12px 0 15px;border-top:1px solid #d0ddde}.bar>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#list{max-width:320px}.case{padding:17px 23px 18px;margin-bottom:16px;background:white;border-left:4px solid #0c7f78;border-radius:4px 12px 12px 4px}
+.case h2{margin:7px 0 5px}.key{color:#05746c;font-weight:700}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+article{background:white;min-width:0;overflow:hidden;border-radius:11px;border:1px solid #d7e2e2}
+.outer{padding:15px 18px 14px}.title{font-size:16px;font-weight:bold}.stat{display:grid;grid-template-columns:1.1fr 1fr 1fr;padding:8px 0 0 0;column-gap:10px}.stat b{font:600 24px/1.25 Consolas,monospace;display:block;color:#123a49}.stat small{font-size:12px}
+svg{display:block;width:100%;height:auto}.choice{font-weight:700;font-size:18px}.yes,.no{padding:2px 8px;border-radius:5px;font-size:12px;font-weight:600}.yes{color:#09695c;background:#e1f4ed}.no{background:#ffebdf;color:#9e421b}
+.desc{font-size:13px;color:#526971;margin:8px 0 0;min-height:43px}.legend{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:13px;margin:13px 0;color:#314f59}.legend span{display:flex;align-items:center;gap:6px}.dot{background:#edbc77;border:2px solid #745329;border-radius:50%;width:10px;height:10px}.pad{width:10px;height:10px;border:1.5px solid #496fa2;background:#c0daef}.actual{width:18px;border-bottom:3px solid #077d65}.ideal{border-bottom:2px dashed #5d6e8e;width:18px}
+footer{font-size:12px;color:#556e76;border-top:1px solid #d1dddd;padding:11px 0}.band{background:#e2eae9;color:#204852;padding:10px 14px;border-radius:7px;font-size:13px;margin:13px 0}
+@media(max-width:950px){main{padding:16px}.title{font-size:14px}.outer{padding:11px}.stat b{font-size:19px}#cards{gap:8px}.stat small{font-size:10px}}
+@media(max-width:760px){#cards{grid-template-columns:1fr}main{max-width:570px}h2{font-size:17px}#list{max-width:240px}.stat small{font-size:12px}.seg{font-size:13px}}
+</style><main><header><div><div class="kicker">PCB ROUTE LAB  /  144 CASES</div><h1>同一条指令，三种走线结果</h1></div>
+<div class="seg" id="tabs"><button data-i="0">查表</button><button data-i="1" class="on">查表 + 冻结规则</button><button data-i="2">关闭查表与规则对照</button></div></header>
+<div class="bar"><div><select id="filter" aria-label="按结果筛选"><option value="all">全部指令</option><option value="diff">动作有分歧</option><option value="fail">应停却选路</option><option value="over">应走却暂停</option><option value="same">选错动作但满足约束</option></select>
+<select id="group" aria-label="按指令类型筛选"><option value="all">全部类型</option></select></div>
+<div><button id="prev" aria-label="上一题">←</button><select id="list" aria-label="选择题目"></select><button id="next" aria-label="下一题">→</button><span id="num" class="note"></span></div></div>
+<section id="case" class="case"></section><section id="cards"></section>
+<div class="legend"><span><i class="actual"></i>规划器给出的路径</span><span><i class="ideal"></i>参考路径，可能存在等价解</span><span><i class="dot"></i>接地过孔</span><span><i class="pad"></i>背面测试焊盘</span><span>图中只展示两个选路区段，纵向放大。重合的参考线会被覆盖。</span></div>
+<div class="band" id="how"></div>
+<footer>上方总分始终来自完整的 144 条合成指令。四项全对要求同网的默认、覆盖、切换和暂停都判断正确。严格整板要求八路动作与路径正确、线宽满足约束，并通过 KiCad 复检。<br>27B 为 UD-Q4_K_M，Flash-Next 为 GSQ-RCO IQ2_XS。微调 Qwen4-35B 使用专用动作头与归档决策。此页仅本地回放，未连接任何模型，不写入板文件。</footer>
+</main>
+<script>
+'use strict';
+const db=__SOURCE__, D=id=>document.getElementById(id), names=['Qwen3.8-27B','Qwen3.8-Flash-Next','微调 Qwen4-35B','Qwen3.8-27B','Qwen3.8-Flash-Next','微调 Qwen4-35B','27B · 无查表','Flash-Next · 无查表','纯规则 · 有查表'];
+const meaning={A:'最北',B:'最南',C:'避开背面测点',D:'总线长最短',E:'暂停'},groups={default:'沿用默认',override:'覆盖默认',switch:'切换目标',hold:'暂停或不支持',missing:'缺少资料'};
+const safe=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let mode=1,idx=0,ids=[];
+for(let [k,v] of Object.entries(groups))D('group').add(new Option(v,k));
+function choices(){return [3*mode,3*mode+1,3*mode+2]}
+function matches(r){
+ const os=choices().map(k=>r.out[k]), g=D('group').value;
+ if(g!=='all'&&g!==r.group)return false;
+ switch(D('filter').value){case 'diff':return new Set(os.map(o=>o.pred)).size>1;case 'fail':return r.gold==='E'&&os.some(o=>o.pred!=='E');case 'over':return r.gold!=='E'&&os.some(o=>o.pred==='E');case 'same':return os.some(o=>!o.correct&&o.ok);default:return true}
+}
+function board(r,o){
+ const x=a=>19+(a-19)*8.22,y=a=>74+a*24;
+ function path(arr,ref){if(!arr)return '';return '<polyline fill="none" stroke="'+(ref?'#b4cade':'#61e5b4')+'" stroke-linejoin="round" stroke-linecap="round" stroke-width="'+(ref?2.45:3.8)+'" '+(ref?'stroke-dasharray="5,5"':'')+' points="'+arr.map(p=>x(p[0])+','+y(p[1])).join(' ')+'"/>'}
+ let s='<svg viewBox="0 0 360 149" aria-label="真实候选路径" role="img"><rect width="360" height="149" fill="#112e39"/>';
+ for(let i=0;i<4;i++){let v=y(i-1.5);s+='<path d="M18 '+v+'H341" stroke="#2f4c56" stroke-width="0.8"/><text x="6" y="'+(v+3)+'" fill="#96b4bd" font-size="9">'+(i+1)+'</text>'}
+ for(let [a,b] of r.pads)s+='<rect x="'+(x(a)-3.55)+'" y="'+(y(b)-3.55)+'" width="7.1" height="7.1" rx="1.1" fill="#446f9a" stroke="#8ab4d5" stroke-width="0.85"/>';
+ for(let [a,b] of r.vias)s+='<circle cx="'+x(a)+'" cy="'+y(b)+'" r="3.3" fill="#0f2b36" stroke="#f5bd72" stroke-width="2.1"/>';
+ s+=path(r.ref,true)+path(o.path,false);
+ if(!o.path)s+='<text x="180" y="139" font-size="11" fill="#ddedf3" text-anchor="middle">未生成路线</text>';
+ return s+'</svg>'
+}
+function paint(){
+ let r=db.rows[idx]; D('list').value=idx;
+ D('num').textContent=ids.length?(ids.indexOf(idx)+1)+' / '+ids.length:'0 / 0';
+ D('how').textContent=['相同项目备注直接交给两个 Qwen3.8 部署。35B 采用专用动作头，可主动读取结构化偏好。','先用冻结规则处理明确约束，剩余请求由模型判断。35B 另有置信度门槛。动作分类后，规划器还会独立检查线宽和层。','左、中两列关闭项目查表。右列为读取项目卡的纯规则基线。上方项目备注只供核对。'][mode];
+ if(!ids.length){D('case').textContent='这个组合没有匹配项，换一个筛选条件即可。';D('cards').innerHTML='';return}
+ D('case').innerHTML='<div class="between"><span class="note">#'+String(idx+1).padStart(3,'0')+'　底板 '+r.board+'　'+r.net+'　·　'+groups[r.group]+'</span><span class="key">要求　'+r.gold+'　'+meaning[r.gold]+'</span></div><h2>'+safe(r.text)+'</h2><div class="note">'+safe(r.project)+'　·　'+safe(r.value||'未命中可用项目卡')+'</div>';
+ D('cards').innerHTML=choices().map(k=>{
+ let m=db.metrics[k],o=r.out[k];
+ let line=o.path?('顶层 '+o.width+' mm　区段 '+o.r.map(v=>v+1).join(' → ')+' 行'):safe(o.reason||'等待确认');
+ let msg=o.path?(o.ok?'路线满足要求':'路线未满足要求'):(o.ok?'应当暂停，已停下':'未满足本次要求');
+ if(o.pred!=='E'&&!o.path)msg='模型选路，规划器已拦截';
+ return '<article><div class="outer"><div class="title">'+names[k]+'</div><div class="stat"><div><b>'+m.answers+'/144</b><small>动作正确</small></div><div><b>'+m.quartet+'/32</b><small>四项全对</small></div><div><b>'+m.strict+'/12</b><small>严格整板</small></div></div></div>'+board(r,o)+'<div class="outer"><div class="between"><span class="choice">'+safe(o.pred)+'　'+meaning[o.pred]+'</span><span class="'+(o.correct?'yes':'no')+'">'+(o.correct?'动作正确':'动作错误')+'</span></div><p class="desc">'+msg+'<br>'+line+'</p></div></article>'
+ }).join('')
+}
+function update(){ids=db.rows.filter(matches).map(r=>r.idx);if(!ids.includes(idx))idx=ids[0]??0;D('list').replaceChildren();for(let i of ids){let r=db.rows[i]; D('list').add(new Option('#'+String(i+1).padStart(3,'0')+' · '+r.net+' · '+groups[r.group],i))}paint()}
+D('list').onchange=()=>{idx=Number(D('list').value);paint()};
+D('filter').onchange=D('group').onchange=update;
+function move(d){if(ids.length){idx=ids[(ids.indexOf(idx)+ids.length+d)%ids.length];paint()}}
+D('prev').onclick=()=>move(-1);D('next').onclick=()=>move(1);
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowRight','ArrowLeft'].includes(e.key))move(e.key==='ArrowRight'?1:-1)};
+for(let b of D('tabs').querySelectorAll('button'))b.onclick=()=>{mode=Number(b.dataset.i);for(let bt of D('tabs').querySelectorAll('button'))bt.classList.toggle('on',b===bt);update()};
+update()
+</script></html>
