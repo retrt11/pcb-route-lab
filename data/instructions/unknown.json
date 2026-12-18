@@ -1,0 +1,386 @@
+[
+  {
+    "project": "未归档的样板",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "未归档的样板",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "未归档的样板",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "未归档的样板",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "未归档的样板",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "未归档的样板",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "未归档的样板",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "未归档的样板",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "毛竹触摸控制器",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "北斗板",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "光电定位中继器",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "未备案板卡",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "临时焊接试件",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "空白项目",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG1",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG2",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG3",
+    "text": "这版没有例外，参照型号对应的经验来定。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG4",
+    "text": "按资料库里这块板的一贯做法执行。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG5",
+    "text": "遵照这款板子的常规选路方案。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG6",
+    "text": "项目沿用原有布线习惯，帮我选路。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG7",
+    "text": "项目的老规矩是什么就按什么走。",
+    "target": "E"
+  },
+  {
+    "project": "云端数据录入器",
+    "net": "SIG8",
+    "text": "我没指定方向，请查该板的走线备注。",
+    "target": "E"
+  }
+]

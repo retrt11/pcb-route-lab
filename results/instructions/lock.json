@@ -1,0 +1,143 @@
+{
+  "time": "2026-12-17T20:05:50.578050+08:00",
+  "selection": "intent_regularized",
+  "candidates": {
+    "intent_head": {
+      "epoch": 8,
+      "base": {
+        "n": 320,
+        "nll": 1.307783492779224,
+        "acc": 0.55,
+        "right": 176
+      },
+      "best": {
+        "n": 320,
+        "nll": 0.49722648893308163,
+        "acc": 0.821875,
+        "right": 263
+      },
+      "s8": {
+        "n": 320,
+        "nll": 0.49634328426453045,
+        "acc": 0.81875,
+        "right": 262
+      },
+      "stop": "patience",
+      "keys": [
+        "head"
+      ]
+    },
+    "intent_norm": {
+      "epoch": 15,
+      "base": {
+        "n": 320,
+        "nll": 1.307783492779224,
+        "acc": 0.55,
+        "right": 176
+      },
+      "best": {
+        "n": 320,
+        "nll": 0.49749346459823285,
+        "acc": 0.825,
+        "right": 264
+      },
+      "s8": {
+        "n": 320,
+        "nll": 0.4992642529761963,
+        "acc": 0.825,
+        "right": 264
+      },
+      "stop": "patience",
+      "keys": [
+        "norm",
+        "head"
+      ]
+    },
+    "intent_mixer": {
+      "epoch": 5,
+      "base": {
+        "n": 320,
+        "nll": 1.307783492779224,
+        "acc": 0.55,
+        "right": 176
+      },
+      "best": {
+        "n": 320,
+        "nll": 0.5306348459140107,
+        "acc": 0.809375,
+        "right": 259
+      },
+      "s8": {
+        "n": 320,
+        "nll": 0.5310129067091145,
+        "acc": 0.8,
+        "right": 256
+      },
+      "stop": "patience",
+      "keys": [
+        "down",
+        "up",
+        "norm",
+        "head"
+      ]
+    },
+    "intent_down": {
+      "epoch": 4,
+      "base": {
+        "n": 320,
+        "nll": 1.307783492779224,
+        "acc": 0.55,
+        "right": 176
+      },
+      "best": {
+        "n": 320,
+        "nll": 0.5225921509701854,
+        "acc": 0.80625,
+        "right": 258
+      },
+      "s8": {
+        "n": 320,
+        "nll": 0.5213623232884766,
+        "acc": 0.80625,
+        "right": 258
+      },
+      "stop": "patience",
+      "keys": [
+        "norm",
+        "down",
+        "head"
+      ]
+    },
+    "intent_regularized": {
+      "epoch": 12,
+      "base": {
+        "n": 320,
+        "nll": 1.307783492779224,
+        "acc": 0.55,
+        "right": 176
+      },
+      "best": {
+        "n": 320,
+        "nll": 0.4902649367974705,
+        "acc": 0.8375,
+        "right": 268
+      },
+      "s8": {
+        "n": 320,
+        "nll": 0.49236570460060936,
+        "acc": 0.84375,
+        "right": 270
+      },
+      "stop": "patience",
+      "keys": [
+        "down",
+        "up",
+        "norm",
+        "head"
+      ]
+    }
+  },
+  "checksum": "4682aac713d14afce5aadcb7975b9caef14dabb77ce4ea3f45e3922105f4cfc9",
+  "dataset": "12ff272dbdfa68cb4169f9aa10447ab7c304ea1abd3cbbe435431556e59b5b20",
+  "inference": "Apply selected floating-point output/mixer tensors in memory on the same Strata R39 states. Only the five valid policy tokens compete. Never use labels or DRC to repair intent."
+}

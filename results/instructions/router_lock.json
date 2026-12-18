@@ -1,0 +1,29 @@
+{
+  "time": "2026-12-17T20:20:55.981227+08:00",
+  "selected": "route_mixer",
+  "summary": {
+    "route_head": {
+      "best": {
+        "n": 320,
+        "nll": 0.08507584028238589,
+        "acc": 0.9625,
+        "right": 308
+      },
+      "epoch": 14,
+      "stop": "patience"
+    },
+    "route_mixer": {
+      "best": {
+        "n": 320,
+        "nll": 0.06953396018527923,
+        "acc": 0.971875,
+        "right": 311
+      },
+      "epoch": 16,
+      "stop": "patience"
+    }
+  },
+  "sha256": "a0f69ae1690f51480be74b2e8df08d7792769ef622282cf0ab881e89b4e17099",
+  "table": "88c57cec4dd025eb8fb6cba5e1d1205777b9e187064a275bc5a9a7cb742cf057",
+  "contract": "First 16 test boards inspected to diagnose default-action errors. Last 16 boards are the independent check for this revision. Reuse the original train/validation prompts. Six output codes, R means consult the project field. No feedback from DRC."
+}

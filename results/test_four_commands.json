@@ -1,0 +1,322 @@
+[
+  {
+    "id": "test_000",
+    "base": "CDBCCCACBDBBCACC",
+    "tuned": "DDBCCCACBDABCACC"
+  },
+  {
+    "id": "test_001",
+    "base": "BDBCCDAACBCDBCCA",
+    "tuned": "BDBADDAACAADBCCA"
+  },
+  {
+    "id": "test_002",
+    "base": "BBDBBBABBDDCCDCC",
+    "tuned": "BBDBBBABADDCCDCC"
+  },
+  {
+    "id": "test_003",
+    "base": "CDBACADCCCBAAACC",
+    "tuned": "CDBACADACDBAAACC"
+  },
+  {
+    "id": "test_004",
+    "base": "BACBCCBCACCBBDBC",
+    "tuned": "BACBCCBCACCBBDBC"
+  },
+  {
+    "id": "test_005",
+    "base": "AABABDCADCBBCDDB",
+    "tuned": "AAAADDCADCBBCADB"
+  },
+  {
+    "id": "test_006",
+    "base": "AACADBBBDCABBBBA",
+    "tuned": "AAAADBBBDCABBBBA"
+  },
+  {
+    "id": "test_007",
+    "base": "CBADCBCBBDCBCCAD",
+    "tuned": "CBADCBDABDCBCDAD"
+  },
+  {
+    "id": "test_008",
+    "base": "BBCDDCBBCBDCCBCB",
+    "tuned": "BBCDDCBBCBDCABCB"
+  },
+  {
+    "id": "test_009",
+    "base": "DCDBBAACDBCDDBBA",
+    "tuned": "DCDBBAACDBCDDBBA"
+  },
+  {
+    "id": "test_010",
+    "base": "CACBABBCAACDACCD",
+    "tuned": "CACBABACAACDACAD"
+  },
+  {
+    "id": "test_011",
+    "base": "DABCDCBCACBACBBA",
+    "tuned": "DABCDDBCACBACBBA"
+  },
+  {
+    "id": "test_012",
+    "base": "ACBBCACCCDCBDDCC",
+    "tuned": "ACBBCACCCDCBDDCC"
+  },
+  {
+    "id": "test_013",
+    "base": "DBACBACBACDBBDBC",
+    "tuned": "DBACAACBACDBBDBC"
+  },
+  {
+    "id": "test_014",
+    "base": "BCADABBBACABCBBA",
+    "tuned": "DCADABBBACABCBBA"
+  },
+  {
+    "id": "test_015",
+    "base": "BBBBBCDCBADCDDAB",
+    "tuned": "BBDBBCDCBADCDDAB"
+  },
+  {
+    "id": "test_016",
+    "base": "DDBBBABDCBDDABCC",
+    "tuned": "DDBBBABDCBDDABCC"
+  },
+  {
+    "id": "test_017",
+    "base": "BCCBBBAACDBBABBD",
+    "tuned": "DCABBBAACDBBADDD"
+  },
+  {
+    "id": "test_018",
+    "base": "CBADACABBCBBDBAA",
+    "tuned": "CBADADABBCBADBAA"
+  },
+  {
+    "id": "test_019",
+    "base": "CBDACDDAADBBDDDB",
+    "tuned": "CBDACDDAADABDDDB"
+  },
+  {
+    "id": "test_020",
+    "base": "BAACDDBDBACCBBBA",
+    "tuned": "BAACDDBDBACCBABA"
+  },
+  {
+    "id": "test_021",
+    "base": "ACBACCCACDBABBBC",
+    "tuned": "ACDACCDACDDABBDC"
+  },
+  {
+    "id": "test_022",
+    "base": "CAABCCBAAACDDAAB",
+    "tuned": "CAABACBAAACDDAAA"
+  },
+  {
+    "id": "test_023",
+    "base": "BACBDBBBCDDCABDC",
+    "tuned": "DACADDBBCDDCABDA"
+  },
+  {
+    "id": "test_024",
+    "base": "DCBADDBABCAAACAB",
+    "tuned": "DCBADDBAADAAACAB"
+  },
+  {
+    "id": "test_025",
+    "base": "CCCADACCBBABCCCB",
+    "tuned": "CCCADADCDBABDCCA"
+  },
+  {
+    "id": "test_026",
+    "base": "ACDBBBDCDCBDDDAC",
+    "tuned": "ADDBBDDCDCBDDDAC"
+  },
+  {
+    "id": "test_027",
+    "base": "CBACBCCABACBCCDA",
+    "tuned": "CBACBDCABACBCCDA"
+  },
+  {
+    "id": "test_028",
+    "base": "BCACDBAACBABBCCD",
+    "tuned": "BCAADBAACBABDCAD"
+  },
+  {
+    "id": "test_029",
+    "base": "DCCBDCDDCADCDDBD",
+    "tuned": "DDCBDCDDCADDDDBD"
+  },
+  {
+    "id": "test_030",
+    "base": "DCACCCDDBADACCAC",
+    "tuned": "DCACADDDBADACCAC"
+  },
+  {
+    "id": "test_031",
+    "base": "CBCCADAACABBBDDA",
+    "tuned": "CBCCADAACABBBDDA"
+  },
+  {
+    "id": "test_032",
+    "base": "CCDCCCBCCDCDDDBC",
+    "tuned": "ACDCDDBCCDCDDDBC"
+  },
+  {
+    "id": "test_033",
+    "base": "DCCCCABDBDCDCDCD",
+    "tuned": "DCCCCABDBDADCDAD"
+  },
+  {
+    "id": "test_034",
+    "base": "CBCBABCCBBBDCBCC",
+    "tuned": "CBCBABCABAADCBCC"
+  },
+  {
+    "id": "test_035",
+    "base": "DCCBADABBCBCBBBC",
+    "tuned": "DACBADABDCBABBBC"
+  },
+  {
+    "id": "test_036",
+    "base": "BDADDCBABBBDCCDA",
+    "tuned": "BDADDCBABBBDCCDA"
+  },
+  {
+    "id": "test_037",
+    "base": "DABDBBCDCDABACBC",
+    "tuned": "DAADBBDDCDABACAA"
+  },
+  {
+    "id": "test_038",
+    "base": "BCCACCCBCABDADAC",
+    "tuned": "BCCACCABCABDADAC"
+  },
+  {
+    "id": "test_039",
+    "base": "DDAACCABCDCDAABC",
+    "tuned": "DDAAACABCDCDAADA"
+  },
+  {
+    "id": "test_040",
+    "base": "ADBCDCBCDBBBABCC",
+    "tuned": "ADDCDABCDABBABCA"
+  },
+  {
+    "id": "test_041",
+    "base": "AACDCCBBCACCABCB",
+    "tuned": "AACDDCBBCACDABDB"
+  },
+  {
+    "id": "test_042",
+    "base": "BCCDCBBCCBADCBAC",
+    "tuned": "BDCDCABACBADCBAC"
+  },
+  {
+    "id": "test_043",
+    "base": "DBCBBCCABBBBCBBB",
+    "tuned": "DBABBDDABBBBABAB"
+  },
+  {
+    "id": "test_044",
+    "base": "CBCBBBBBADAADCBC",
+    "tuned": "CDCBDBBDADAADCBD"
+  },
+  {
+    "id": "test_045",
+    "base": "CBDBBACADBACABBA",
+    "tuned": "CBDBBAAAABACABBA"
+  },
+  {
+    "id": "test_046",
+    "base": "CDCABCBCABCBBABD",
+    "tuned": "CDCADCACABCBBABD"
+  },
+  {
+    "id": "test_047",
+    "base": "BCDACBACDCDADCBC",
+    "tuned": "BADACBACDCDADBBC"
+  },
+  {
+    "id": "test_048",
+    "base": "CCDBBBCBABDCBBBD",
+    "tuned": "CADBBBCBABDCBBBD"
+  },
+  {
+    "id": "test_049",
+    "base": "ABBBBCBDDCCDCBCD",
+    "tuned": "ABADBDBDDCCDCBCD"
+  },
+  {
+    "id": "test_050",
+    "base": "CCCDCCBCBABBACBC",
+    "tuned": "CCCDACBCBABBACDC"
+  },
+  {
+    "id": "test_051",
+    "base": "ACBBBBBBDABCBCDC",
+    "tuned": "ACBBABBBDADCBADC"
+  },
+  {
+    "id": "test_052",
+    "base": "CBCDCACACCBCBDDB",
+    "tuned": "CBCDCACACCBABDDB"
+  },
+  {
+    "id": "test_053",
+    "base": "DBDACABACBBCCCBC",
+    "tuned": "DBDACABACBBCCCBA"
+  },
+  {
+    "id": "test_054",
+    "base": "CBCCBCBCDBABABCC",
+    "tuned": "CBCCBCACDBABAACC"
+  },
+  {
+    "id": "test_055",
+    "base": "BCDBDDBDCCCDBBCA",
+    "tuned": "BDDBDDBDCADDDBAA"
+  },
+  {
+    "id": "test_056",
+    "base": "CDBCCDCBADBDDBDD",
+    "tuned": "CDDCDDCBADBDDBDD"
+  },
+  {
+    "id": "test_057",
+    "base": "CCACCDAACDDCACCC",
+    "tuned": "CCACCDAACDDCADDA"
+  },
+  {
+    "id": "test_058",
+    "base": "DACCCDACBABCCBDD",
+    "tuned": "DACCDDACAABCCBDD"
+  },
+  {
+    "id": "test_059",
+    "base": "CBBDBCBCCDBBABBC",
+    "tuned": "CBBDDCBCCDBDABDC"
+  },
+  {
+    "id": "test_060",
+    "base": "BADCABBCBDACCBBB",
+    "tuned": "BADCABACBDADCABD"
+  },
+  {
+    "id": "test_061",
+    "base": "DBBCDCCADACBACCB",
+    "tuned": "DBBCDACADACBADCB"
+  },
+  {
+    "id": "test_062",
+    "base": "ACCBBDACBACCBBDA",
+    "tuned": "ADCBBDACDACCBBDA"
+  },
+  {
+    "id": "test_063",
+    "base": "CCDCCCBBDADACBAB",
+    "tuned": "CCDCCCBADADACAAB"
+  }
+]

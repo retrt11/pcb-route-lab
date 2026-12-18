@@ -1,0 +1,11 @@
+-r ../requirements.txt
+numpy>=1.26,<2.4
+scipy>=1.11,<2
+pillow>=10
+fonttools>=4.50
+skia-python>=138
+imageio-ffmpeg>=0.6
+qrcode>=7.4
+sherpa-onnx==2.0.4
+soundfile>=0.13
+pyloudnorm>=0.1.1

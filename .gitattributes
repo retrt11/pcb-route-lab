@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# Preserve locked inputs, binary CAD examples and archived evidence across platforms.
+*.json -text diff
+*.jsonl -text diff
+*.kicad_pcb -text diff
+*.kicad_pro -text diff
+*.kicad_dru -text diff
+*.png binary
+*.zip binary
+*.safetensors binary

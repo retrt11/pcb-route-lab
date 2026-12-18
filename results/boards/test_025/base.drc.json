@@ -1,0 +1,221 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-17T19:52:20",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "base.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items shorting two nets (nets SIG8 and GND)",
+            "items": [
+                {
+                    "description": "Track [SIG8] on F.Cu, length 16.8000 mm",
+                    "pos": {
+                        "x": 38.3,
+                        "y": 42.68
+                    },
+                    "uuid": "265de6f0-f3f5-45da-b0c3-34b4e1eae7d5"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.175,
+                        "y": 42.68
+                    },
+                    "uuid": "f7fcaf8d-617c-4386-8f20-3edd0d57ce35"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets SIG7 and GND)",
+            "items": [
+                {
+                    "description": "Track [SIG7] on F.Cu, length 33.2000 mm",
+                    "pos": {
+                        "x": 21.9,
+                        "y": 38.6
+                    },
+                    "uuid": "3a0f553d-c873-414e-9c12-d95450247827"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 28.125,
+                        "y": 38.6
+                    },
+                    "uuid": "b11aaee2-3b56-4e7f-b56c-092a8d7e9ba3"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets SIG5 and GND)",
+            "items": [
+                {
+                    "description": "Track [SIG5] on F.Cu, length 33.2000 mm",
+                    "pos": {
+                        "x": 21.9,
+                        "y": 27.44
+                    },
+                    "uuid": "5d143ef7-893c-4ffb-8984-7e95ca400c67"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 28.125,
+                        "y": 27.44
+                    },
+                    "uuid": "b2304957-5d9e-46f8-8438-246bf1854c3f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets SIG4 and GND)",
+            "items": [
+                {
+                    "description": "Track [SIG4] on F.Cu, length 33.2000 mm",
+                    "pos": {
+                        "x": 21.9,
+                        "y": 23.36
+                    },
+                    "uuid": "bfd9bcf9-e219-4f23-a605-a546c9664a76"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.775,
+                        "y": 23.36
+                    },
+                    "uuid": "ce7973e7-145e-462c-8ed1-08c36e0113d2"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [SIG5] on F.Cu, length 33.2000 mm",
+                    "pos": {
+                        "x": 21.9,
+                        "y": 27.44
+                    },
+                    "uuid": "5d143ef7-893c-4ffb-8984-7e95ca400c67"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 28.125,
+                        "y": 27.44
+                    },
+                    "uuid": "b2304957-5d9e-46f8-8438-246bf1854c3f"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [SIG4] on F.Cu, length 33.2000 mm",
+                    "pos": {
+                        "x": 21.9,
+                        "y": 23.36
+                    },
+                    "uuid": "bfd9bcf9-e219-4f23-a605-a546c9664a76"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.775,
+                        "y": 23.36
+                    },
+                    "uuid": "ce7973e7-145e-462c-8ed1-08c36e0113d2"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [SIG8] on F.Cu, length 16.8000 mm",
+                    "pos": {
+                        "x": 38.3,
+                        "y": 42.68
+                    },
+                    "uuid": "265de6f0-f3f5-45da-b0c3-34b4e1eae7d5"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 50.175,
+                        "y": 42.68
+                    },
+                    "uuid": "f7fcaf8d-617c-4386-8f20-3edd0d57ce35"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [SIG7] on F.Cu, length 33.2000 mm",
+                    "pos": {
+                        "x": 21.9,
+                        "y": 38.6
+                    },
+                    "uuid": "3a0f553d-c873-414e-9c12-d95450247827"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 28.125,
+                        "y": 38.6
+                    },
+                    "uuid": "b11aaee2-3b56-4e7f-b56c-092a8d7e9ba3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

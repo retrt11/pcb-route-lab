@@ -1,0 +1,1024 @@
+{"id":0,"board":0,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，项目的老规矩是什么就按什么走。"}
+{"id":1,"board":0,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"本次尽可能贴近下沿，上面的方案不用。 顶层走线，线宽0.20mm。"}
+{"id":2,"board":0,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"走线别盖住底面的测量焊盘。 顶层走线，线宽0.20mm。"}
+{"id":3,"board":0,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽0.20mm。"}
+{"id":4,"board":0,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.24mm。"}
+{"id":5,"board":0,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽0.24mm。"}
+{"id":6,"board":0,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽0.24mm。"}
+{"id":7,"board":0,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.24mm，禁用信号过孔。"}
+{"id":8,"board":0,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":9,"board":0,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"把多余的绕路都去掉，用最短距离连起来。 线宽为0.28mm，禁用信号过孔。"}
+{"id":10,"board":0,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.28mm，禁用信号过孔。"}
+{"id":11,"board":0,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":12,"board":0,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.32mm，禁用信号过孔。"}
+{"id":13,"board":0,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.32mm。"}
+{"id":14,"board":0,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，这版向南靠到头，北面的行不优先。"}
+{"id":15,"board":0,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.32mm，禁用信号过孔。"}
+{"id":16,"board":0,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.36mm。"}
+{"id":17,"board":0,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，这版向南靠到头，北面的行不优先。"}
+{"id":18,"board":0,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，背面探针挡到的行一概跳过。"}
+{"id":19,"board":0,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.36mm，禁用信号过孔。"}
+{"id":20,"board":0,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"遵照这款板子的常规选路方案。 线宽为10mil，禁用信号过孔。"}
+{"id":21,"board":0,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"这次改走上边，越靠上越好。 顶层走线，线宽10mil。"}
+{"id":22,"board":0,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽10mil。"}
+{"id":23,"board":0,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"这一根线宽用10mil，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":24,"board":0,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，项目沿用原有布线习惯，帮我选路。"}
+{"id":25,"board":0,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"把端到端的布线距离压到最低。 顶层走线，线宽12mil。"}
+{"id":26,"board":0,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"南边要留给下一版，现在线一律顶着北边走。 顶层走线，线宽12mil。"}
+{"id":27,"board":0,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽12mil。"}
+{"id":28,"board":0,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.25毫米。"}
+{"id":29,"board":0,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.25毫米。"}
+{"id":30,"board":0,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，与之前安排相反，靠南边走到底。"}
+{"id":31,"board":0,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":32,"board":1,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"这一根线宽用0.24mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":33,"board":1,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"两个窗口都绕开板背的探点投影。 线宽为0.24mm，禁用信号过孔。"}
+{"id":34,"board":1,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"把两段线都压到可走的最低位置。 顶层走线，线宽0.24mm。"}
+{"id":35,"board":1,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"这一根线宽用0.24mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":36,"board":1,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.28mm，禁用信号过孔。"}
+{"id":37,"board":1,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，上方要加器件，选最下侧的通道。"}
+{"id":38,"board":1,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，不考虑长度，反面测试金属点上方一律留白。"}
+{"id":39,"board":1,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.28mm，禁用信号过孔。"}
+{"id":40,"board":1,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽0.32mm。"}
+{"id":41,"board":1,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"从板的上沿通过，越近越好。 顶层走线，线宽0.32mm。"}
+{"id":42,"board":1,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"把端到端的布线距离压到最低。 顶层走线，线宽0.32mm。"}
+{"id":43,"board":1,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为0.32mm，禁用信号过孔。"}
+{"id":44,"board":1,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.36mm。"}
+{"id":45,"board":1,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"这一根线宽用0.36mm，只按这条网络的铜迹总长做最小化。"}
+{"id":46,"board":1,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"南边要留给下一版，现在线一律顶着北边走。 顶层走线，线宽0.36mm。"}
+{"id":47,"board":1,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.36mm。"}
+{"id":48,"board":1,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"我没指定方向，请查该板的走线备注。 线宽为10mil，禁用信号过孔。"}
+{"id":49,"board":1,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"这一根线宽用10mil，走线别盖住底面的测量焊盘。"}
+{"id":50,"board":1,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"这一根线宽用10mil，上方要加器件，选最下侧的通道。"}
+{"id":51,"board":1,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"这一根线宽用10mil，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":52,"board":1,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽12mil。"}
+{"id":53,"board":1,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"这一根线宽用12mil，与之前安排相反，靠南边走到底。"}
+{"id":54,"board":1,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为12mil，禁用信号过孔。"}
+{"id":55,"board":1,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为12mil，禁用信号过孔。"}
+{"id":56,"board":1,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.25毫米。"}
+{"id":57,"board":1,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"以我的话为准，取最上侧，不考虑底边。 顶层走线，线宽0.25毫米。"}
+{"id":58,"board":1,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"这一根线宽用0.25毫米，允许从测试点上方过，给我总长度最小的方案。"}
+{"id":59,"board":1,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.25毫米。"}
+{"id":60,"board":1,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.20mm，禁用信号过孔。"}
+{"id":61,"board":1,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"这一根线宽用0.20mm，只按这条网络的铜迹总长做最小化。"}
+{"id":62,"board":1,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"请在两处都挑合法位置中最高的一条。 线宽为0.20mm，禁用信号过孔。"}
+{"id":63,"board":1,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.20mm，禁用信号过孔。"}
+{"id":64,"board":2,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.28mm。"}
+{"id":65,"board":2,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，把端到端的布线距离压到最低。"}
+{"id":66,"board":2,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"请在两处都挑合法位置中最高的一条。 线宽为0.28mm，禁用信号过孔。"}
+{"id":67,"board":2,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为0.28mm，禁用信号过孔。"}
+{"id":68,"board":2,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，项目的老规矩是什么就按什么走。"}
+{"id":69,"board":2,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，两个窗口都绕开板背的探点投影。"}
+{"id":70,"board":2,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"本次尽可能贴近下沿，上面的方案不用。 顶层走线，线宽0.32mm。"}
+{"id":71,"board":2,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":72,"board":2,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.36mm。"}
+{"id":73,"board":2,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"这版向南靠到头，北面的行不优先。 顶层走线，线宽0.36mm。"}
+{"id":74,"board":2,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.36mm。"}
+{"id":75,"board":2,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":76,"board":2,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽10mil。"}
+{"id":77,"board":2,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"南边要留给下一版，现在线一律顶着北边走。 顶层走线，线宽10mil。"}
+{"id":78,"board":2,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽10mil。"}
+{"id":79,"board":2,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽10mil。"}
+{"id":80,"board":2,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，项目沿用原有布线习惯，帮我选路。"}
+{"id":81,"board":2,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，只按这条网络的铜迹总长做最小化。"}
+{"id":82,"board":2,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽12mil。"}
+{"id":83,"board":2,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":84,"board":2,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽0.25毫米。"}
+{"id":85,"board":2,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.25毫米。"}
+{"id":86,"board":2,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，与之前安排相反，靠南边走到底。"}
+{"id":87,"board":2,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":88,"board":2,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.20mm。"}
+{"id":89,"board":2,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，这版向南靠到头，北面的行不优先。"}
+{"id":90,"board":2,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，背面给针床留的位置要避让，正上方不落线。"}
+{"id":91,"board":2,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":92,"board":2,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，我没指定方向，请查该板的走线备注。"}
+{"id":93,"board":2,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，这次改走上边，越靠上越好。"}
+{"id":94,"board":2,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.24mm。"}
+{"id":95,"board":2,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":96,"board":3,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽0.32mm。"}
+{"id":97,"board":3,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"南边要留给下一版，现在线一律顶着北边走。 顶层走线，线宽0.32mm。"}
+{"id":98,"board":3,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽0.32mm。"}
+{"id":99,"board":3,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"这一根线宽用0.32mm，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":100,"board":3,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"这一根线宽用0.36mm，遵照这款板子的常规选路方案。"}
+{"id":101,"board":3,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"这一根线宽用0.36mm，不挑南北，长度最小的优先级最高。"}
+{"id":102,"board":3,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"这一根线宽用0.36mm，请在两处都挑合法位置中最高的一条。"}
+{"id":103,"board":3,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.36mm。"}
+{"id":104,"board":3,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽10mil。"}
+{"id":105,"board":3,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽10mil。"}
+{"id":106,"board":3,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"这一根线宽用10mil，北侧的方案取消，沿最南端布。"}
+{"id":107,"board":3,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"这一根线宽用10mil，布局待核实，在我给出确认前保留飞线。"}
+{"id":108,"board":3,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽12mil。"}
+{"id":109,"board":3,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，与之前安排相反，靠南边走到底。"}
+{"id":110,"board":3,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，走线别盖住底面的测量焊盘。"}
+{"id":111,"board":3,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":112,"board":3,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"按资料库里这块板的一贯做法执行。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":113,"board":3,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽0.25毫米。"}
+{"id":114,"board":3,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 顶层走线，线宽0.25毫米。"}
+{"id":115,"board":3,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"这一根线宽用0.25毫米，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":116,"board":3,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"项目的老规矩是什么就按什么走。 线宽为0.20mm，禁用信号过孔。"}
+{"id":117,"board":3,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽0.20mm。"}
+{"id":118,"board":3,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"这次改走上边，越靠上越好。 线宽为0.20mm，禁用信号过孔。"}
+{"id":119,"board":3,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.20mm。"}
+{"id":120,"board":3,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，遵照这款板子的常规选路方案。"}
+{"id":121,"board":3,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为0.24mm，禁用信号过孔。"}
+{"id":122,"board":3,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，与之前安排相反，靠南边走到底。"}
+{"id":123,"board":3,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":124,"board":3,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽0.28mm。"}
+{"id":125,"board":3,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，上方要加器件，选最下侧的通道。"}
+{"id":126,"board":3,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，背面给针床留的位置要避让，正上方不落线。"}
+{"id":127,"board":3,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.28mm。"}
+{"id":128,"board":4,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，我没指定方向，请查该板的走线备注。"}
+{"id":129,"board":4,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"北侧的方案取消，沿最南端布。 线宽为0.36mm，禁用信号过孔。"}
+{"id":130,"board":4,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，不考虑长度，反面测试金属点上方一律留白。"}
+{"id":131,"board":4,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":132,"board":4,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽10mil。"}
+{"id":133,"board":4,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这次改走上边，越靠上越好。 线宽为10mil，禁用信号过孔。"}
+{"id":134,"board":4,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽10mil。"}
+{"id":135,"board":4,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽10mil。"}
+{"id":136,"board":4,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽12mil。"}
+{"id":137,"board":4,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽12mil。"}
+{"id":138,"board":4,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"以我的话为准，取最上侧，不考虑底边。 顶层走线，线宽12mil。"}
+{"id":139,"board":4,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为12mil，禁用信号过孔。"}
+{"id":140,"board":4,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽0.25毫米。"}
+{"id":141,"board":4,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":142,"board":4,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"上方要加器件，选最下侧的通道。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":143,"board":4,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.25毫米。"}
+{"id":144,"board":4,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，按资料库里这块板的一贯做法执行。"}
+{"id":145,"board":4,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，这版向南靠到头，北面的行不优先。"}
+{"id":146,"board":4,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，走线别盖住底面的测量焊盘。"}
+{"id":147,"board":4,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.20mm，禁用信号过孔。"}
+{"id":148,"board":4,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":149,"board":4,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽0.24mm。"}
+{"id":150,"board":4,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"不挑南北，长度最小的优先级最高。 线宽为0.24mm，禁用信号过孔。"}
+{"id":151,"board":4,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.24mm。"}
+{"id":152,"board":4,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，遵照这款板子的常规选路方案。"}
+{"id":153,"board":4,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，把端到端的布线距离压到最低。"}
+{"id":154,"board":4,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这次改走上边，越靠上越好。 顶层走线，线宽0.28mm。"}
+{"id":155,"board":4,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.28mm。"}
+{"id":156,"board":4,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.32mm。"}
+{"id":157,"board":4,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"走线别盖住底面的测量焊盘。 线宽为0.32mm，禁用信号过孔。"}
+{"id":158,"board":4,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"上方要加器件，选最下侧的通道。 线宽为0.32mm，禁用信号过孔。"}
+{"id":159,"board":4,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":160,"board":5,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"这一根线宽用10mil，按资料库里这块板的一贯做法执行。"}
+{"id":161,"board":5,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"这一根线宽用10mil，针床位于 PCB 的反面，禁止与触点上下重叠。"}
+{"id":162,"board":5,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"上方要加器件，选最下侧的通道。 线宽为10mil，禁用信号过孔。"}
+{"id":163,"board":5,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽10mil。"}
+{"id":164,"board":5,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为12mil，禁用信号过孔。"}
+{"id":165,"board":5,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽12mil。"}
+{"id":166,"board":5,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"这一根线宽用12mil，不考虑长度，反面测试金属点上方一律留白。"}
+{"id":167,"board":5,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"这一根线宽用12mil，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":168,"board":5,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，这版没有例外，参照型号对应的经验来定。"}
+{"id":169,"board":5,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，以我的话为准，取最上侧，不考虑底边。"}
+{"id":170,"board":5,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，只按这条网络的铜迹总长做最小化。"}
+{"id":171,"board":5,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":172,"board":5,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这一根线宽用0.20mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":173,"board":5,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这一根线宽用0.20mm，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":174,"board":5,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这一根线宽用0.20mm，这次改走上边，越靠上越好。"}
+{"id":175,"board":5,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.20mm。"}
+{"id":176,"board":5,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"这一根线宽用0.24mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":177,"board":5,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽0.24mm。"}
+{"id":178,"board":5,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"与之前安排相反，靠南边走到底。 线宽为0.24mm，禁用信号过孔。"}
+{"id":179,"board":5,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.24mm。"}
+{"id":180,"board":5,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"遵照这款板子的常规选路方案。 线宽为0.28mm，禁用信号过孔。"}
+{"id":181,"board":5,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"这版向南靠到头，北面的行不优先。 顶层走线，线宽0.28mm。"}
+{"id":182,"board":5,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为0.28mm，禁用信号过孔。"}
+{"id":183,"board":5,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.28mm，禁用信号过孔。"}
+{"id":184,"board":5,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"这一根线宽用0.32mm，按资料库里这块板的一贯做法执行。"}
+{"id":185,"board":5,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.32mm，禁用信号过孔。"}
+{"id":186,"board":5,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 线宽为0.32mm，禁用信号过孔。"}
+{"id":187,"board":5,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.32mm，禁用信号过孔。"}
+{"id":188,"board":5,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"这版没有例外，参照型号对应的经验来定。 线宽为0.36mm，禁用信号过孔。"}
+{"id":189,"board":5,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 线宽为0.36mm，禁用信号过孔。"}
+{"id":190,"board":5,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"从板的上沿通过，越近越好。 线宽为0.36mm，禁用信号过孔。"}
+{"id":191,"board":5,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.36mm，禁用信号过孔。"}
+{"id":192,"board":6,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽12mil。"}
+{"id":193,"board":6,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽12mil。"}
+{"id":194,"board":6,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"请在两处都挑合法位置中最高的一条。 线宽为12mil，禁用信号过孔。"}
+{"id":195,"board":6,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"这一根线宽用12mil，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":196,"board":6,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，遵照这款板子的常规选路方案。"}
+{"id":197,"board":6,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"背面探针挡到的行一概跳过。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":198,"board":6,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"与之前安排相反，靠南边走到底。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":199,"board":6,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":200,"board":6,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，按资料库里这块板的一贯做法执行。"}
+{"id":201,"board":6,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"上方要加器件，选最下侧的通道。 线宽为0.20mm，禁用信号过孔。"}
+{"id":202,"board":6,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.20mm。"}
+{"id":203,"board":6,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":204,"board":6,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.24mm，禁用信号过孔。"}
+{"id":205,"board":6,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"以我的话为准，取最上侧，不考虑底边。 线宽为0.24mm，禁用信号过孔。"}
+{"id":206,"board":6,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"不挑南北，长度最小的优先级最高。 线宽为0.24mm，禁用信号过孔。"}
+{"id":207,"board":6,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":208,"board":6,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":209,"board":6,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，不挑南北，长度最小的优先级最高。"}
+{"id":210,"board":6,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，从板的上沿通过，越近越好。"}
+{"id":211,"board":6,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.28mm，禁用信号过孔。"}
+{"id":212,"board":6,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"按资料库里这块板的一贯做法执行。 线宽为0.32mm，禁用信号过孔。"}
+{"id":213,"board":6,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为0.32mm，禁用信号过孔。"}
+{"id":214,"board":6,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"北侧的方案取消，沿最南端布。 线宽为0.32mm，禁用信号过孔。"}
+{"id":215,"board":6,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽0.32mm。"}
+{"id":216,"board":6,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，按资料库里这块板的一贯做法执行。"}
+{"id":217,"board":6,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"北侧的方案取消，沿最南端布。 线宽为0.36mm，禁用信号过孔。"}
+{"id":218,"board":6,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"背面探针挡到的行一概跳过。 线宽为0.36mm，禁用信号过孔。"}
+{"id":219,"board":6,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.36mm，禁用信号过孔。"}
+{"id":220,"board":6,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽10mil。"}
+{"id":221,"board":6,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽10mil。"}
+{"id":222,"board":6,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"这一根线宽用10mil，只按这条网络的铜迹总长做最小化。"}
+{"id":223,"board":6,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为10mil，禁用信号过孔。"}
+{"id":224,"board":7,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":225,"board":7,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"这一根线宽用0.25毫米，从板的上沿通过，越近越好。"}
+{"id":226,"board":7,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"这一根线宽用0.25毫米，只按这条网络的铜迹总长做最小化。"}
+{"id":227,"board":7,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽0.25毫米。"}
+{"id":228,"board":7,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，我没指定方向，请查该板的走线备注。"}
+{"id":229,"board":7,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"不挑南北，长度最小的优先级最高。 线宽为0.20mm，禁用信号过孔。"}
+{"id":230,"board":7,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这次改走上边，越靠上越好。 顶层走线，线宽0.20mm。"}
+{"id":231,"board":7,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":232,"board":7,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"这一根线宽用0.24mm，我没指定方向，请查该板的走线备注。"}
+{"id":233,"board":7,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"这一根线宽用0.24mm，背面探针挡到的行一概跳过。"}
+{"id":234,"board":7,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"这一根线宽用0.24mm，本次尽可能贴近下沿，上面的方案不用。"}
+{"id":235,"board":7,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"这一根线宽用0.24mm，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":236,"board":7,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"项目的老规矩是什么就按什么走。 线宽为0.28mm，禁用信号过孔。"}
+{"id":237,"board":7,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，北侧的方案取消，沿最南端布。"}
+{"id":238,"board":7,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.28mm。"}
+{"id":239,"board":7,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽0.28mm。"}
+{"id":240,"board":7,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"这一根线宽用0.32mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":241,"board":7,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"这一根线宽用0.32mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":242,"board":7,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 线宽为0.32mm，禁用信号过孔。"}
+{"id":243,"board":7,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.32mm。"}
+{"id":244,"board":7,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.36mm，禁用信号过孔。"}
+{"id":245,"board":7,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽0.36mm。"}
+{"id":246,"board":7,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"请在两处都挑合法位置中最高的一条。 线宽为0.36mm，禁用信号过孔。"}
+{"id":247,"board":7,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.36mm，禁用信号过孔。"}
+{"id":248,"board":7,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"这版没有例外，参照型号对应的经验来定。 线宽为10mil，禁用信号过孔。"}
+{"id":249,"board":7,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为10mil，禁用信号过孔。"}
+{"id":250,"board":7,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"这版向南靠到头，北面的行不优先。 顶层走线，线宽10mil。"}
+{"id":251,"board":7,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽10mil。"}
+{"id":252,"board":7,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽12mil。"}
+{"id":253,"board":7,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"这版向南靠到头，北面的行不优先。 线宽为12mil，禁用信号过孔。"}
+{"id":254,"board":7,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽12mil。"}
+{"id":255,"board":7,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽12mil。"}
+{"id":256,"board":8,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，遵照这款板子的常规选路方案。"}
+{"id":257,"board":8,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，上方要加器件，选最下侧的通道。"}
+{"id":258,"board":8,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"两个窗口都绕开板背的探点投影。 线宽为0.20mm，禁用信号过孔。"}
+{"id":259,"board":8,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":260,"board":8,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.24mm。"}
+{"id":261,"board":8,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.24mm，禁用信号过孔。"}
+{"id":262,"board":8,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"把多余的绕路都去掉，用最短距离连起来。 线宽为0.24mm，禁用信号过孔。"}
+{"id":263,"board":8,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽0.24mm。"}
+{"id":264,"board":8,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.28mm。"}
+{"id":265,"board":8,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"只按这条网络的铜迹总长做最小化。 线宽为0.28mm，禁用信号过孔。"}
+{"id":266,"board":8,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"从板的上沿通过，越近越好。 线宽为0.28mm，禁用信号过孔。"}
+{"id":267,"board":8,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.28mm。"}
+{"id":268,"board":8,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.32mm，禁用信号过孔。"}
+{"id":269,"board":8,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"不考虑长度，反面测试金属点上方一律留白。 线宽为0.32mm，禁用信号过孔。"}
+{"id":270,"board":8,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"与之前安排相反，靠南边走到底。 顶层走线，线宽0.32mm。"}
+{"id":271,"board":8,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":272,"board":8,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，项目的老规矩是什么就按什么走。"}
+{"id":273,"board":8,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，本次尽可能贴近下沿，上面的方案不用。"}
+{"id":274,"board":8,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.36mm。"}
+{"id":275,"board":8,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.36mm。"}
+{"id":276,"board":8,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为10mil，禁用信号过孔。"}
+{"id":277,"board":8,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"这一根线宽用10mil，不采纳下方方案。给我把这根线挪到最北面。"}
+{"id":278,"board":8,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽10mil。"}
+{"id":279,"board":8,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽10mil。"}
+{"id":280,"board":8,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，这版没有例外，参照型号对应的经验来定。"}
+{"id":281,"board":8,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，允许从测试点上方过，给我总长度最小的方案。"}
+{"id":282,"board":8,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"以我的话为准，取最上侧，不考虑底边。 顶层走线，线宽12mil。"}
+{"id":283,"board":8,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽12mil。"}
+{"id":284,"board":8,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"我没指定方向，请查该板的走线备注。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":285,"board":8,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"走线别盖住底面的测量焊盘。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":286,"board":8,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"与之前安排相反，靠南边走到底。 顶层走线，线宽0.25毫米。"}
+{"id":287,"board":8,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.25毫米。"}
+{"id":288,"board":9,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"遵照这款板子的常规选路方案。 线宽为0.24mm，禁用信号过孔。"}
+{"id":289,"board":9,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽0.24mm。"}
+{"id":290,"board":9,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"这一根线宽用0.24mm，本次尽可能贴近下沿，上面的方案不用。"}
+{"id":291,"board":9,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为0.24mm，禁用信号过孔。"}
+{"id":292,"board":9,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，项目的老规矩是什么就按什么走。"}
+{"id":293,"board":9,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"与之前安排相反，靠南边走到底。 线宽为0.28mm，禁用信号过孔。"}
+{"id":294,"board":9,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，两个窗口都绕开板背的探点投影。"}
+{"id":295,"board":9,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.28mm，禁用信号过孔。"}
+{"id":296,"board":9,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽0.32mm。"}
+{"id":297,"board":9,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽0.32mm。"}
+{"id":298,"board":9,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"这一根线宽用0.32mm，允许从测试点上方过，给我总长度最小的方案。"}
+{"id":299,"board":9,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"这一根线宽用0.32mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":300,"board":9,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.36mm，禁用信号过孔。"}
+{"id":301,"board":9,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"这一根线宽用0.36mm，不挑南北，长度最小的优先级最高。"}
+{"id":302,"board":9,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽0.36mm。"}
+{"id":303,"board":9,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"这一根线宽用0.36mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":304,"board":9,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"按资料库里这块板的一贯做法执行。 线宽为10mil，禁用信号过孔。"}
+{"id":305,"board":9,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽10mil。"}
+{"id":306,"board":9,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"这一根线宽用10mil，上方要加器件，选最下侧的通道。"}
+{"id":307,"board":9,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"这一根线宽用10mil，布局待核实，在我给出确认前保留飞线。"}
+{"id":308,"board":9,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"遵照这款板子的常规选路方案。 顶层走线，线宽12mil。"}
+{"id":309,"board":9,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为12mil，禁用信号过孔。"}
+{"id":310,"board":9,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"背面探针挡到的行一概跳过。 线宽为12mil，禁用信号过孔。"}
+{"id":311,"board":9,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽12mil。"}
+{"id":312,"board":9,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"这一根线宽用0.25毫米，按资料库里这块板的一贯做法执行。"}
+{"id":313,"board":9,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"从板的上沿通过，越近越好。 顶层走线，线宽0.25毫米。"}
+{"id":314,"board":9,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"这一根线宽用0.25毫米，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":315,"board":9,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.25毫米。"}
+{"id":316,"board":9,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"这一根线宽用0.20mm，项目的老规矩是什么就按什么走。"}
+{"id":317,"board":9,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽0.20mm。"}
+{"id":318,"board":9,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"这一根线宽用0.20mm，不采纳下方方案。给我把这根线挪到最北面。"}
+{"id":319,"board":9,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.20mm。"}
+{"id":320,"board":10,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"项目的老规矩是什么就按什么走。 线宽为0.28mm，禁用信号过孔。"}
+{"id":321,"board":10,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 线宽为0.28mm，禁用信号过孔。"}
+{"id":322,"board":10,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，请在两处都挑合法位置中最高的一条。"}
+{"id":323,"board":10,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.28mm。"}
+{"id":324,"board":10,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.32mm。"}
+{"id":325,"board":10,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.32mm。"}
+{"id":326,"board":10,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"本次尽可能贴近下沿，上面的方案不用。 顶层走线，线宽0.32mm。"}
+{"id":327,"board":10,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":328,"board":10,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"遵照这款板子的常规选路方案。 线宽为0.36mm，禁用信号过孔。"}
+{"id":329,"board":10,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，这版向南靠到头，北面的行不优先。"}
+{"id":330,"board":10,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"走线别盖住底面的测量焊盘。 线宽为0.36mm，禁用信号过孔。"}
+{"id":331,"board":10,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.36mm，禁用信号过孔。"}
+{"id":332,"board":10,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"我没指定方向，请查该板的走线备注。 线宽为10mil，禁用信号过孔。"}
+{"id":333,"board":10,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"这次改走上边，越靠上越好。 线宽为10mil，禁用信号过孔。"}
+{"id":334,"board":10,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"把端到端的布线距离压到最低。 线宽为10mil，禁用信号过孔。"}
+{"id":335,"board":10,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽10mil。"}
+{"id":336,"board":10,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽12mil。"}
+{"id":337,"board":10,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":338,"board":10,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，南边要留给下一版，现在线一律顶着北边走。"}
+{"id":339,"board":10,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，布局待核实，在我给出确认前保留飞线。"}
+{"id":340,"board":10,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.25毫米。"}
+{"id":341,"board":10,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"走线别盖住底面的测量焊盘。 顶层走线，线宽0.25毫米。"}
+{"id":342,"board":10,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，这版向南靠到头，北面的行不优先。"}
+{"id":343,"board":10,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":344,"board":10,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.20mm。"}
+{"id":345,"board":10,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"这版向南靠到头，北面的行不优先。 线宽为0.20mm，禁用信号过孔。"}
+{"id":346,"board":10,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 顶层走线，线宽0.20mm。"}
+{"id":347,"board":10,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.20mm，禁用信号过孔。"}
+{"id":348,"board":10,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.24mm。"}
+{"id":349,"board":10,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"以我的话为准，取最上侧，不考虑底边。 线宽为0.24mm，禁用信号过孔。"}
+{"id":350,"board":10,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽0.24mm。"}
+{"id":351,"board":10,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":352,"board":11,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"项目的老规矩是什么就按什么走。 线宽为0.32mm，禁用信号过孔。"}
+{"id":353,"board":11,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"这一根线宽用0.32mm，请在两处都挑合法位置中最高的一条。"}
+{"id":354,"board":11,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"只按这条网络的铜迹总长做最小化。 线宽为0.32mm，禁用信号过孔。"}
+{"id":355,"board":11,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.32mm，禁用信号过孔。"}
+{"id":356,"board":11,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽0.36mm。"}
+{"id":357,"board":11,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"这一根线宽用0.36mm，允许从测试点上方过，给我总长度最小的方案。"}
+{"id":358,"board":11,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"南边要留给下一版，现在线一律顶着北边走。 顶层走线，线宽0.36mm。"}
+{"id":359,"board":11,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.36mm。"}
+{"id":360,"board":11,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽10mil。"}
+{"id":361,"board":11,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"背面给针床留的位置要避让，正上方不落线。 顶层走线，线宽10mil。"}
+{"id":362,"board":11,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"这一根线宽用10mil，与之前安排相反，靠南边走到底。"}
+{"id":363,"board":11,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"这一根线宽用10mil，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":364,"board":11,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"项目沿用原有布线习惯，帮我选路。 线宽为12mil，禁用信号过孔。"}
+{"id":365,"board":11,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"与之前安排相反，靠南边走到底。 顶层走线，线宽12mil。"}
+{"id":366,"board":11,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，两个窗口都绕开板背的探点投影。"}
+{"id":367,"board":11,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽12mil。"}
+{"id":368,"board":11,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"遵照这款板子的常规选路方案。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":369,"board":11,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"这次改走上边，越靠上越好。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":370,"board":11,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"这一根线宽用0.25毫米，不挑南北，长度最小的优先级最高。"}
+{"id":371,"board":11,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":372,"board":11,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.20mm。"}
+{"id":373,"board":11,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 线宽为0.20mm，禁用信号过孔。"}
+{"id":374,"board":11,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"这一根线宽用0.20mm，南边要留给下一版，现在线一律顶着北边走。"}
+{"id":375,"board":11,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.20mm。"}
+{"id":376,"board":11,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":377,"board":11,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，背面给针床留的位置要避让，正上方不落线。"}
+{"id":378,"board":11,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为0.24mm，禁用信号过孔。"}
+{"id":379,"board":11,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":380,"board":11,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.28mm。"}
+{"id":381,"board":11,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这版向南靠到头，北面的行不优先。 顶层走线，线宽0.28mm。"}
+{"id":382,"board":11,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"走线别盖住底面的测量焊盘。 线宽为0.28mm，禁用信号过孔。"}
+{"id":383,"board":11,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":384,"board":12,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.36mm。"}
+{"id":385,"board":12,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"把两段线都压到可走的最低位置。 顶层走线，线宽0.36mm。"}
+{"id":386,"board":12,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为0.36mm，禁用信号过孔。"}
+{"id":387,"board":12,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.36mm，禁用信号过孔。"}
+{"id":388,"board":12,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，项目的老规矩是什么就按什么走。"}
+{"id":389,"board":12,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，请在两处都挑合法位置中最高的一条。"}
+{"id":390,"board":12,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，把端到端的布线距离压到最低。"}
+{"id":391,"board":12,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为10mil，禁用信号过孔。"}
+{"id":392,"board":12,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，我没指定方向，请查该板的走线备注。"}
+{"id":393,"board":12,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"允许从测试点上方过，给我总长度最小的方案。 线宽为12mil，禁用信号过孔。"}
+{"id":394,"board":12,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"南边要留给下一版，现在线一律顶着北边走。 线宽为12mil，禁用信号过孔。"}
+{"id":395,"board":12,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":396,"board":12,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.25毫米。"}
+{"id":397,"board":12,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"背面给针床留的位置要避让，正上方不落线。 顶层走线，线宽0.25毫米。"}
+{"id":398,"board":12,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，本次尽可能贴近下沿，上面的方案不用。"}
+{"id":399,"board":12,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.25毫米。"}
+{"id":400,"board":12,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.20mm。"}
+{"id":401,"board":12,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"把两段线都压到可走的最低位置。 顶层走线，线宽0.20mm。"}
+{"id":402,"board":12,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"背面给针床留的位置要避让，正上方不落线。 线宽为0.20mm，禁用信号过孔。"}
+{"id":403,"board":12,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.20mm，禁用信号过孔。"}
+{"id":404,"board":12,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"我没指定方向，请查该板的走线备注。 线宽为0.24mm，禁用信号过孔。"}
+{"id":405,"board":12,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.24mm，禁用信号过孔。"}
+{"id":406,"board":12,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，不挑南北，长度最小的优先级最高。"}
+{"id":407,"board":12,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.24mm，禁用信号过孔。"}
+{"id":408,"board":12,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"遵照这款板子的常规选路方案。 线宽为0.28mm，禁用信号过孔。"}
+{"id":409,"board":12,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"把多余的绕路都去掉，用最短距离连起来。 顶层走线，线宽0.28mm。"}
+{"id":410,"board":12,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.28mm，禁用信号过孔。"}
+{"id":411,"board":12,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":412,"board":12,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，遵照这款板子的常规选路方案。"}
+{"id":413,"board":12,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"背面探针挡到的行一概跳过。 线宽为0.32mm，禁用信号过孔。"}
+{"id":414,"board":12,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"上方要加器件，选最下侧的通道。 线宽为0.32mm，禁用信号过孔。"}
+{"id":415,"board":12,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.32mm。"}
+{"id":416,"board":13,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"这一根线宽用10mil，我没指定方向，请查该板的走线备注。"}
+{"id":417,"board":13,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"这一根线宽用10mil，背面探针挡到的行一概跳过。"}
+{"id":418,"board":13,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"与之前安排相反，靠南边走到底。 线宽为10mil，禁用信号过孔。"}
+{"id":419,"board":13,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽10mil。"}
+{"id":420,"board":13,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"遵照这款板子的常规选路方案。 线宽为12mil，禁用信号过孔。"}
+{"id":421,"board":13,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"把两段线都压到可走的最低位置。 顶层走线，线宽12mil。"}
+{"id":422,"board":13,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"背面探针挡到的行一概跳过。 顶层走线，线宽12mil。"}
+{"id":423,"board":13,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽12mil。"}
+{"id":424,"board":13,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，项目的老规矩是什么就按什么走。"}
+{"id":425,"board":13,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽0.25毫米。"}
+{"id":426,"board":13,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 顶层走线，线宽0.25毫米。"}
+{"id":427,"board":13,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":428,"board":13,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这一根线宽用0.20mm，遵照这款板子的常规选路方案。"}
+{"id":429,"board":13,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这一根线宽用0.20mm，只按这条网络的铜迹总长做最小化。"}
+{"id":430,"board":13,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.20mm，禁用信号过孔。"}
+{"id":431,"board":13,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽0.20mm。"}
+{"id":432,"board":13,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"这一根线宽用0.24mm，项目的老规矩是什么就按什么走。"}
+{"id":433,"board":13,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 顶层走线，线宽0.24mm。"}
+{"id":434,"board":13,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"这一根线宽用0.24mm，与之前安排相反，靠南边走到底。"}
+{"id":435,"board":13,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"这一根线宽用0.24mm，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":436,"board":13,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"遵照这款板子的常规选路方案。 线宽为0.28mm，禁用信号过孔。"}
+{"id":437,"board":13,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为0.28mm，禁用信号过孔。"}
+{"id":438,"board":13,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"背面探针挡到的行一概跳过。 线宽为0.28mm，禁用信号过孔。"}
+{"id":439,"board":13,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.28mm。"}
+{"id":440,"board":13,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"遵照这款板子的常规选路方案。 线宽为0.32mm，禁用信号过孔。"}
+{"id":441,"board":13,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽0.32mm。"}
+{"id":442,"board":13,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"这一根线宽用0.32mm，我只关心这条线从头到尾一共要用多少铜，越短越好。"}
+{"id":443,"board":13,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽0.32mm。"}
+{"id":444,"board":13,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.36mm，禁用信号过孔。"}
+{"id":445,"board":13,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽0.36mm。"}
+{"id":446,"board":13,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽0.36mm。"}
+{"id":447,"board":13,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"这一根线宽用0.36mm，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":448,"board":14,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为12mil，禁用信号过孔。"}
+{"id":449,"board":14,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"把多余的绕路都去掉，用最短距离连起来。 线宽为12mil，禁用信号过孔。"}
+{"id":450,"board":14,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"这一根线宽用12mil，不采纳下方方案。给我把这根线挪到最北面。"}
+{"id":451,"board":14,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽12mil。"}
+{"id":452,"board":14,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，遵照这款板子的常规选路方案。"}
+{"id":453,"board":14,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，不考虑长度，反面测试金属点上方一律留白。"}
+{"id":454,"board":14,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":455,"board":14,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":456,"board":14,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，项目的老规矩是什么就按什么走。"}
+{"id":457,"board":14,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为0.20mm，禁用信号过孔。"}
+{"id":458,"board":14,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"背面探针挡到的行一概跳过。 线宽为0.20mm，禁用信号过孔。"}
+{"id":459,"board":14,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.20mm。"}
+{"id":460,"board":14,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.24mm，禁用信号过孔。"}
+{"id":461,"board":14,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，从板的上沿通过，越近越好。"}
+{"id":462,"board":14,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，把端到端的布线距离压到最低。"}
+{"id":463,"board":14,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.24mm，禁用信号过孔。"}
+{"id":464,"board":14,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.28mm。"}
+{"id":465,"board":14,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，只按这条网络的铜迹总长做最小化。"}
+{"id":466,"board":14,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，不采纳下方方案。给我把这根线挪到最北面。"}
+{"id":467,"board":14,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.28mm，禁用信号过孔。"}
+{"id":468,"board":14,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.32mm。"}
+{"id":469,"board":14,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，背面给针床留的位置要避让，正上方不落线。"}
+{"id":470,"board":14,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为0.32mm，禁用信号过孔。"}
+{"id":471,"board":14,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.32mm。"}
+{"id":472,"board":14,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"我没指定方向，请查该板的走线备注。 线宽为0.36mm，禁用信号过孔。"}
+{"id":473,"board":14,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"把两段线都压到可走的最低位置。 顶层走线，线宽0.36mm。"}
+{"id":474,"board":14,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 顶层走线，线宽0.36mm。"}
+{"id":475,"board":14,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.36mm，禁用信号过孔。"}
+{"id":476,"board":14,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽10mil。"}
+{"id":477,"board":14,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"请在两处都挑合法位置中最高的一条。 线宽为10mil，禁用信号过孔。"}
+{"id":478,"board":14,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"这一根线宽用10mil，我只关心这条线从头到尾一共要用多少铜，越短越好。"}
+{"id":479,"board":14,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"这一根线宽用10mil，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":480,"board":15,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"项目的老规矩是什么就按什么走。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":481,"board":15,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"这一根线宽用0.25毫米，以我的话为准，取最上侧，不考虑底边。"}
+{"id":482,"board":15,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽0.25毫米。"}
+{"id":483,"board":15,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽0.25毫米。"}
+{"id":484,"board":15,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.20mm。"}
+{"id":485,"board":15,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":486,"board":15,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，这次改走上边，越靠上越好。"}
+{"id":487,"board":15,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.20mm，禁用信号过孔。"}
+{"id":488,"board":15,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"这一根线宽用0.24mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":489,"board":15,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"这一根线宽用0.24mm，两个窗口都绕开板背的探点投影。"}
+{"id":490,"board":15,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽0.24mm。"}
+{"id":491,"board":15,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.24mm，禁用信号过孔。"}
+{"id":492,"board":15,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"我没指定方向，请查该板的走线备注。 线宽为0.28mm，禁用信号过孔。"}
+{"id":493,"board":15,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，把两段线都压到可走的最低位置。"}
+{"id":494,"board":15,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 顶层走线，线宽0.28mm。"}
+{"id":495,"board":15,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":496,"board":15,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"这一根线宽用0.32mm，按资料库里这块板的一贯做法执行。"}
+{"id":497,"board":15,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"以我的话为准，取最上侧，不考虑底边。 顶层走线，线宽0.32mm。"}
+{"id":498,"board":15,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"不挑南北，长度最小的优先级最高。 线宽为0.32mm，禁用信号过孔。"}
+{"id":499,"board":15,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.32mm。"}
+{"id":500,"board":15,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.36mm。"}
+{"id":501,"board":15,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"把端到端的布线距离压到最低。 线宽为0.36mm，禁用信号过孔。"}
+{"id":502,"board":15,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"从板的上沿通过，越近越好。 线宽为0.36mm，禁用信号过孔。"}
+{"id":503,"board":15,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":504,"board":15,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"我没指定方向，请查该板的走线备注。 线宽为10mil，禁用信号过孔。"}
+{"id":505,"board":15,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"这一根线宽用10mil，针床位于 PCB 的反面，禁止与触点上下重叠。"}
+{"id":506,"board":15,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"把两段线都压到可走的最低位置。 线宽为10mil，禁用信号过孔。"}
+{"id":507,"board":15,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为10mil，禁用信号过孔。"}
+{"id":508,"board":15,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽12mil。"}
+{"id":509,"board":15,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"把两段线都压到可走的最低位置。 顶层走线，线宽12mil。"}
+{"id":510,"board":15,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"背面给针床留的位置要避让，正上方不落线。 线宽为12mil，禁用信号过孔。"}
+{"id":511,"board":15,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽12mil。"}
+{"id":512,"board":16,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.20mm。"}
+{"id":513,"board":16,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"与之前安排相反，靠南边走到底。 顶层走线，线宽0.20mm。"}
+{"id":514,"board":16,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，背面给针床留的位置要避让，正上方不落线。"}
+{"id":515,"board":16,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":516,"board":16,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"我没指定方向，请查该板的走线备注。 线宽为0.24mm，禁用信号过孔。"}
+{"id":517,"board":16,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，南边要留给下一版，现在线一律顶着北边走。"}
+{"id":518,"board":16,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，把端到端的布线距离压到最低。"}
+{"id":519,"board":16,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.24mm，禁用信号过孔。"}
+{"id":520,"board":16,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"这版没有例外，参照型号对应的经验来定。 线宽为0.28mm，禁用信号过孔。"}
+{"id":521,"board":16,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽0.28mm。"}
+{"id":522,"board":16,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽0.28mm。"}
+{"id":523,"board":16,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":524,"board":16,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽0.32mm。"}
+{"id":525,"board":16,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，针床位于 PCB 的反面，禁止与触点上下重叠。"}
+{"id":526,"board":16,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"把两段线都压到可走的最低位置。 线宽为0.32mm，禁用信号过孔。"}
+{"id":527,"board":16,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":528,"board":16,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":529,"board":16,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，与之前安排相反，靠南边走到底。"}
+{"id":530,"board":16,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.36mm。"}
+{"id":531,"board":16,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":532,"board":16,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽10mil。"}
+{"id":533,"board":16,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"这一根线宽用10mil，以我的话为准，取最上侧，不考虑底边。"}
+{"id":534,"board":16,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽10mil。"}
+{"id":535,"board":16,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"这一根线宽用10mil，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":536,"board":16,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，按资料库里这块板的一贯做法执行。"}
+{"id":537,"board":16,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，允许从测试点上方过，给我总长度最小的方案。"}
+{"id":538,"board":16,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，从板的上沿通过，越近越好。"}
+{"id":539,"board":16,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":540,"board":16,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，我没指定方向，请查该板的走线备注。"}
+{"id":541,"board":16,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.25毫米。"}
+{"id":542,"board":16,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"北侧的方案取消，沿最南端布。 顶层走线，线宽0.25毫米。"}
+{"id":543,"board":16,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":544,"board":17,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.24mm。"}
+{"id":545,"board":17,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"背面探针挡到的行一概跳过。 线宽为0.24mm，禁用信号过孔。"}
+{"id":546,"board":17,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"上方要加器件，选最下侧的通道。 线宽为0.24mm，禁用信号过孔。"}
+{"id":547,"board":17,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.24mm，禁用信号过孔。"}
+{"id":548,"board":17,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.28mm。"}
+{"id":549,"board":17,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，把两段线都压到可走的最低位置。"}
+{"id":550,"board":17,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"不考虑长度，反面测试金属点上方一律留白。 线宽为0.28mm，禁用信号过孔。"}
+{"id":551,"board":17,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":552,"board":17,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"这一根线宽用0.32mm，遵照这款板子的常规选路方案。"}
+{"id":553,"board":17,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"这一根线宽用0.32mm，南边要留给下一版，现在线一律顶着北边走。"}
+{"id":554,"board":17,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"这一根线宽用0.32mm，我只关心这条线从头到尾一共要用多少铜，越短越好。"}
+{"id":555,"board":17,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.32mm。"}
+{"id":556,"board":17,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"遵照这款板子的常规选路方案。 线宽为0.36mm，禁用信号过孔。"}
+{"id":557,"board":17,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"把端到端的布线距离压到最低。 顶层走线，线宽0.36mm。"}
+{"id":558,"board":17,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"从板的上沿通过，越近越好。 线宽为0.36mm，禁用信号过孔。"}
+{"id":559,"board":17,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.36mm，禁用信号过孔。"}
+{"id":560,"board":17,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"这一根线宽用10mil，项目沿用原有布线习惯，帮我选路。"}
+{"id":561,"board":17,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"走线别盖住底面的测量焊盘。 线宽为10mil，禁用信号过孔。"}
+{"id":562,"board":17,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"北侧的方案取消，沿最南端布。 顶层走线，线宽10mil。"}
+{"id":563,"board":17,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽10mil。"}
+{"id":564,"board":17,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"这一根线宽用12mil，按资料库里这块板的一贯做法执行。"}
+{"id":565,"board":17,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为12mil，禁用信号过孔。"}
+{"id":566,"board":17,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"这一根线宽用12mil，不考虑长度，反面测试金属点上方一律留白。"}
+{"id":567,"board":17,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽12mil。"}
+{"id":568,"board":17,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.25毫米。"}
+{"id":569,"board":17,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":570,"board":17,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 顶层走线，线宽0.25毫米。"}
+{"id":571,"board":17,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":572,"board":17,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"我没指定方向，请查该板的走线备注。 线宽为0.20mm，禁用信号过孔。"}
+{"id":573,"board":17,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 顶层走线，线宽0.20mm。"}
+{"id":574,"board":17,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"这次改走上边，越靠上越好。 线宽为0.20mm，禁用信号过孔。"}
+{"id":575,"board":17,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"这一根线宽用0.20mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":576,"board":18,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，项目的老规矩是什么就按什么走。"}
+{"id":577,"board":18,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，不挑南北，长度最小的优先级最高。"}
+{"id":578,"board":18,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"从板的上沿通过，越近越好。 顶层走线，线宽0.28mm。"}
+{"id":579,"board":18,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.28mm，禁用信号过孔。"}
+{"id":580,"board":18,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.32mm，禁用信号过孔。"}
+{"id":581,"board":18,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.32mm。"}
+{"id":582,"board":18,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"本次尽可能贴近下沿，上面的方案不用。 顶层走线，线宽0.32mm。"}
+{"id":583,"board":18,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.32mm。"}
+{"id":584,"board":18,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，我没指定方向，请查该板的走线备注。"}
+{"id":585,"board":18,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，上方要加器件，选最下侧的通道。"}
+{"id":586,"board":18,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"背面探针挡到的行一概跳过。 线宽为0.36mm，禁用信号过孔。"}
+{"id":587,"board":18,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽0.36mm。"}
+{"id":588,"board":18,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"这一根线宽用10mil，这版没有例外，参照型号对应的经验来定。"}
+{"id":589,"board":18,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"这次改走上边，越靠上越好。 顶层走线，线宽10mil。"}
+{"id":590,"board":18,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"这一根线宽用10mil，把端到端的布线距离压到最低。"}
+{"id":591,"board":18,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为10mil，禁用信号过孔。"}
+{"id":592,"board":18,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为12mil，禁用信号过孔。"}
+{"id":593,"board":18,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，我只关心这条线从头到尾一共要用多少铜，越短越好。"}
+{"id":594,"board":18,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这次改走上边，越靠上越好。 线宽为12mil，禁用信号过孔。"}
+{"id":595,"board":18,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为12mil，禁用信号过孔。"}
+{"id":596,"board":18,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.25毫米。"}
+{"id":597,"board":18,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 顶层走线，线宽0.25毫米。"}
+{"id":598,"board":18,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，与之前安排相反，靠南边走到底。"}
+{"id":599,"board":18,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.25毫米。"}
+{"id":600,"board":18,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"我没指定方向，请查该板的走线备注。 线宽为0.20mm，禁用信号过孔。"}
+{"id":601,"board":18,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"北侧的方案取消，沿最南端布。 顶层走线，线宽0.20mm。"}
+{"id":602,"board":18,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.20mm。"}
+{"id":603,"board":18,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":604,"board":18,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.24mm。"}
+{"id":605,"board":18,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，从板的上沿通过，越近越好。"}
+{"id":606,"board":18,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":607,"board":18,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.24mm，禁用信号过孔。"}
+{"id":608,"board":19,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"这一根线宽用0.32mm，项目的老规矩是什么就按什么走。"}
+{"id":609,"board":19,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"从板的上沿通过，越近越好。 线宽为0.32mm，禁用信号过孔。"}
+{"id":610,"board":19,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"这一根线宽用0.32mm，我只关心这条线从头到尾一共要用多少铜，越短越好。"}
+{"id":611,"board":19,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.32mm，禁用信号过孔。"}
+{"id":612,"board":19,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"这一根线宽用0.36mm，项目的老规矩是什么就按什么走。"}
+{"id":613,"board":19,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.36mm。"}
+{"id":614,"board":19,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"以我的话为准，取最上侧，不考虑底边。 线宽为0.36mm，禁用信号过孔。"}
+{"id":615,"board":19,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":616,"board":19,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽10mil。"}
+{"id":617,"board":19,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"背面给针床留的位置要避让，正上方不落线。 线宽为10mil，禁用信号过孔。"}
+{"id":618,"board":19,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"这版向南靠到头，北面的行不优先。 线宽为10mil，禁用信号过孔。"}
+{"id":619,"board":19,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"这一根线宽用10mil，布局待核实，在我给出确认前保留飞线。"}
+{"id":620,"board":19,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽12mil。"}
+{"id":621,"board":19,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，这版向南靠到头，北面的行不优先。"}
+{"id":622,"board":19,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，背面给针床留的位置要避让，正上方不落线。"}
+{"id":623,"board":19,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽12mil。"}
+{"id":624,"board":19,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"这一根线宽用0.25毫米，这版没有例外，参照型号对应的经验来定。"}
+{"id":625,"board":19,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽0.25毫米。"}
+{"id":626,"board":19,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"把多余的绕路都去掉，用最短距离连起来。 顶层走线，线宽0.25毫米。"}
+{"id":627,"board":19,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.25毫米。"}
+{"id":628,"board":19,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"项目的老规矩是什么就按什么走。 线宽为0.20mm，禁用信号过孔。"}
+{"id":629,"board":19,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"把多余的绕路都去掉，用最短距离连起来。 线宽为0.20mm，禁用信号过孔。"}
+{"id":630,"board":19,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"从板的上沿通过，越近越好。 顶层走线，线宽0.20mm。"}
+{"id":631,"board":19,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.20mm，禁用信号过孔。"}
+{"id":632,"board":19,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":633,"board":19,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"走线别盖住底面的测量焊盘。 线宽为0.24mm，禁用信号过孔。"}
+{"id":634,"board":19,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，本次尽可能贴近下沿，上面的方案不用。"}
+{"id":635,"board":19,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":636,"board":19,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，遵照这款板子的常规选路方案。"}
+{"id":637,"board":19,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这版向南靠到头，北面的行不优先。 线宽为0.28mm，禁用信号过孔。"}
+{"id":638,"board":19,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，背面给针床留的位置要避让，正上方不落线。"}
+{"id":639,"board":19,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":640,"board":20,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽0.36mm。"}
+{"id":641,"board":20,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"把两段线都压到可走的最低位置。 线宽为0.36mm，禁用信号过孔。"}
+{"id":642,"board":20,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"背面探针挡到的行一概跳过。 线宽为0.36mm，禁用信号过孔。"}
+{"id":643,"board":20,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":644,"board":20,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，遵照这款板子的常规选路方案。"}
+{"id":645,"board":20,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，不采纳下方方案。给我把这根线挪到最北面。"}
+{"id":646,"board":20,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 顶层走线，线宽10mil。"}
+{"id":647,"board":20,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":648,"board":20,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽12mil。"}
+{"id":649,"board":20,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"把端到端的布线距离压到最低。 顶层走线，线宽12mil。"}
+{"id":650,"board":20,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，南边要留给下一版，现在线一律顶着北边走。"}
+{"id":651,"board":20,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽12mil。"}
+{"id":652,"board":20,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，遵照这款板子的常规选路方案。"}
+{"id":653,"board":20,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"背面探针挡到的行一概跳过。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":654,"board":20,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，与之前安排相反，靠南边走到底。"}
+{"id":655,"board":20,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.25毫米。"}
+{"id":656,"board":20,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"项目的老规矩是什么就按什么走。 线宽为0.20mm，禁用信号过孔。"}
+{"id":657,"board":20,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽0.20mm。"}
+{"id":658,"board":20,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.20mm。"}
+{"id":659,"board":20,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.20mm，禁用信号过孔。"}
+{"id":660,"board":20,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.24mm。"}
+{"id":661,"board":20,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，不采纳下方方案。给我把这根线挪到最北面。"}
+{"id":662,"board":20,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"只按这条网络的铜迹总长做最小化。 顶层走线，线宽0.24mm。"}
+{"id":663,"board":20,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":664,"board":20,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.28mm，禁用信号过孔。"}
+{"id":665,"board":20,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"把多余的绕路都去掉，用最短距离连起来。 顶层走线，线宽0.28mm。"}
+{"id":666,"board":20,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，从板的上沿通过，越近越好。"}
+{"id":667,"board":20,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.28mm。"}
+{"id":668,"board":20,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，遵照这款板子的常规选路方案。"}
+{"id":669,"board":20,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.32mm。"}
+{"id":670,"board":20,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，这版向南靠到头，北面的行不优先。"}
+{"id":671,"board":20,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.32mm，禁用信号过孔。"}
+{"id":672,"board":21,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽10mil。"}
+{"id":673,"board":21,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"两个窗口都绕开板背的探点投影。 线宽为10mil，禁用信号过孔。"}
+{"id":674,"board":21,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽10mil。"}
+{"id":675,"board":21,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽10mil。"}
+{"id":676,"board":21,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"这一根线宽用12mil，项目沿用原有布线习惯，帮我选路。"}
+{"id":677,"board":21,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"把两段线都压到可走的最低位置。 顶层走线，线宽12mil。"}
+{"id":678,"board":21,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"走线别盖住底面的测量焊盘。 顶层走线，线宽12mil。"}
+{"id":679,"board":21,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"这一根线宽用12mil，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":680,"board":21,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.25毫米。"}
+{"id":681,"board":21,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，请在两处都挑合法位置中最高的一条。"}
+{"id":682,"board":21,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽0.25毫米。"}
+{"id":683,"board":21,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":684,"board":21,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这版没有例外，参照型号对应的经验来定。 线宽为0.20mm，禁用信号过孔。"}
+{"id":685,"board":21,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这一根线宽用0.20mm，只按这条网络的铜迹总长做最小化。"}
+{"id":686,"board":21,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"从板的上沿通过，越近越好。 顶层走线，线宽0.20mm。"}
+{"id":687,"board":21,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 顶层走线，线宽0.20mm。"}
+{"id":688,"board":21,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"这一根线宽用0.24mm，遵照这款板子的常规选路方案。"}
+{"id":689,"board":21,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"两个窗口都绕开板背的探点投影。 线宽为0.24mm，禁用信号过孔。"}
+{"id":690,"board":21,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"这一根线宽用0.24mm，这版向南靠到头，北面的行不优先。"}
+{"id":691,"board":21,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.24mm。"}
+{"id":692,"board":21,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"这一根线宽用0.28mm，我没指定方向，请查该板的走线备注。"}
+{"id":693,"board":21,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"这一根线宽用0.28mm，北侧的方案取消，沿最南端布。"}
+{"id":694,"board":21,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"这一根线宽用0.28mm，两个窗口都绕开板背的探点投影。"}
+{"id":695,"board":21,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.28mm，禁用信号过孔。"}
+{"id":696,"board":21,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"遵照这款板子的常规选路方案。 线宽为0.32mm，禁用信号过孔。"}
+{"id":697,"board":21,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"这一根线宽用0.32mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":698,"board":21,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.32mm。"}
+{"id":699,"board":21,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"这一根线宽用0.32mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":700,"board":21,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.36mm，禁用信号过孔。"}
+{"id":701,"board":21,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"把多余的绕路都去掉，用最短距离连起来。 顶层走线，线宽0.36mm。"}
+{"id":702,"board":21,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"这一根线宽用0.36mm，从板的上沿通过，越近越好。"}
+{"id":703,"board":21,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.36mm，禁用信号过孔。"}
+{"id":704,"board":22,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"遵照这款板子的常规选路方案。 顶层走线，线宽12mil。"}
+{"id":705,"board":22,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"这一根线宽用12mil，不挑南北，长度最小的优先级最高。"}
+{"id":706,"board":22,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"这一根线宽用12mil，这次改走上边，越靠上越好。"}
+{"id":707,"board":22,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽12mil。"}
+{"id":708,"board":22,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，项目沿用原有布线习惯，帮我选路。"}
+{"id":709,"board":22,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"两个窗口都绕开板背的探点投影。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":710,"board":22,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，这版向南靠到头，北面的行不优先。"}
+{"id":711,"board":22,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这一根线宽用0.25毫米，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":712,"board":22,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，项目的老规矩是什么就按什么走。"}
+{"id":713,"board":22,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"北侧的方案取消，沿最南端布。 线宽为0.20mm，禁用信号过孔。"}
+{"id":714,"board":22,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.20mm。"}
+{"id":715,"board":22,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.20mm，禁用信号过孔。"}
+{"id":716,"board":22,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.24mm。"}
+{"id":717,"board":22,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"请在两处都挑合法位置中最高的一条。 线宽为0.24mm，禁用信号过孔。"}
+{"id":718,"board":22,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"不挑南北，长度最小的优先级最高。 顶层走线，线宽0.24mm。"}
+{"id":719,"board":22,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":720,"board":22,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，遵照这款板子的常规选路方案。"}
+{"id":721,"board":22,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"允许从测试点上方过，给我总长度最小的方案。 线宽为0.28mm，禁用信号过孔。"}
+{"id":722,"board":22,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，南边要留给下一版，现在线一律顶着北边走。"}
+{"id":723,"board":22,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.28mm。"}
+{"id":724,"board":22,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"我没指定方向，请查该板的走线备注。 线宽为0.32mm，禁用信号过孔。"}
+{"id":725,"board":22,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"背面探针挡到的行一概跳过。 线宽为0.32mm，禁用信号过孔。"}
+{"id":726,"board":22,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"北侧的方案取消，沿最南端布。 顶层走线，线宽0.32mm。"}
+{"id":727,"board":22,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":728,"board":22,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽0.36mm。"}
+{"id":729,"board":22,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"北侧的方案取消，沿最南端布。 顶层走线，线宽0.36mm。"}
+{"id":730,"board":22,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"不考虑长度，反面测试金属点上方一律留白。 线宽为0.36mm，禁用信号过孔。"}
+{"id":731,"board":22,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":732,"board":22,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"这一根线宽用10mil，项目的老规矩是什么就按什么走。"}
+{"id":733,"board":22,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"请在两处都挑合法位置中最高的一条。 线宽为10mil，禁用信号过孔。"}
+{"id":734,"board":22,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"只按这条网络的铜迹总长做最小化。 线宽为10mil，禁用信号过孔。"}
+{"id":735,"board":22,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽10mil。"}
+{"id":736,"board":23,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"我没指定方向，请查该板的走线备注。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":737,"board":23,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"以我的话为准，取最上侧，不考虑底边。 顶层走线，线宽0.25毫米。"}
+{"id":738,"board":23,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"把多余的绕路都去掉，用最短距离连起来。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":739,"board":23,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"这一根线宽用0.25毫米，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":740,"board":23,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"我没指定方向，请查该板的走线备注。 线宽为0.20mm，禁用信号过孔。"}
+{"id":741,"board":23,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，不挑南北，长度最小的优先级最高。"}
+{"id":742,"board":23,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":743,"board":23,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为0.20mm，禁用信号过孔。"}
+{"id":744,"board":23,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"项目的老规矩是什么就按什么走。 线宽为0.24mm，禁用信号过孔。"}
+{"id":745,"board":23,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"走线别盖住底面的测量焊盘。 线宽为0.24mm，禁用信号过孔。"}
+{"id":746,"board":23,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"与之前安排相反，靠南边走到底。 线宽为0.24mm，禁用信号过孔。"}
+{"id":747,"board":23,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.24mm，禁用信号过孔。"}
+{"id":748,"board":23,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，遵照这款板子的常规选路方案。"}
+{"id":749,"board":23,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽0.28mm。"}
+{"id":750,"board":23,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，针床位于 PCB 的反面，禁止与触点上下重叠。"}
+{"id":751,"board":23,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.28mm。"}
+{"id":752,"board":23,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.32mm。"}
+{"id":753,"board":23,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"以我的话为准，取最上侧，不考虑底边。 顶层走线，线宽0.32mm。"}
+{"id":754,"board":23,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.32mm。"}
+{"id":755,"board":23,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽0.32mm。"}
+{"id":756,"board":23,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"我没指定方向，请查该板的走线备注。 顶层走线，线宽0.36mm。"}
+{"id":757,"board":23,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"把端到端的布线距离压到最低。 线宽为0.36mm，禁用信号过孔。"}
+{"id":758,"board":23,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"请在两处都挑合法位置中最高的一条。 线宽为0.36mm，禁用信号过孔。"}
+{"id":759,"board":23,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":760,"board":23,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"这一根线宽用10mil，这版没有例外，参照型号对应的经验来定。"}
+{"id":761,"board":23,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"走线别盖住底面的测量焊盘。 顶层走线，线宽10mil。"}
+{"id":762,"board":23,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"这一根线宽用10mil，把两段线都压到可走的最低位置。"}
+{"id":763,"board":23,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"布局待核实，在我给出确认前保留飞线。 线宽为10mil，禁用信号过孔。"}
+{"id":764,"board":23,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽12mil。"}
+{"id":765,"board":23,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"这版向南靠到头，北面的行不优先。 线宽为12mil，禁用信号过孔。"}
+{"id":766,"board":23,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"背面给针床留的位置要避让，正上方不落线。 顶层走线，线宽12mil。"}
+{"id":767,"board":23,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽12mil。"}
+{"id":768,"board":24,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，遵照这款板子的常规选路方案。"}
+{"id":769,"board":24,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"把两段线都压到可走的最低位置。 线宽为0.20mm，禁用信号过孔。"}
+{"id":770,"board":24,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"背面探针挡到的行一概跳过。 顶层走线，线宽0.20mm。"}
+{"id":771,"board":24,"channel":0,"net":"SIG1","project":"银杉光电采集模块","text":"这一根线宽用0.20mm，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":772,"board":24,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"项目的老规矩是什么就按什么走。 线宽为0.24mm，禁用信号过孔。"}
+{"id":773,"board":24,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽0.24mm。"}
+{"id":774,"board":24,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 线宽为0.24mm，禁用信号过孔。"}
+{"id":775,"board":24,"channel":1,"net":"SIG2","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":776,"board":24,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.28mm，禁用信号过孔。"}
+{"id":777,"board":24,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.28mm。"}
+{"id":778,"board":24,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":779,"board":24,"channel":2,"net":"SIG3","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":780,"board":24,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.32mm。"}
+{"id":781,"board":24,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"背面给针床留的位置要避让，正上方不落线。 线宽为0.32mm，禁用信号过孔。"}
+{"id":782,"board":24,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽0.32mm。"}
+{"id":783,"board":24,"channel":3,"net":"SIG4","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":784,"board":24,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.36mm。"}
+{"id":785,"board":24,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"北侧的方案取消，沿最南端布。 线宽为0.36mm，禁用信号过孔。"}
+{"id":786,"board":24,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为0.36mm，禁用信号过孔。"}
+{"id":787,"board":24,"channel":4,"net":"SIG5","project":"澄江传感器接口板","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为0.36mm，禁用信号过孔。"}
+{"id":788,"board":24,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"这一根线宽用10mil，遵照这款板子的常规选路方案。"}
+{"id":789,"board":24,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"从板的上沿通过，越近越好。 顶层走线，线宽10mil。"}
+{"id":790,"board":24,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽10mil。"}
+{"id":791,"board":24,"channel":5,"net":"SIG6","project":"苍穹照明控制模块","text":"这一根线宽用10mil，布局待核实，在我给出确认前保留飞线。"}
+{"id":792,"board":24,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"项目的老规矩是什么就按什么走。 线宽为12mil，禁用信号过孔。"}
+{"id":793,"board":24,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，只按这条网络的铜迹总长做最小化。"}
+{"id":794,"board":24,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"以我的话为准，取最上侧，不考虑底边。 顶层走线，线宽12mil。"}
+{"id":795,"board":24,"channel":6,"net":"SIG7","project":"鹿鸣探针校准模块","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为12mil，禁用信号过孔。"}
+{"id":796,"board":24,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.25毫米。"}
+{"id":797,"board":24,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.25毫米。"}
+{"id":798,"board":24,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"与之前安排相反，靠南边走到底。 顶层走线，线宽0.25毫米。"}
+{"id":799,"board":24,"channel":7,"net":"SIG8","project":"绿洲通信隔离底板","text":"这一根线宽用0.25毫米，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":800,"board":25,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"这一根线宽用0.24mm，按资料库里这块板的一贯做法执行。"}
+{"id":801,"board":25,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"不考虑长度，反面测试金属点上方一律留白。 线宽为0.24mm，禁用信号过孔。"}
+{"id":802,"board":25,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"北侧的方案取消，沿最南端布。 线宽为0.24mm，禁用信号过孔。"}
+{"id":803,"board":25,"channel":0,"net":"SIG1","project":"星海型串行扩展模块","text":"这一根线宽用0.24mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":804,"board":25,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，遵照这款板子的常规选路方案。"}
+{"id":805,"board":25,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽0.28mm。"}
+{"id":806,"board":25,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽0.28mm。"}
+{"id":807,"board":25,"channel":1,"net":"SIG2","project":"澄江传感器接口板二版","text":"这一根线宽用0.28mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":808,"board":25,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"项目的老规矩是什么就按什么走。 线宽为0.32mm，禁用信号过孔。"}
+{"id":809,"board":25,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"请在两处都挑合法位置中最高的一条。 线宽为0.32mm，禁用信号过孔。"}
+{"id":810,"board":25,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"这一根线宽用0.32mm，只按这条网络的铜迹总长做最小化。"}
+{"id":811,"board":25,"channel":2,"net":"SIG3","project":"苍穹照明控制改模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为0.32mm，禁用信号过孔。"}
+{"id":812,"board":25,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.36mm。"}
+{"id":813,"board":25,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"把多余的绕路都去掉，用最短距离连起来。 线宽为0.36mm，禁用信号过孔。"}
+{"id":814,"board":25,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"这一根线宽用0.36mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":815,"board":25,"channel":3,"net":"SIG4","project":"鹿鸣探校准模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽0.36mm。"}
+{"id":816,"board":25,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"我没指定方向，请查该板的走线备注。 线宽为10mil，禁用信号过孔。"}
+{"id":817,"board":25,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽10mil。"}
+{"id":818,"board":25,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"把两段线都压到可走的最低位置。 顶层走线，线宽10mil。"}
+{"id":819,"board":25,"channel":4,"net":"SIG5","project":"绿洲型通信隔离底板","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为10mil，禁用信号过孔。"}
+{"id":820,"board":25,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"按资料库里这块板的一贯做法执行。 线宽为12mil，禁用信号过孔。"}
+{"id":821,"board":25,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"北侧的方案取消，沿最南端布。 线宽为12mil，禁用信号过孔。"}
+{"id":822,"board":25,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"走线别盖住底面的测量焊盘。 线宽为12mil，禁用信号过孔。"}
+{"id":823,"board":25,"channel":5,"net":"SIG6","project":"银杉光电采集模块二版","text":"这一根线宽用12mil，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":824,"board":25,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.25毫米。"}
+{"id":825,"board":25,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"这一根线宽用0.25毫米，这次改走上边，越靠上越好。"}
+{"id":826,"board":25,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"把端到端的布线距离压到最低。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":827,"board":25,"channel":6,"net":"SIG7","project":"天鹅微电流检改测板","text":"这一根线宽用0.25毫米，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":828,"board":25,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"这一根线宽用0.20mm，项目的老规矩是什么就按什么走。"}
+{"id":829,"board":25,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"把多余的绕路都去掉，用最短距离连起来。 顶层走线，线宽0.20mm。"}
+{"id":830,"board":25,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽0.20mm。"}
+{"id":831,"board":25,"channel":7,"net":"SIG8","project":"风铃工转接模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.20mm。"}
+{"id":832,"board":26,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":833,"board":26,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.28mm。"}
+{"id":834,"board":26,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"从板的上沿通过，越近越好。 顶层走线，线宽0.28mm。"}
+{"id":835,"board":26,"channel":0,"net":"SIG1","project":"鹿鸣探针校准模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.28mm。"}
+{"id":836,"board":26,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"按资料库里这块板的一贯做法执行。 线宽为0.32mm，禁用信号过孔。"}
+{"id":837,"board":26,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"不考虑长度，反面测试金属点上方一律留白。 线宽为0.32mm，禁用信号过孔。"}
+{"id":838,"board":26,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，上方要加器件，选最下侧的通道。"}
+{"id":839,"board":26,"channel":1,"net":"SIG2","project":"绿洲通信隔离底板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.32mm，禁用信号过孔。"}
+{"id":840,"board":26,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，遵照这款板子的常规选路方案。"}
+{"id":841,"board":26,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"与之前安排相反，靠南边走到底。 线宽为0.36mm，禁用信号过孔。"}
+{"id":842,"board":26,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"走线别盖住底面的测量焊盘。 顶层走线，线宽0.36mm。"}
+{"id":843,"board":26,"channel":2,"net":"SIG3","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":844,"board":26,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"这一根线宽用10mil，按资料库里这块板的一贯做法执行。"}
+{"id":845,"board":26,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"南边要留给下一版，现在线一律顶着北边走。 线宽为10mil，禁用信号过孔。"}
+{"id":846,"board":26,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"这一根线宽用10mil，允许从测试点上方过，给我总长度最小的方案。"}
+{"id":847,"board":26,"channel":3,"net":"SIG4","project":"天鹅微电流检测板","text":"布局待核实，在我给出确认前保留飞线。 线宽为10mil，禁用信号过孔。"}
+{"id":848,"board":26,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"遵照这款板子的常规选路方案。 顶层走线，线宽12mil。"}
+{"id":849,"board":26,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"这一根线宽用12mil，只按这条网络的铜迹总长做最小化。"}
+{"id":850,"board":26,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"南边要留给下一版，现在线一律顶着北边走。 线宽为12mil，禁用信号过孔。"}
+{"id":851,"board":26,"channel":4,"net":"SIG5","project":"风铃工装转接模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为12mil，禁用信号过孔。"}
+{"id":852,"board":26,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.25毫米。"}
+{"id":853,"board":26,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"背面给针床留的位置要避让，正上方不落线。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":854,"board":26,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"把两段线都压到可走的最低位置。 顶层走线，线宽0.25毫米。"}
+{"id":855,"board":26,"channel":5,"net":"SIG6","project":"星海串行扩展模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.25毫米。"}
+{"id":856,"board":26,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，项目沿用原有布线习惯，帮我选路。"}
+{"id":857,"board":26,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"北侧的方案取消，沿最南端布。 线宽为0.20mm，禁用信号过孔。"}
+{"id":858,"board":26,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"背面探针挡到的行一概跳过。 线宽为0.20mm，禁用信号过孔。"}
+{"id":859,"board":26,"channel":6,"net":"SIG7","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":860,"board":26,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，项目的老规矩是什么就按什么走。"}
+{"id":861,"board":26,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这次改走上边，越靠上越好。 顶层走线，线宽0.24mm。"}
+{"id":862,"board":26,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"这一根线宽用0.24mm，不挑南北，长度最小的优先级最高。"}
+{"id":863,"board":26,"channel":7,"net":"SIG8","project":"苍穹照明控制模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.24mm。"}
+{"id":864,"board":27,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"遵照这款板子的常规选路方案。 线宽为0.32mm，禁用信号过孔。"}
+{"id":865,"board":27,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"从板的上沿通过，越近越好。 顶层走线，线宽0.32mm。"}
+{"id":866,"board":27,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"只按这条网络的铜迹总长做最小化。 线宽为0.32mm，禁用信号过孔。"}
+{"id":867,"board":27,"channel":0,"net":"SIG1","project":"天鹅微电流检测板二版","text":"这一根线宽用0.32mm，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":868,"board":27,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.36mm。"}
+{"id":869,"board":27,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"这一根线宽用0.36mm，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":870,"board":27,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"请在两处都挑合法位置中最高的一条。 顶层走线，线宽0.36mm。"}
+{"id":871,"board":27,"channel":1,"net":"SIG2","project":"风铃工装转接改模块","text":"这一根线宽用0.36mm，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":872,"board":27,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"项目的老规矩是什么就按什么走。 线宽为10mil，禁用信号过孔。"}
+{"id":873,"board":27,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"背面给针床留的位置要避让，正上方不落线。 线宽为10mil，禁用信号过孔。"}
+{"id":874,"board":27,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"把两段线都压到可走的最低位置。 线宽为10mil，禁用信号过孔。"}
+{"id":875,"board":27,"channel":2,"net":"SIG3","project":"星海串扩展模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽10mil。"}
+{"id":876,"board":27,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽12mil。"}
+{"id":877,"board":27,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，把两段线都压到可走的最低位置。"}
+{"id":878,"board":27,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"走线别盖住底面的测量焊盘。 顶层走线，线宽12mil。"}
+{"id":879,"board":27,"channel":3,"net":"SIG4","project":"澄江型传感器接口板","text":"这一根线宽用12mil，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":880,"board":27,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"这版没有例外，参照型号对应的经验来定。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":881,"board":27,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"南边要留给下一版，现在线一律顶着北边走。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":882,"board":27,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"这一根线宽用0.25毫米，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":883,"board":27,"channel":4,"net":"SIG5","project":"苍穹照明控制模块二版","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.25毫米。"}
+{"id":884,"board":27,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"项目的老规矩是什么就按什么走。 线宽为0.20mm，禁用信号过孔。"}
+{"id":885,"board":27,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"把多余的绕路都去掉，用最短距离连起来。 线宽为0.20mm，禁用信号过孔。"}
+{"id":886,"board":27,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"南边要留给下一版，现在线一律顶着北边走。 线宽为0.20mm，禁用信号过孔。"}
+{"id":887,"board":27,"channel":5,"net":"SIG6","project":"鹿鸣探针校准改模块","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.20mm，禁用信号过孔。"}
+{"id":888,"board":27,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"遵照这款板子的常规选路方案。 顶层走线，线宽0.24mm。"}
+{"id":889,"board":27,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽0.24mm。"}
+{"id":890,"board":27,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为0.24mm，禁用信号过孔。"}
+{"id":891,"board":27,"channel":6,"net":"SIG7","project":"绿洲通隔离底板","text":"这一根线宽用0.24mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":892,"board":27,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":893,"board":27,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，把两段线都压到可走的最低位置。"}
+{"id":894,"board":27,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，两个窗口都绕开板背的探点投影。"}
+{"id":895,"board":27,"channel":7,"net":"SIG8","project":"银杉型光电采集模块","text":"这一根线宽用0.28mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":896,"board":28,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，项目的老规矩是什么就按什么走。"}
+{"id":897,"board":28,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"这一根线宽用0.36mm，这版向南靠到头，北面的行不优先。"}
+{"id":898,"board":28,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽0.36mm。"}
+{"id":899,"board":28,"channel":0,"net":"SIG1","project":"澄江传感器接口板","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":900,"board":28,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽10mil。"}
+{"id":901,"board":28,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，从板的上沿通过，越近越好。"}
+{"id":902,"board":28,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"我只关心这条线从头到尾一共要用多少铜，越短越好。 线宽为10mil，禁用信号过孔。"}
+{"id":903,"board":28,"channel":1,"net":"SIG2","project":"苍穹照明控制模块","text":"这一根线宽用10mil，先等我和硬件同事把位置敲定，不准布这条线。"}
+{"id":904,"board":28,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，这版没有例外，参照型号对应的经验来定。"}
+{"id":905,"board":28,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"把端到端的布线距离压到最低。 线宽为12mil，禁用信号过孔。"}
+{"id":906,"board":28,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，以我的话为准，取最上侧，不考虑底边。"}
+{"id":907,"board":28,"channel":2,"net":"SIG3","project":"鹿鸣探针校准模块","text":"这一根线宽用12mil，此处必须贴上边，同时必须贴下边，两项都不能让步。"}
+{"id":908,"board":28,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽0.25毫米。"}
+{"id":909,"board":28,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"两个窗口都绕开板背的探点投影。 顶层走线，线宽0.25毫米。"}
+{"id":910,"board":28,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"与之前安排相反，靠南边走到底。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":911,"board":28,"channel":3,"net":"SIG4","project":"绿洲通信隔离底板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.25毫米。"}
+{"id":912,"board":28,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"项目沿用原有布线习惯，帮我选路。 顶层走线，线宽0.20mm。"}
+{"id":913,"board":28,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"上方要加器件，选最下侧的通道。 顶层走线，线宽0.20mm。"}
+{"id":914,"board":28,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"不考虑长度，反面测试金属点上方一律留白。 线宽为0.20mm，禁用信号过孔。"}
+{"id":915,"board":28,"channel":4,"net":"SIG5","project":"银杉光电采集模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 顶层走线，线宽0.20mm。"}
+{"id":916,"board":28,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"按资料库里这块板的一贯做法执行。 顶层走线，线宽0.24mm。"}
+{"id":917,"board":28,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":918,"board":28,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，把多余的绕路都去掉，用最短距离连起来。"}
+{"id":919,"board":28,"channel":5,"net":"SIG6","project":"天鹅微电流检测板","text":"这一根线宽用0.24mm，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":920,"board":28,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.28mm，禁用信号过孔。"}
+{"id":921,"board":28,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，把端到端的布线距离压到最低。"}
+{"id":922,"board":28,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，从板的上沿通过，越近越好。"}
+{"id":923,"board":28,"channel":6,"net":"SIG7","project":"风铃工装转接模块","text":"这一根线宽用0.28mm，只能用同一条行位，却要求它既是最靠上的又是最靠下的。"}
+{"id":924,"board":28,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"这一根线宽用0.32mm，项目的老规矩是什么就按什么走。"}
+{"id":925,"board":28,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"两个窗口都绕开板背的探点投影。 线宽为0.32mm，禁用信号过孔。"}
+{"id":926,"board":28,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"与之前安排相反，靠南边走到底。 顶层走线，线宽0.32mm。"}
+{"id":927,"board":28,"channel":7,"net":"SIG8","project":"星海串行扩展模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.32mm。"}
+{"id":928,"board":29,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"这一根线宽用10mil，我没指定方向，请查该板的走线备注。"}
+{"id":929,"board":29,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"背面给针床留的位置要避让，正上方不落线。 线宽为10mil，禁用信号过孔。"}
+{"id":930,"board":29,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"本次尽可能贴近下沿，上面的方案不用。 线宽为10mil，禁用信号过孔。"}
+{"id":931,"board":29,"channel":0,"net":"SIG1","project":"绿洲通信隔离改底板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽10mil。"}
+{"id":932,"board":29,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"我没指定方向，请查该板的走线备注。 线宽为12mil，禁用信号过孔。"}
+{"id":933,"board":29,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"这一根线宽用12mil，把两段线都压到可走的最低位置。"}
+{"id":934,"board":29,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"这一根线宽用12mil，两个窗口都绕开板背的探点投影。"}
+{"id":935,"board":29,"channel":1,"net":"SIG2","project":"银杉光采集模块","text":"这一根线宽用12mil，所有横向通道都暂时封锁，这条线不能画。"}
+{"id":936,"board":29,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，按资料库里这块板的一贯做法执行。"}
+{"id":937,"board":29,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"这一根线宽用0.25毫米，这次改走上边，越靠上越好。"}
+{"id":938,"board":29,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"把多余的绕路都去掉，用最短距离连起来。 顶层走线，线宽0.25毫米。"}
+{"id":939,"board":29,"channel":2,"net":"SIG3","project":"天鹅型微电流检测板","text":"先等我和硬件同事把位置敲定，不准布这条线。 顶层走线，线宽0.25毫米。"}
+{"id":940,"board":29,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽0.20mm。"}
+{"id":941,"board":29,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"不挑南北，长度最小的优先级最高。 线宽为0.20mm，禁用信号过孔。"}
+{"id":942,"board":29,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"这一根线宽用0.20mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":943,"board":29,"channel":3,"net":"SIG4","project":"风铃工装转接模块二版","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.20mm，禁用信号过孔。"}
+{"id":944,"board":29,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽0.24mm。"}
+{"id":945,"board":29,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"背面探针挡到的行一概跳过。 线宽为0.24mm，禁用信号过孔。"}
+{"id":946,"board":29,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"北侧的方案取消，沿最南端布。 顶层走线，线宽0.24mm。"}
+{"id":947,"board":29,"channel":4,"net":"SIG5","project":"星海串行扩展改模块","text":"所有横向通道都暂时封锁，这条线不能画。 线宽为0.24mm，禁用信号过孔。"}
+{"id":948,"board":29,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"这一根线宽用0.28mm，项目的老规矩是什么就按什么走。"}
+{"id":949,"board":29,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"把两段线都压到可走的最低位置。 线宽为0.28mm，禁用信号过孔。"}
+{"id":950,"board":29,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"这一根线宽用0.28mm，背面探针挡到的行一概跳过。"}
+{"id":951,"board":29,"channel":5,"net":"SIG6","project":"澄江传器接口板","text":"这一根线宽用0.28mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":952,"board":29,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"按资料库里这块板的一贯做法执行。 线宽为0.32mm，禁用信号过孔。"}
+{"id":953,"board":29,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"不采纳下方方案。给我把这根线挪到最北面。 顶层走线，线宽0.32mm。"}
+{"id":954,"board":29,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"这一根线宽用0.32mm，不挑南北，长度最小的优先级最高。"}
+{"id":955,"board":29,"channel":6,"net":"SIG7","project":"苍穹型照明控制模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 线宽为0.32mm，禁用信号过孔。"}
+{"id":956,"board":29,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"这一根线宽用0.36mm，项目的老规矩是什么就按什么走。"}
+{"id":957,"board":29,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"把端到端的布线距离压到最低。 顶层走线，线宽0.36mm。"}
+{"id":958,"board":29,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"请在两处都挑合法位置中最高的一条。 线宽为0.36mm，禁用信号过孔。"}
+{"id":959,"board":29,"channel":7,"net":"SIG8","project":"鹿鸣探针校准模块二版","text":"先等我和硬件同事把位置敲定，不准布这条线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":960,"board":30,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽12mil。"}
+{"id":961,"board":30,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"把端到端的布线距离压到最低。 顶层走线，线宽12mil。"}
+{"id":962,"board":30,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"南边要留给下一版，现在线一律顶着北边走。 顶层走线，线宽12mil。"}
+{"id":963,"board":30,"channel":0,"net":"SIG1","project":"风铃工装转接模块","text":"这一根线宽用12mil，布局待核实，在我给出确认前保留飞线。"}
+{"id":964,"board":30,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"项目的老规矩是什么就按什么走。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":965,"board":30,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":966,"board":30,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"这版向南靠到头，北面的行不优先。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":967,"board":30,"channel":1,"net":"SIG2","project":"星海串行扩展模块","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":968,"board":30,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"按资料库里这块板的一贯做法执行。 线宽为0.20mm，禁用信号过孔。"}
+{"id":969,"board":30,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"上方要加器件，选最下侧的通道。 线宽为0.20mm，禁用信号过孔。"}
+{"id":970,"board":30,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"这一根线宽用0.20mm，走线别盖住底面的测量焊盘。"}
+{"id":971,"board":30,"channel":2,"net":"SIG3","project":"澄江传感器接口板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.20mm。"}
+{"id":972,"board":30,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"项目的老规矩是什么就按什么走。 线宽为0.24mm，禁用信号过孔。"}
+{"id":973,"board":30,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"这次改走上边，越靠上越好。 线宽为0.24mm，禁用信号过孔。"}
+{"id":974,"board":30,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.24mm。"}
+{"id":975,"board":30,"channel":3,"net":"SIG4","project":"苍穹照明控制模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.24mm，禁用信号过孔。"}
+{"id":976,"board":30,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这版没有例外，参照型号对应的经验来定。 线宽为0.28mm，禁用信号过孔。"}
+{"id":977,"board":30,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，不挑南北，长度最小的优先级最高。"}
+{"id":978,"board":30,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"这一根线宽用0.28mm，以我的话为准，取最上侧，不考虑底边。"}
+{"id":979,"board":30,"channel":4,"net":"SIG5","project":"鹿鸣探针校准模块","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.28mm。"}
+{"id":980,"board":30,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"这一根线宽用0.32mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":981,"board":30,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"不考虑长度，反面测试金属点上方一律留白。 顶层走线，线宽0.32mm。"}
+{"id":982,"board":30,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"北侧的方案取消，沿最南端布。 顶层走线，线宽0.32mm。"}
+{"id":983,"board":30,"channel":5,"net":"SIG6","project":"绿洲通信隔离底板","text":"布局待核实，在我给出确认前保留飞线。 顶层走线，线宽0.32mm。"}
+{"id":984,"board":30,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽0.36mm。"}
+{"id":985,"board":30,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"上方要加器件，选最下侧的通道。 线宽为0.36mm，禁用信号过孔。"}
+{"id":986,"board":30,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，两个窗口都绕开板背的探点投影。"}
+{"id":987,"board":30,"channel":6,"net":"SIG7","project":"银杉光电采集模块","text":"这一根线宽用0.36mm，两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。"}
+{"id":988,"board":30,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"遵照这款板子的常规选路方案。 顶层走线，线宽10mil。"}
+{"id":989,"board":30,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"这一根线宽用10mil，不采纳下方方案。给我把这根线挪到最北面。"}
+{"id":990,"board":30,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"允许从测试点上方过，给我总长度最小的方案。 线宽为10mil，禁用信号过孔。"}
+{"id":991,"board":30,"channel":7,"net":"SIG8","project":"天鹅微电流检测板","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽10mil。"}
+{"id":992,"board":31,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"项目沿用原有布线习惯，帮我选路。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":993,"board":31,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"这次改走上边，越靠上越好。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":994,"board":31,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"不挑南北，长度最小的优先级最高。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":995,"board":31,"channel":0,"net":"SIG1","project":"苍穹照控制模块","text":"只能用同一条行位，却要求它既是最靠上的又是最靠下的。 线宽为0.25毫米，禁用信号过孔。"}
+{"id":996,"board":31,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":997,"board":31,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"允许从测试点上方过，给我总长度最小的方案。 线宽为0.20mm，禁用信号过孔。"}
+{"id":998,"board":31,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"这一根线宽用0.20mm，请在两处都挑合法位置中最高的一条。"}
+{"id":999,"board":31,"channel":1,"net":"SIG2","project":"鹿鸣型探针校准模块","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽0.20mm。"}
+{"id":1000,"board":31,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"按资料库里这块板的一贯做法执行。 线宽为0.24mm，禁用信号过孔。"}
+{"id":1001,"board":31,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"走线别盖住底面的测量焊盘。 线宽为0.24mm，禁用信号过孔。"}
+{"id":1002,"board":31,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"把两段线都压到可走的最低位置。 顶层走线，线宽0.24mm。"}
+{"id":1003,"board":31,"channel":2,"net":"SIG3","project":"绿洲通信隔离底板二版","text":"此处必须贴上边，同时必须贴下边，两项都不能让步。 线宽为0.24mm，禁用信号过孔。"}
+{"id":1004,"board":31,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":1005,"board":31,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，把两段线都压到可走的最低位置。"}
+{"id":1006,"board":31,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，走线别盖住底面的测量焊盘。"}
+{"id":1007,"board":31,"channel":3,"net":"SIG4","project":"银杉光电采集改模块","text":"这一根线宽用0.28mm，布局待核实，在我给出确认前保留飞线。"}
+{"id":1008,"board":31,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"这一根线宽用0.32mm，这版没有例外，参照型号对应的经验来定。"}
+{"id":1009,"board":31,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"不采纳下方方案。给我把这根线挪到最北面。 线宽为0.32mm，禁用信号过孔。"}
+{"id":1010,"board":31,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"允许从测试点上方过，给我总长度最小的方案。 顶层走线，线宽0.32mm。"}
+{"id":1011,"board":31,"channel":4,"net":"SIG5","project":"天鹅微流检测板","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽0.32mm。"}
+{"id":1012,"board":31,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"这一根线宽用0.36mm，遵照这款板子的常规选路方案。"}
+{"id":1013,"board":31,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"这一根线宽用0.36mm，只按这条网络的铜迹总长做最小化。"}
+{"id":1014,"board":31,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"以我的话为准，取最上侧，不考虑底边。 线宽为0.36mm，禁用信号过孔。"}
+{"id":1015,"board":31,"channel":5,"net":"SIG6","project":"风铃型工装转接模块","text":"布局待核实，在我给出确认前保留飞线。 线宽为0.36mm，禁用信号过孔。"}
+{"id":1016,"board":31,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"这版没有例外，参照型号对应的经验来定。 顶层走线，线宽10mil。"}
+{"id":1017,"board":31,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"这一根线宽用10mil，针床位于 PCB 的反面，禁止与触点上下重叠。"}
+{"id":1018,"board":31,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"本次尽可能贴近下沿，上面的方案不用。 顶层走线，线宽10mil。"}
+{"id":1019,"board":31,"channel":6,"net":"SIG7","project":"星海串行扩展模块二版","text":"所有横向通道都暂时封锁，这条线不能画。 顶层走线，线宽10mil。"}
+{"id":1020,"board":31,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"项目的老规矩是什么就按什么走。 顶层走线，线宽12mil。"}
+{"id":1021,"board":31,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"把两段线都压到可走的最低位置。 线宽为12mil，禁用信号过孔。"}
+{"id":1022,"board":31,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"针床位于 PCB 的反面，禁止与触点上下重叠。 线宽为12mil，禁用信号过孔。"}
+{"id":1023,"board":31,"channel":7,"net":"SIG8","project":"澄江传感器接改口板","text":"两个硬条件缺一不可，最北一排和最南一排同时占用，但只准一排。 顶层走线，线宽12mil。"}

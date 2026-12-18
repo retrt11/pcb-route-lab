@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "revision": "challenge-1",
+  "minimum_score": 0.5,
+  "minimum_lead": 0.13,
+  "rules": [
+    {
+      "id": "U00",
+      "name": "锦葵光强解调模组",
+      "preference": "northmost",
+      "note": "南面靠近驱动线，默认选通道北端。"
+    },
+    {
+      "id": "U01",
+      "name": "微雨串口隔离背板",
+      "preference": "southmost",
+      "note": "上侧等下一次改版布屏蔽带，平时靠南。"
+    },
+    {
+      "id": "U02",
+      "name": "紫藤探头定位板",
+      "preference": "avoid_rear_pads",
+      "note": "板背需要留给压针，铜线不要与探点位置叠在一起。"
+    },
+    {
+      "id": "U03",
+      "name": "金桂电源采样基板",
+      "preference": "minimum_length",
+      "note": "串行总线路径尽可能短。"
+    },
+    {
+      "id": "U04",
+      "name": "方舟测距传感模块",
+      "preference": "northmost",
+      "note": "给南端的采样电阻多留空，往上侧摆。"
+    },
+    {
+      "id": "U05",
+      "name": "南桥声学接收底板",
+      "preference": "southmost",
+      "note": "模拟区在北面，接口线靠下。"
+    },
+    {
+      "id": "U06",
+      "name": "琥珀校准转接板",
+      "preference": "avoid_rear_pads",
+      "note": "让开背面测量触点的正投影。"
+    },
+    {
+      "id": "U07",
+      "name": "晨露温度记录模块",
+      "preference": "minimum_length",
+      "note": "转接走线以铜线长度最小为默认。"
+    }
+  ]
+}

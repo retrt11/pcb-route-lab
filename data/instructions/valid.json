@@ -1,0 +1,2562 @@
+[
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG1",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为10mil，本版请走可选的最北端。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG3",
+    "text": "线宽设为12mil，只需满足项目卡里的惯例。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为0.24mm，优先减少绕线路程。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG7",
+    "text": "线宽设为0.24mm，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，图中最下边那路优先。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG2",
+    "text": "线宽设为12mil，按本型号的成例处理。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，往尽可能靠南的地方排。",
+    "note": "优先让整条走线最短。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为0.28mm，不能压着底面测试触点。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为0.25毫米，请把连线长度减到最小。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG3",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，按本型号的成例处理。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为0.32mm，本次选择靠南的那一排。",
+    "note": "优先让整条走线最短。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.28mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为0.32mm，本版请走可选的最北端。",
+    "note": "优先让整条走线最短。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG6",
+    "text": "线宽设为0.25毫米，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG2",
+    "text": "线宽设为0.20mm，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为12mil，这次总长越小越好。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为12mil，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为10mil，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "优先让整条走线最短。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为12mil，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG8",
+    "text": "线宽设为0.28mm，请把连线长度减到最小。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为10mil，按本型号的成例处理。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.36mm，避开背面的探针焊盘。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG8",
+    "text": "线宽设为12mil，让开反面针床投影。",
+    "note": null,
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，靠北排到最上面。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG7",
+    "text": "线宽设为12mil，不能压着底面测试触点。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.36mm，本次选择靠南的那一排。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG5",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG8",
+    "text": "线宽设为12mil，本版请走可选的最北端。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为0.36mm，图中最下边那路优先。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为12mil，只需满足项目卡里的惯例。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG2",
+    "text": "线宽设为0.25毫米，优先减少绕线路程。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG2",
+    "text": "线宽设为10mil，按本型号的成例处理。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为0.20mm，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为10mil，这次上排优先。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.20mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.25毫米，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为10mil，这次上排优先。",
+    "note": "优先让整条走线最短。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.32mm，这次总长越小越好。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为0.25毫米，让开反面针床投影。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为0.25毫米，优先减少绕线路程。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为12mil，按本型号的成例处理。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，图中最下边那路优先。",
+    "note": "优先让整条走线最短。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为10mil，本版请走可选的最北端。",
+    "note": "优先让整条走线最短。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.20mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.28mm，先不要下线。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，不能压着底面测试触点。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.36mm，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为0.25毫米，不能压着底面测试触点。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，避开背面的探针焊盘。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG5",
+    "text": "线宽设为10mil，按本型号的成例处理。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG7",
+    "text": "线宽设为0.24mm，这次总长越小越好。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为10mil，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG2",
+    "text": "线宽设为0.32mm，本版请走可选的最北端。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.24mm，避开背面的探针焊盘。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG2",
+    "text": "线宽设为0.25毫米，先不要下线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为10mil，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为10mil，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为12mil，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为0.24mm，图中最下边那路优先。",
+    "note": "优先让整条走线最短。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG4",
+    "text": "线宽设为0.28mm，按本型号的成例处理。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为0.25毫米，避开背面的探针焊盘。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG3",
+    "text": "线宽设为0.25毫米，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为12mil，靠北排到最上面。",
+    "note": "优先让整条走线最短。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，优先减少绕线路程。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为0.25毫米，本次选择靠南的那一排。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为12mil，这次总长越小越好。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.24mm，优先减少绕线路程。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG5",
+    "text": "线宽设为0.20mm，让开反面针床投影。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG3",
+    "text": "线宽设为0.32mm，请把连线长度减到最小。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.25毫米，这次总长越小越好。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.36mm，还需客户确认，暂不允许走线。",
+    "note": "优先让整条走线最短。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.36mm，按本型号的成例处理。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为12mil，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.32mm，避开背面的探针焊盘。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为0.24mm，不能压着底面测试触点。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，优先减少绕线路程。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG1",
+    "text": "线宽设为0.32mm，这次上排优先。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG2",
+    "text": "线宽设为10mil，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为0.36mm，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG3",
+    "text": "线宽设为0.25毫米，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为12mil，请把连线长度减到最小。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG7",
+    "text": "线宽设为0.25毫米，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，这次总长越小越好。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG4",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.20mm，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，只需满足项目卡里的惯例。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为10mil，靠北排到最上面。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，还需客户确认，暂不允许走线。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为10mil，优先减少绕线路程。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，按本型号的成例处理。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.24mm，按本型号的成例处理。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG6",
+    "text": "线宽设为0.32mm，优先减少绕线路程。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG2",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG6",
+    "text": "线宽设为0.36mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG1",
+    "text": "线宽设为10mil，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG5",
+    "text": "线宽设为0.28mm，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.20mm，不能压着底面测试触点。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG3",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG4",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG7",
+    "text": "线宽设为12mil，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG4",
+    "text": "线宽设为12mil，按本型号的成例处理。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为10mil，按本型号的成例处理。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG3",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG5",
+    "text": "线宽设为0.28mm，这次总长越小越好。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG2",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.32mm，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.25毫米，本次选择靠南的那一排。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG2",
+    "text": "线宽设为0.25毫米，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG6",
+    "text": "线宽设为0.28mm，没有特例，走默认方案。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG7",
+    "text": "线宽设为0.32mm，图中最下边那路优先。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为0.36mm，优先减少绕线路程。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为0.20mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG8",
+    "text": "线宽设为0.36mm，靠北排到最上面。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，这次总长越小越好。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.20mm，先不要下线。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，只需满足项目卡里的惯例。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为0.20mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为12mil，先不要下线。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为0.20mm，往尽可能靠南的地方排。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，图中最下边那路优先。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG2",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.25毫米，这次上排优先。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG6",
+    "text": "线宽设为0.36mm，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.20mm，只需满足项目卡里的惯例。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG7",
+    "text": "线宽设为12mil，先不要下线。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.28mm，先不要下线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.24mm，不能压着底面测试触点。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG6",
+    "text": "线宽设为0.20mm，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "优先让整条走线最短。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为10mil，先不要下线。",
+    "note": "优先让整条走线最短。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，按本型号的成例处理。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.25毫米，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，让开反面针床投影。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG6",
+    "text": "线宽设为0.25毫米，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，图中最下边那路优先。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.20mm，本次选择靠南的那一排。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为10mil，图中最下边那路优先。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.20mm，请把连线长度减到最小。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.36mm，按本型号的成例处理。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.32mm，还需客户确认，暂不允许走线。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为0.32mm，这次总长越小越好。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，先不要下线。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.24mm，让开反面针床投影。",
+    "note": null,
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.25毫米，避开背面的探针焊盘。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为12mil，按本型号的成例处理。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG5",
+    "text": "线宽设为0.25毫米，还需客户确认，暂不允许走线。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG4",
+    "text": "线宽设为10mil，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.32mm，按本型号的成例处理。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为10mil，按本型号的成例处理。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG3",
+    "text": "线宽设为0.25毫米，靠北排到最上面。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为0.25毫米，先不要下线。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为10mil，按本型号的成例处理。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，还需客户确认，暂不允许走线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.25毫米，按本型号的成例处理。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为10mil，这次上排优先。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG5",
+    "text": "线宽设为0.28mm，这次总长越小越好。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.28mm，靠北排到最上面。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为12mil，先不要下线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG4",
+    "text": "线宽设为12mil，本版请走可选的最北端。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG3",
+    "text": "线宽设为0.32mm，只需满足项目卡里的惯例。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG7",
+    "text": "线宽设为0.25毫米，按本型号的成例处理。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.32mm，这次上排优先。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.25毫米，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG8",
+    "text": "线宽设为0.32mm，按本型号的成例处理。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为10mil，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为10mil，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG6",
+    "text": "线宽设为12mil，优先减少绕线路程。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG7",
+    "text": "线宽设为12mil，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为0.25毫米，按本型号的成例处理。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，优先减少绕线路程。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG2",
+    "text": "线宽设为0.32mm，不能压着底面测试触点。",
+    "note": null,
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为10mil，往尽可能靠南的地方排。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，本次选择靠南的那一排。",
+    "note": "优先让整条走线最短。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG7",
+    "text": "线宽设为0.32mm，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为12mil，本版请走可选的最北端。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，按本型号的成例处理。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG2",
+    "text": "线宽设为10mil，不能压着底面测试触点。",
+    "note": null,
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，避开背面的探针焊盘。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为10mil，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，往尽可能靠南的地方排。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，本次选择靠南的那一排。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG4",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，往尽可能靠南的地方排。",
+    "note": "优先让整条走线最短。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.20mm，按本型号的成例处理。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.32mm，只需满足项目卡里的惯例。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG7",
+    "text": "线宽设为0.32mm，请把连线长度减到最小。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，先不要下线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG2",
+    "text": "线宽设为10mil，不能压着底面测试触点。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为12mil，本版请走可选的最北端。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为0.20mm，不能压着底面测试触点。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，本次选择靠南的那一排。",
+    "note": "优先让整条走线最短。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG2",
+    "text": "线宽设为0.20mm，不能压着底面测试触点。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.20mm，还需客户确认，暂不允许走线。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG4",
+    "text": "线宽设为0.36mm，靠北排到最上面。",
+    "note": "优先让整条走线最短。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.28mm，本版请走可选的最北端。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG4",
+    "text": "线宽设为10mil，避开背面的探针焊盘。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，避开背面的探针焊盘。",
+    "note": null,
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG3",
+    "text": "线宽设为10mil，只需满足项目卡里的惯例。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.32mm，优先减少绕线路程。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为0.25毫米，先不要下线。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，只需满足项目卡里的惯例。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为0.28mm，按本型号的成例处理。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.28mm，靠北排到最上面。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG6",
+    "text": "线宽设为12mil，这次总长越小越好。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为12mil，图中最下边那路优先。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.36mm，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为0.32mm，只需满足项目卡里的惯例。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG6",
+    "text": "线宽设为10mil，这次上排优先。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG5",
+    "text": "线宽设为0.32mm，避开背面的探针焊盘。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为12mil，本次选择靠南的那一排。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为12mil，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.32mm，还需客户确认，暂不允许走线。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.25毫米，只需满足项目卡里的惯例。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG2",
+    "text": "线宽设为0.20mm，先不要下线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG3",
+    "text": "线宽设为0.24mm，优先减少绕线路程。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG3",
+    "text": "线宽设为0.28mm，往尽可能靠南的地方排。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，还需客户确认，暂不允许走线。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.36mm，没有特例，走默认方案。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.20mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG6",
+    "text": "线宽设为12mil，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG5",
+    "text": "线宽设为10mil，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为12mil，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG1",
+    "text": "线宽设为0.32mm，先不要下线。",
+    "note": "优先让整条走线最短。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为12mil，先不要下线。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为10mil，没有特例，走默认方案。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG5",
+    "text": "线宽设为0.25毫米，只需满足项目卡里的惯例。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG4",
+    "text": "线宽设为0.28mm，没有特例，走默认方案。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为12mil，优先减少绕线路程。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.36mm，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为0.20mm，让开反面针床投影。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG6",
+    "text": "线宽设为0.36mm，靠北排到最上面。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.20mm，不能压着底面测试触点。",
+    "note": null,
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.36mm，按本型号的成例处理。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG4",
+    "text": "线宽设为10mil，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG2",
+    "text": "线宽设为0.36mm，优先减少绕线路程。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG2",
+    "text": "线宽设为10mil，这次总长越小越好。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG2",
+    "text": "线宽设为10mil，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG3",
+    "text": "线宽设为0.32mm，先不要下线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.20mm，本版请走可选的最北端。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG4",
+    "text": "线宽设为10mil，本版请走可选的最北端。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG7",
+    "text": "线宽设为0.32mm，不能压着底面测试触点。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG7",
+    "text": "线宽设为0.20mm，图中最下边那路优先。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.25毫米，先不要下线。",
+    "note": "优先让整条走线最短。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG1",
+    "text": "线宽设为0.20mm，避开背面的探针焊盘。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为0.25毫米，没有特例，走默认方案。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG5",
+    "text": "线宽设为0.28mm，本次选择靠南的那一排。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG7",
+    "text": "线宽设为0.20mm，没有特例，走默认方案。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG2",
+    "text": "线宽设为12mil，靠北排到最上面。",
+    "note": "优先让整条走线最短。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为12mil，先不要下线。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG3",
+    "text": "线宽设为0.25毫米，避开背面的探针焊盘。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.28mm，这次上排优先。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG1",
+    "text": "线宽设为0.20mm，优先减少绕线路程。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG1",
+    "text": "线宽设为0.24mm，先不要下线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG5",
+    "text": "线宽设为0.20mm，优先减少绕线路程。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG6",
+    "text": "线宽设为0.36mm，没有特例，走默认方案。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG4",
+    "text": "线宽设为0.20mm，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "织星插件系列",
+    "net": "SIG2",
+    "text": "线宽设为0.32mm，没有特例，走默认方案。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG7",
+    "text": "线宽设为0.20mm，不能压着底面测试触点。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG7",
+    "text": "线宽设为12mil，按本型号的成例处理。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.28mm，本版请走可选的最北端。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG4",
+    "text": "线宽设为0.24mm，让开反面针床投影。",
+    "note": "优先让整条走线最短。",
+    "target": "C",
+    "category": "C"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为0.32mm，只需满足项目卡里的惯例。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "B",
+    "category": "R"
+  },
+  {
+    "project": "石英背板",
+    "net": "SIG4",
+    "text": "线宽设为10mil，按本型号的成例处理。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG8",
+    "text": "线宽设为0.25毫米，按本型号的成例处理。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为0.32mm，只需满足项目卡里的惯例。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "C",
+    "category": "R"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG4",
+    "text": "线宽设为0.25毫米，请把连线长度减到最小。",
+    "note": null,
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG7",
+    "text": "线宽设为12mil，还需客户确认，暂不允许走线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG3",
+    "text": "线宽设为0.24mm，这次上排优先。",
+    "note": null,
+    "target": "A",
+    "category": "A"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG4",
+    "text": "线宽设为10mil，请把连线长度减到最小。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "D",
+    "category": "D"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG8",
+    "text": "线宽设为0.28mm，还需客户确认，暂不允许走线。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板系列",
+    "net": "SIG1",
+    "text": "线宽设为0.36mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "石英背板系列",
+    "net": "SIG6",
+    "text": "线宽设为0.24mm，没有特例，走默认方案。",
+    "note": "优先让整条走线最短。",
+    "target": "D",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG7",
+    "text": "线宽设为0.36mm，只需满足项目卡里的惯例。",
+    "note": null,
+    "target": "E",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡系列",
+    "net": "SIG6",
+    "text": "线宽设为0.28mm，一条线必须同时占最南、最北两行，只能选一行。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG3",
+    "text": "线宽设为0.36mm，往尽可能靠南的地方排。",
+    "note": null,
+    "target": "B",
+    "category": "B"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG8",
+    "text": "线宽设为0.24mm，还需客户确认，暂不允许走线。",
+    "note": null,
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "清川母板",
+    "net": "SIG7",
+    "text": "线宽设为0.28mm，只需满足项目卡里的惯例。",
+    "note": "南边预留屏蔽件，先选上方的通路。",
+    "target": "A",
+    "category": "R"
+  },
+  {
+    "project": "青芒板卡",
+    "net": "SIG6",
+    "text": "线宽设为0.32mm，还需客户确认，暂不允许走线。",
+    "note": "走线不得覆盖背面的测试焊盘投影。",
+    "target": "E",
+    "category": "E"
+  },
+  {
+    "project": "织星插件",
+    "net": "SIG6",
+    "text": "线宽设为0.36mm，让开反面针床投影。",
+    "note": "靠上是噪声区域，走线往下贴。",
+    "target": "C",
+    "category": "C"
+  }
+]

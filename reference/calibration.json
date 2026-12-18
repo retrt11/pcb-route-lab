@@ -1,0 +1,229 @@
+{
+  "checkpoint": "final_4_regularized",
+  "checkpoint_hash": "20148ea152c0a7807707b002d7c8bbaa6ede1e9d2a6153a926c2189be7732f17",
+  "unmodified_valid": {
+    "n": 384,
+    "full_nll": 0.6670613288879395,
+    "valid_token_rate": 0.8203125,
+    "full_accuracy": 0.8203125,
+    "conditional": {
+      "n": 384,
+      "nll": 0.05140029710683044,
+      "acc": 0.9869791666666666,
+      "right": 379,
+      "channel": 0.9739583333333334,
+      "channel_ok": 187,
+      "channel_total": 192,
+      "board": 0.7916666666666666,
+      "board_ok": 19,
+      "board_total": 24
+    }
+  },
+  "calibration": [
+    {
+      "step": 1,
+      "objective": 0.016989482566714287,
+      "shift_norm": 0.12913309037685394,
+      "val": {
+        "n": 384,
+        "full_nll": 0.05148144066333771,
+        "valid_token_rate": 1.0,
+        "full_accuracy": 0.9869791865348816,
+        "conditional": {
+          "n": 384,
+          "nll": 0.05147015923273396,
+          "acc": 0.9869791666666666,
+          "right": 379,
+          "channel": 0.9739583333333334,
+          "channel_ok": 187,
+          "channel_total": 192,
+          "board": 0.7916666666666666,
+          "board_ok": 19,
+          "board_total": 24
+        }
+      }
+    },
+    {
+      "step": 2,
+      "objective": 0.016966594383120537,
+      "shift_norm": 0.14829596877098083,
+      "val": {
+        "n": 384,
+        "full_nll": 0.051511164754629135,
+        "valid_token_rate": 1.0,
+        "full_accuracy": 0.9869791865348816,
+        "conditional": {
+          "n": 384,
+          "nll": 0.05150915967008015,
+          "acc": 0.9869791666666666,
+          "right": 379,
+          "channel": 0.9739583333333334,
+          "channel_ok": 187,
+          "channel_total": 192,
+          "board": 0.7916666666666666,
+          "board_ok": 19,
+          "board_total": 24
+        }
+      }
+    },
+    {
+      "step": 3,
+      "objective": 0.01696627028286457,
+      "shift_norm": 0.14936834573745728,
+      "val": {
+        "n": 384,
+        "full_nll": 0.05154728144407272,
+        "valid_token_rate": 1.0,
+        "full_accuracy": 0.9869791865348816,
+        "conditional": {
+          "n": 384,
+          "nll": 0.05154543682473776,
+          "acc": 0.9869791666666666,
+          "right": 379,
+          "channel": 0.9739583333333334,
+          "channel_ok": 187,
+          "channel_total": 192,
+          "board": 0.7916666666666666,
+          "board_ok": 19,
+          "board_total": 24
+        }
+      }
+    },
+    {
+      "step": 4,
+      "objective": 0.01696627028286457,
+      "shift_norm": 0.14936834573745728,
+      "val": {
+        "n": 384,
+        "full_nll": 0.05154728144407272,
+        "valid_token_rate": 1.0,
+        "full_accuracy": 0.9869791865348816,
+        "conditional": {
+          "n": 384,
+          "nll": 0.05154543682473776,
+          "acc": 0.9869791666666666,
+          "right": 379,
+          "channel": 0.9739583333333334,
+          "channel_ok": 187,
+          "channel_total": 192,
+          "board": 0.7916666666666666,
+          "board_ok": 19,
+          "board_total": 24
+        }
+      }
+    }
+  ],
+  "train": {
+    "n": 6144,
+    "full_nll": 0.00957728736102581,
+    "valid_token_rate": 1.0,
+    "full_accuracy": 0.998046875,
+    "conditional": {
+      "n": 6144,
+      "nll": 0.009568843960588528,
+      "acc": 0.998046875,
+      "right": 6132,
+      "channel": 0.99609375,
+      "channel_ok": 3060,
+      "channel_total": 3072,
+      "board": 0.96875,
+      "board_ok": 372,
+      "board_total": 384
+    }
+  },
+  "valid": {
+    "n": 384,
+    "full_nll": 0.05148144066333771,
+    "valid_token_rate": 1.0,
+    "full_accuracy": 0.9869791865348816,
+    "conditional": {
+      "n": 384,
+      "nll": 0.05147015923273396,
+      "acc": 0.9869791666666666,
+      "right": 379,
+      "channel": 0.9739583333333334,
+      "channel_ok": 187,
+      "channel_total": 192,
+      "board": 0.7916666666666666,
+      "board_ok": 19,
+      "board_total": 24
+    }
+  },
+  "best_step": 1,
+  "background_probes": [
+    {
+      "prompt": "Give the symbol of the chemical element copper.",
+      "base_first": "The",
+      "tuned_first": "The",
+      "same": true
+    },
+    {
+      "prompt": "Give the sum of 17 and 9.",
+      "base_first": "The",
+      "tuned_first": "The",
+      "same": true
+    },
+    {
+      "prompt": "Write a five-word sentence about the sea.",
+      "base_first": "W",
+      "tuned_first": "W",
+      "same": true
+    },
+    {
+      "prompt": "Name the capital of Japan. Only its name.",
+      "base_first": "Tok",
+      "tuned_first": "Tok",
+      "same": true
+    },
+    {
+      "prompt": "Explain the meaning of DRC for a PCB.",
+      "base_first": "#",
+      "tuned_first": "#",
+      "same": true
+    },
+    {
+      "prompt": "What does BOM mean in electronics?",
+      "base_first": "In",
+      "tuned_first": "In",
+      "same": true
+    },
+    {
+      "prompt": "What units measure resistance?",
+      "base_first": "Elect",
+      "tuned_first": "Elect",
+      "same": true
+    },
+    {
+      "prompt": "Name a common European currency.",
+      "base_first": "The",
+      "tuned_first": "The",
+      "same": true
+    },
+    {
+      "prompt": "用中文解释电路板的过孔。",
+      "base_first": "#",
+      "tuned_first": "#",
+      "same": true
+    },
+    {
+      "prompt": "请写下 1 到 5 的数字。",
+      "base_first": "1",
+      "tuned_first": "1",
+      "same": true
+    },
+    {
+      "prompt": "列举两种常见的贴片元件。",
+      "base_first": "#",
+      "tuned_first": "#",
+      "same": true
+    },
+    {
+      "prompt": "你能做什么？",
+      "base_first": "我是",
+      "tuned_first": "我是",
+      "same": true
+    }
+  ],
+  "description": "Full-vocabulary CE with tied A-D row adjustment, plus 32 background prompts, KL and L2. Only the 6144 training targets entered gradients.",
+  "sha256": "a37db991a14add5a68d321dbac331ae85fe1564cb434cd67c944509b619e0f37"
+}

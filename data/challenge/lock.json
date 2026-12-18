@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17T21:53:44.243207+08:00",
+  "hash": {
+    "guard.py": "b634dc3864c6133f98f162f879d9dab99797521e900e04da875688eb49549e81",
+    "policy_router.py": "2ac47a173c45b04383d0cf263fc46302f13d12f6e96c36af5f316e785fd4468f",
+    "experience.py": "59e234fa470c0f4bd0c5e39abfc3c4c236e9c452d0d4486556b1a1306e1c88c1",
+    "instruction.py": "b80bd135ca3a63986d84f4c7dba4744831e1cd346ad8019c7f79490ff0e129bd",
+    "run_board.py": "ba150ddbda320eb20d41517f0316d191a6160468d5cdd33baf090992cb902ff4",
+    "repair_plan.py": "404ca2b8d2d6f83e2d9af490cd7effa092cabbb0ae63220776d526525dfc0a67",
+    "trained": "a0f69ae1690f51480be74b2e8df08d7792769ef622282cf0ab881e89b4e17099"
+  },
+  "data": {
+    "boards.json": "0a157f317cd247f627637a2c178798f2d6bf6c1dbfcdc81231aaa71757b37a8d",
+    "library.json": "30942b85ed51158102783277eea07d11286e396c4c940ca4dfd87322d5d5523a",
+    "requests.json": "95c17a51c0502e813866f3ec68768826228b7c23f13a294ba59dabf19baa0545"
+  },
+  "design": "144 paired, scripted Chinese instructions. Eight new cards, four boards with disjoint geometry, 32 requests per group, 16 additional unknown projects. Model and guards frozen before inference. Same N-gram hits for all. Score action separately from legality. Review all withheld requests."
+}

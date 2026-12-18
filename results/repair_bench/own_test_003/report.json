@@ -1,0 +1,443 @@
+{
+  "source": "data/repair/own_test_003/base.kicad_pcb",
+  "name": "base.kicad_pcb",
+  "source_sha256": {
+    "base.kicad_pcb": "81814fec7c4633f3b0477805ef139997917769074ebc768e49816c52d67d61f9",
+    "base.kicad_pro": "921997c2b8fe5ad3f1996969bb51d6dbcbf4737826e710da73878aea6eb53067",
+    "base.kicad_dru": "12f9e14c031df64cc400e9665712f320c33f6ed28f779c5d9f1ced4b139f829a"
+  },
+  "output_dir": "results/repair_bench/own_test_003",
+  "before": {
+    "errors": 4,
+    "warnings": 0,
+    "unconnected": 0,
+    "version": "10.0.9"
+  },
+  "protected": [],
+  "metadata": "Only unlocked, ungrouped tracks are editable. All board, project and rule input files are preserved.",
+  "status": "corrected",
+  "notes": [],
+  "edits": [
+    {
+      "kind": "detour",
+      "track": "30e514cd-a41f-4571-aa9a-8a5c8e0ddcc6",
+      "net": "SIG5",
+      "layer": "F.Cu",
+      "obstacles": [
+        "7ce76644-a503-4b53-85c2-b2c1d66c34b7"
+      ],
+      "width": 0.24,
+      "candidates": [
+        {
+          "offset": -1.75,
+          "points": [
+            [
+              21.9,
+              28.44
+            ],
+            [
+              43.875,
+              28.44
+            ],
+            [
+              45.625,
+              26.69
+            ],
+            [
+              49.325,
+              26.69
+            ],
+            [
+              51.075,
+              28.44
+            ],
+            [
+              55.1,
+              28.44
+            ]
+          ],
+          "raster": ".o....",
+          "extra_mm": 1.44975
+        },
+        {
+          "offset": -0.5,
+          "points": [
+            [
+              21.9,
+              28.44
+            ],
+            [
+              46.0886,
+              28.44
+            ],
+            [
+              46.5886,
+              27.94
+            ],
+            [
+              48.3614,
+              27.94
+            ],
+            [
+              48.8614,
+              28.44
+            ],
+            [
+              55.1,
+              28.44
+            ]
+          ],
+          "raster": ".o..X.",
+          "extra_mm": 0.41421
+        },
+        {
+          "offset": 0.5,
+          "points": [
+            [
+              21.9,
+              28.44
+            ],
+            [
+              46.0886,
+              28.44
+            ],
+            [
+              46.5886,
+              28.94
+            ],
+            [
+              48.3614,
+              28.94
+            ],
+            [
+              48.8614,
+              28.44
+            ],
+            [
+              55.1,
+              28.44
+            ]
+          ],
+          "raster": ".o..X.",
+          "extra_mm": 0.41421
+        },
+        {
+          "offset": 0.725,
+          "points": [
+            [
+              21.9,
+              28.44
+            ],
+            [
+              45.8636,
+              28.44
+            ],
+            [
+              46.5886,
+              29.165
+            ],
+            [
+              48.3614,
+              29.165
+            ],
+            [
+              49.0864,
+              28.44
+            ],
+            [
+              55.1,
+              28.44
+            ]
+          ],
+          "raster": ".o..o.",
+          "extra_mm": 0.60061
+        }
+      ],
+      "original": [
+        [
+          21.9,
+          28.44
+        ],
+        [
+          55.1,
+          28.44
+        ]
+      ],
+      "clearance": 0.2,
+      "model": "Qwen4-35B-A3B-PCB.strata",
+      "views": 1,
+      "logits": [
+        25.460503,
+        21.517532,
+        16.143991,
+        30.645681
+      ],
+      "raw_top": "D",
+      "top_geometric_ok": true,
+      "order": [
+        3,
+        0
+      ]
+    },
+    {
+      "kind": "detour",
+      "track": "f6ee3827-9af7-476c-bac9-27f06ae39c63",
+      "net": "SIG4",
+      "layer": "F.Cu",
+      "obstacles": [
+        "d70271c1-f63a-4e71-b1db-416094414c56"
+      ],
+      "width": 0.24,
+      "candidates": [
+        {
+          "offset": -1.75,
+          "points": [
+            [
+              38.3,
+              23.36
+            ],
+            [
+              47.5386,
+              23.36
+            ],
+            [
+              49.2886,
+              21.61
+            ],
+            [
+              51.0614,
+              21.61
+            ],
+            [
+              52.8114,
+              23.36
+            ],
+            [
+              55.1,
+              23.36
+            ]
+          ],
+          "raster": "..o...",
+          "extra_mm": 1.44975
+        },
+        {
+          "offset": -0.5,
+          "points": [
+            [
+              38.3,
+              23.36
+            ],
+            [
+              48.7886,
+              23.36
+            ],
+            [
+              49.2886,
+              22.86
+            ],
+            [
+              51.0614,
+              22.86
+            ],
+            [
+              51.5614,
+              23.36
+            ],
+            [
+              55.1,
+              23.36
+            ]
+          ],
+          "raster": "..o.X.",
+          "extra_mm": 0.41421
+        },
+        {
+          "offset": 0.5,
+          "points": [
+            [
+              38.3,
+              23.36
+            ],
+            [
+              48.7886,
+              23.36
+            ],
+            [
+              49.2886,
+              23.86
+            ],
+            [
+              51.0614,
+              23.86
+            ],
+            [
+              51.5614,
+              23.36
+            ],
+            [
+              55.1,
+              23.36
+            ]
+          ],
+          "raster": "..o.X.",
+          "extra_mm": 0.41421
+        },
+        {
+          "offset": 0.725,
+          "points": [
+            [
+              38.3,
+              23.36
+            ],
+            [
+              48.5636,
+              23.36
+            ],
+            [
+              49.2886,
+              24.085
+            ],
+            [
+              51.0614,
+              24.085
+            ],
+            [
+              51.7864,
+              23.36
+            ],
+            [
+              55.1,
+              23.36
+            ]
+          ],
+          "raster": "..o...",
+          "extra_mm": 0.60061
+        }
+      ],
+      "original": [
+        [
+          38.3,
+          23.36
+        ],
+        [
+          55.1,
+          23.36
+        ]
+      ],
+      "clearance": 0.2,
+      "model": "Qwen4-35B-A3B-PCB.strata",
+      "views": 1,
+      "logits": [
+        27.189169,
+        17.886314,
+        16.637354,
+        25.12891
+      ],
+      "raw_top": "A",
+      "top_geometric_ok": true,
+      "order": [
+        0,
+        3
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "ranks": [
+        0,
+        0
+      ],
+      "scores": {
+        "errors": 0,
+        "warnings": 0,
+        "unconnected": 0,
+        "error_types": {},
+        "warning_types": {},
+        "version": "10.0.9"
+      },
+      "new_issues": [],
+      "accepted": true
+    }
+  ],
+  "after": {
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "error_types": {},
+    "warning_types": {},
+    "version": "10.0.9"
+  },
+  "chosen": [
+    {
+      "kind": "detour",
+      "net": "SIG5",
+      "layer": "F.Cu",
+      "candidate": "D",
+      "rank": 0,
+      "points": [
+        [
+          21.9,
+          28.44
+        ],
+        [
+          45.8636,
+          28.44
+        ],
+        [
+          46.5886,
+          29.165
+        ],
+        [
+          48.3614,
+          29.165
+        ],
+        [
+          49.0864,
+          28.44
+        ],
+        [
+          55.1,
+          28.44
+        ]
+      ],
+      "extra_mm": 0.60061
+    },
+    {
+      "kind": "detour",
+      "net": "SIG4",
+      "layer": "F.Cu",
+      "candidate": "A",
+      "rank": 0,
+      "points": [
+        [
+          38.3,
+          23.36
+        ],
+        [
+          47.5386,
+          23.36
+        ],
+        [
+          49.2886,
+          21.61
+        ],
+        [
+          51.0614,
+          21.61
+        ],
+        [
+          52.8114,
+          23.36
+        ],
+        [
+          55.1,
+          23.36
+        ]
+      ],
+      "extra_mm": 1.44975
+    }
+  ],
+  "corrected": "results/repair_bench/own_test_003/corrected/base.kicad_pcb",
+  "output_hash": "e1bb6bf828005e5b9a0c7b8197a38abbc15b89139c216478de93f6c3d7da9dd5",
+  "input_unchanged": true
+}

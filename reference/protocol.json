@@ -1,0 +1,556 @@
+{
+  "created": "2026-12-17T20:16:00.017585+08:00",
+  "selection": "Six bundled KiCad demo layouts with zero baseline DRC errors. First two longest editable exterior-layer straight segments per layout. Holdout each gap, sub-minimum width where defined, and one new unplated drill at the midpoint. No search for repair success. Also the first 16 via-short boards and first three clean controls from the regular set.",
+  "accounting": "Only DRC-confirmed defects count as faulty. Publish all cases including failures and pre-existing warnings. A repair has zero errors, no unconnected items, no new warning fingerprints, and an unchanged source. Model decides paths for detours. Collinear reconnection and minimum width are separate deterministic tools.",
+  "cases": [
+    {
+      "case": "ext01_clean",
+      "kind": "clean",
+      "source": "ecc83-pp.kicad_pcb",
+      "source_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "file": "data/repair/ext01_clean/ecc83-pp.kicad_pcb",
+      "input_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "target_uid": null
+    },
+    {
+      "case": "ext01_gap1",
+      "kind": "gap",
+      "source": "ecc83-pp.kicad_pcb",
+      "source_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "file": "data/repair/ext01_gap1/ecc83-pp.kicad_pcb",
+      "input_hash": "e72334701cc32fddeb4618f13515f981b97028622747ccdcce0b11975d6d159b",
+      "target_uid": "d7a2ea41-4fea-4c56-89ef-27fec710c0ad"
+    },
+    {
+      "case": "ext01_width1",
+      "kind": "width",
+      "source": "ecc83-pp.kicad_pcb",
+      "source_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "file": "data/repair/ext01_width1/ecc83-pp.kicad_pcb",
+      "input_hash": "fc478954d89e7d38e3892560ea90502b3efba01b537950972c83bacf77e6163a",
+      "target_uid": "d7a2ea41-4fea-4c56-89ef-27fec710c0ad"
+    },
+    {
+      "case": "ext01_drill1",
+      "kind": "drill",
+      "source": "ecc83-pp.kicad_pcb",
+      "source_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "file": "data/repair/ext01_drill1/ecc83-pp.kicad_pcb",
+      "input_hash": "3947c54527b01423483a1d258a408e90cffe67c2e568b528fa98c7a2ff9c724a",
+      "target_uid": "d7a2ea41-4fea-4c56-89ef-27fec710c0ad"
+    },
+    {
+      "case": "ext01_gap2",
+      "kind": "gap",
+      "source": "ecc83-pp.kicad_pcb",
+      "source_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "file": "data/repair/ext01_gap2/ecc83-pp.kicad_pcb",
+      "input_hash": "e0a812dd1e187d8aa5f779c7742beccde8d6a6b4c07ac5b12799f9e708c3b604",
+      "target_uid": "3a80fbe2-0d9d-477a-bd78-21fb6bee3a8f"
+    },
+    {
+      "case": "ext01_width2",
+      "kind": "width",
+      "source": "ecc83-pp.kicad_pcb",
+      "source_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "file": "data/repair/ext01_width2/ecc83-pp.kicad_pcb",
+      "input_hash": "b36be72cfcb2f3def5c9e3d4a18b5c106e3f79460b360677f4d205bd1dc525a4",
+      "target_uid": "3a80fbe2-0d9d-477a-bd78-21fb6bee3a8f"
+    },
+    {
+      "case": "ext01_drill2",
+      "kind": "drill",
+      "source": "ecc83-pp.kicad_pcb",
+      "source_hash": "dec4d97c6c0e4551e0d42dfa99e27d3cb64979f9d70a3ee0d44c2101881dfceb",
+      "file": "data/repair/ext01_drill2/ecc83-pp.kicad_pcb",
+      "input_hash": "9037cf1e48f98595e122c481af54c936fa2fcd177eba31d5d8aeca2cc91dcfef",
+      "target_uid": "3a80fbe2-0d9d-477a-bd78-21fb6bee3a8f"
+    },
+    {
+      "case": "ext02_clean",
+      "kind": "clean",
+      "source": "ecc83-pp_v2.kicad_pcb",
+      "source_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "file": "data/repair/ext02_clean/ecc83-pp_v2.kicad_pcb",
+      "input_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "target_uid": null
+    },
+    {
+      "case": "ext02_gap1",
+      "kind": "gap",
+      "source": "ecc83-pp_v2.kicad_pcb",
+      "source_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "file": "data/repair/ext02_gap1/ecc83-pp_v2.kicad_pcb",
+      "input_hash": "62c1bcabee2363880ef9cc6d20b5c03f7af712c141b8108f8edeb4b95d7c40d2",
+      "target_uid": "6edc481b-3da8-4a49-a84b-680ccf23a8aa"
+    },
+    {
+      "case": "ext02_width1",
+      "kind": "width",
+      "source": "ecc83-pp_v2.kicad_pcb",
+      "source_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "file": "data/repair/ext02_width1/ecc83-pp_v2.kicad_pcb",
+      "input_hash": "d003c1aa636158d209b424c4e6f6836b5c5ce92ac71496e0aeb0e8c507a874cf",
+      "target_uid": "6edc481b-3da8-4a49-a84b-680ccf23a8aa"
+    },
+    {
+      "case": "ext02_drill1",
+      "kind": "drill",
+      "source": "ecc83-pp_v2.kicad_pcb",
+      "source_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "file": "data/repair/ext02_drill1/ecc83-pp_v2.kicad_pcb",
+      "input_hash": "b596dd192fab808ff30a6a08e9a2a70830bc764c4cae0968fd36e5d22ecae65f",
+      "target_uid": "6edc481b-3da8-4a49-a84b-680ccf23a8aa"
+    },
+    {
+      "case": "ext02_gap2",
+      "kind": "gap",
+      "source": "ecc83-pp_v2.kicad_pcb",
+      "source_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "file": "data/repair/ext02_gap2/ecc83-pp_v2.kicad_pcb",
+      "input_hash": "52f8599eacf88e1477ded2560c988beeeef9c28d5401f59df31195b1844817b3",
+      "target_uid": "3b4f6f5d-5050-43ea-b7aa-896d24fc56eb"
+    },
+    {
+      "case": "ext02_width2",
+      "kind": "width",
+      "source": "ecc83-pp_v2.kicad_pcb",
+      "source_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "file": "data/repair/ext02_width2/ecc83-pp_v2.kicad_pcb",
+      "input_hash": "11f340ac65ed5973128051e6de980acac5fd84605e119e552a83442299d40ef2",
+      "target_uid": "3b4f6f5d-5050-43ea-b7aa-896d24fc56eb"
+    },
+    {
+      "case": "ext02_drill2",
+      "kind": "drill",
+      "source": "ecc83-pp_v2.kicad_pcb",
+      "source_hash": "6bf836ce6524056c40581cfebe36951f1637bedfbd53c7f47f6bc85b6856d5c4",
+      "file": "data/repair/ext02_drill2/ecc83-pp_v2.kicad_pcb",
+      "input_hash": "be8ec97595e3eb946d71dd2b741ba422e5fa71f6bac95fc7e9178d43f7fdfaf8",
+      "target_uid": "3b4f6f5d-5050-43ea-b7aa-896d24fc56eb"
+    },
+    {
+      "case": "ext03_clean",
+      "kind": "clean",
+      "source": "kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "source_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "file": "data/repair/ext03_clean/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "input_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "target_uid": null
+    },
+    {
+      "case": "ext03_gap1",
+      "kind": "gap",
+      "source": "kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "source_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "file": "data/repair/ext03_gap1/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "input_hash": "da4fb5ca78c8b4e336c96887463cb768d7e5258bc10f53346fd2e5e0c1a32bd0",
+      "target_uid": "5109848c-8ad8-4184-85a2-02a49961d4e9"
+    },
+    {
+      "case": "ext03_width1",
+      "kind": "width",
+      "source": "kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "source_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "file": "data/repair/ext03_width1/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "input_hash": "33468165af2bcd15f6ce363ac9f2eb8292cd358d9acf0105720516df79466965",
+      "target_uid": "5109848c-8ad8-4184-85a2-02a49961d4e9"
+    },
+    {
+      "case": "ext03_drill1",
+      "kind": "drill",
+      "source": "kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "source_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "file": "data/repair/ext03_drill1/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "input_hash": "082115a736b048e55de05dae4255bf377632c74970afed8d2e9a20462a3e6fdc",
+      "target_uid": "5109848c-8ad8-4184-85a2-02a49961d4e9"
+    },
+    {
+      "case": "ext03_gap2",
+      "kind": "gap",
+      "source": "kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "source_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "file": "data/repair/ext03_gap2/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "input_hash": "befd30322be463e05d02adcf841f97edf7dc6c1692d7ebc6bfd6d273798663af",
+      "target_uid": "bdccc718-1107-46bb-a876-18142bf46cc0"
+    },
+    {
+      "case": "ext03_width2",
+      "kind": "width",
+      "source": "kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "source_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "file": "data/repair/ext03_width2/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "input_hash": "ebd365395b14a9da517ae4fde10a23b1a87abdcc81dfe1b041d0a8972c315e83",
+      "target_uid": "bdccc718-1107-46bb-a876-18142bf46cc0"
+    },
+    {
+      "case": "ext03_drill2",
+      "kind": "drill",
+      "source": "kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "source_hash": "b675572c9c08ae16c3119d27fcf032bf03b7960d8d192b059a5c01e8b0f965dd",
+      "file": "data/repair/ext03_drill2/kit-dev-coldfire-xilinx_5213.kicad_pcb",
+      "input_hash": "8937618a180797199c53ea88dac42ffa52ffba7b246b698a2e1bec2ffc56738d",
+      "target_uid": "bdccc718-1107-46bb-a876-18142bf46cc0"
+    },
+    {
+      "case": "ext04_clean",
+      "kind": "clean",
+      "source": "pic_programmer.kicad_pcb",
+      "source_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "file": "data/repair/ext04_clean/pic_programmer.kicad_pcb",
+      "input_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "target_uid": null
+    },
+    {
+      "case": "ext04_gap1",
+      "kind": "gap",
+      "source": "pic_programmer.kicad_pcb",
+      "source_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "file": "data/repair/ext04_gap1/pic_programmer.kicad_pcb",
+      "input_hash": "011f7a6300a9fe6cb32f9cb16f61cc943090cdce68669861b18d1a66fa0d2630",
+      "target_uid": "bf1c6c36-bde5-4155-b71f-1456a9043b4e"
+    },
+    {
+      "case": "ext04_width1",
+      "kind": "width",
+      "source": "pic_programmer.kicad_pcb",
+      "source_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "file": "data/repair/ext04_width1/pic_programmer.kicad_pcb",
+      "input_hash": "16d63b0ef6fd7bb030ace905475ddd3e708761029b3dc83562aaa8c80ecd2842",
+      "target_uid": "bf1c6c36-bde5-4155-b71f-1456a9043b4e"
+    },
+    {
+      "case": "ext04_drill1",
+      "kind": "drill",
+      "source": "pic_programmer.kicad_pcb",
+      "source_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "file": "data/repair/ext04_drill1/pic_programmer.kicad_pcb",
+      "input_hash": "356343845afe7d9ad7b47b4f2e3a1c5eb324bda06c758d09c93600d793038bd6",
+      "target_uid": "bf1c6c36-bde5-4155-b71f-1456a9043b4e"
+    },
+    {
+      "case": "ext04_gap2",
+      "kind": "gap",
+      "source": "pic_programmer.kicad_pcb",
+      "source_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "file": "data/repair/ext04_gap2/pic_programmer.kicad_pcb",
+      "input_hash": "577a760c7d7abebd1972a0bf7a5e80ca7cb8ffffb053bc0f01460bc43c746f47",
+      "target_uid": "af46f793-e939-44e6-ba2e-93a56a9787df"
+    },
+    {
+      "case": "ext04_width2",
+      "kind": "width",
+      "source": "pic_programmer.kicad_pcb",
+      "source_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "file": "data/repair/ext04_width2/pic_programmer.kicad_pcb",
+      "input_hash": "b6f1b1e4375073255506d943b153fef4ab2e10901f0afcd5d89e86692a9a5701",
+      "target_uid": "af46f793-e939-44e6-ba2e-93a56a9787df"
+    },
+    {
+      "case": "ext04_drill2",
+      "kind": "drill",
+      "source": "pic_programmer.kicad_pcb",
+      "source_hash": "aba03b4359e8bf162fe00b27b0d3394f2141acfbd3d43d9cf8e05bf0845d9bd5",
+      "file": "data/repair/ext04_drill2/pic_programmer.kicad_pcb",
+      "input_hash": "45dc99f8741b2150782d0954a983020d10c76b60b7e3468884cdde56e87fc6ca",
+      "target_uid": "af46f793-e939-44e6-ba2e-93a56a9787df"
+    },
+    {
+      "case": "ext05_clean",
+      "kind": "clean",
+      "source": "sonde xilinx.kicad_pcb",
+      "source_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "file": "data/repair/ext05_clean/sonde xilinx.kicad_pcb",
+      "input_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "target_uid": null
+    },
+    {
+      "case": "ext05_gap1",
+      "kind": "gap",
+      "source": "sonde xilinx.kicad_pcb",
+      "source_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "file": "data/repair/ext05_gap1/sonde xilinx.kicad_pcb",
+      "input_hash": "3b6702922ddb0ae1327cfa68fd14dcfcb15eef0d1d505869152abb1ba82279bd",
+      "target_uid": "0315e6fc-6a06-40e9-982d-da7ed5947234"
+    },
+    {
+      "case": "ext05_width1",
+      "kind": "width",
+      "source": "sonde xilinx.kicad_pcb",
+      "source_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "file": "data/repair/ext05_width1/sonde xilinx.kicad_pcb",
+      "input_hash": "dc4fe5826ff7067e4385559cc44985fce68fdbe66a39271394e6ab324f1edcb9",
+      "target_uid": "0315e6fc-6a06-40e9-982d-da7ed5947234"
+    },
+    {
+      "case": "ext05_drill1",
+      "kind": "drill",
+      "source": "sonde xilinx.kicad_pcb",
+      "source_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "file": "data/repair/ext05_drill1/sonde xilinx.kicad_pcb",
+      "input_hash": "83174970389863b988ba9209b6efa3d26bcbdf6f6caa3260c51495600ce5ca19",
+      "target_uid": "0315e6fc-6a06-40e9-982d-da7ed5947234"
+    },
+    {
+      "case": "ext05_gap2",
+      "kind": "gap",
+      "source": "sonde xilinx.kicad_pcb",
+      "source_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "file": "data/repair/ext05_gap2/sonde xilinx.kicad_pcb",
+      "input_hash": "08537099ae6ed8d24d7494e8297610ca15273b3c8716f0c74146ba455470b49f",
+      "target_uid": "211b8842-4c8f-4285-9b22-ac9ca1c3be85"
+    },
+    {
+      "case": "ext05_width2",
+      "kind": "width",
+      "source": "sonde xilinx.kicad_pcb",
+      "source_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "file": "data/repair/ext05_width2/sonde xilinx.kicad_pcb",
+      "input_hash": "535329f06ba7344f8a4808d6bc2965451d7b72fcccf8b243ebb5c25399f5e620",
+      "target_uid": "211b8842-4c8f-4285-9b22-ac9ca1c3be85"
+    },
+    {
+      "case": "ext05_drill2",
+      "kind": "drill",
+      "source": "sonde xilinx.kicad_pcb",
+      "source_hash": "870e8f37e24884a6b37bcc946ccb80e7b9918fd3a354759a6ec3d692e8e1653b",
+      "file": "data/repair/ext05_drill2/sonde xilinx.kicad_pcb",
+      "input_hash": "77da52e04dc54f594eec42d1cf69b63a6781f025924cf4bd76c7cb6d4b131bf1",
+      "target_uid": "211b8842-4c8f-4285-9b22-ac9ca1c3be85"
+    },
+    {
+      "case": "ext06_clean",
+      "kind": "clean",
+      "source": "StickHub.kicad_pcb",
+      "source_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "file": "data/repair/ext06_clean/StickHub.kicad_pcb",
+      "input_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "target_uid": null
+    },
+    {
+      "case": "ext06_gap1",
+      "kind": "gap",
+      "source": "StickHub.kicad_pcb",
+      "source_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "file": "data/repair/ext06_gap1/StickHub.kicad_pcb",
+      "input_hash": "a3dcca4612b316a1c20f06e035b30dd0e68b0fd10da2ea323c5642bccae5a0bf",
+      "target_uid": "ed812860-23a7-4ac1-8e71-c7aa7c67fc64"
+    },
+    {
+      "case": "ext06_width1",
+      "kind": "width",
+      "source": "StickHub.kicad_pcb",
+      "source_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "file": "data/repair/ext06_width1/StickHub.kicad_pcb",
+      "input_hash": "346738207275bca703996575ee5d4c2ad16ec1d48f664bd3c31f9ce1bf5a75b1",
+      "target_uid": "ed812860-23a7-4ac1-8e71-c7aa7c67fc64"
+    },
+    {
+      "case": "ext06_drill1",
+      "kind": "drill",
+      "source": "StickHub.kicad_pcb",
+      "source_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "file": "data/repair/ext06_drill1/StickHub.kicad_pcb",
+      "input_hash": "964f2220c05a2053d52bdca9912989165d61463f5a98c3e920d48203909aae17",
+      "target_uid": "ed812860-23a7-4ac1-8e71-c7aa7c67fc64"
+    },
+    {
+      "case": "ext06_gap2",
+      "kind": "gap",
+      "source": "StickHub.kicad_pcb",
+      "source_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "file": "data/repair/ext06_gap2/StickHub.kicad_pcb",
+      "input_hash": "671b4a1095e402f4b6a494e8af18cb292efc420df3298d76973b683d5c62aa58",
+      "target_uid": "fa5b17cd-c66b-4233-854b-1c2f4293f5b9"
+    },
+    {
+      "case": "ext06_width2",
+      "kind": "width",
+      "source": "StickHub.kicad_pcb",
+      "source_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "file": "data/repair/ext06_width2/StickHub.kicad_pcb",
+      "input_hash": "d961f842dcb80131bf7cee11dd9939018bc25464fd69fa0f3b8dfe4a3d658f18",
+      "target_uid": "fa5b17cd-c66b-4233-854b-1c2f4293f5b9"
+    },
+    {
+      "case": "ext06_drill2",
+      "kind": "drill",
+      "source": "StickHub.kicad_pcb",
+      "source_hash": "db314ccb436b237e9c53fdc7bb6f7182914f3ad4b2b90e7358d4b5343172ff86",
+      "file": "data/repair/ext06_drill2/StickHub.kicad_pcb",
+      "input_hash": "b44440a0aa9dc8e6d6663ee07f566366589ad2daf9b462b0781f1cb989b304c6",
+      "target_uid": "fa5b17cd-c66b-4233-854b-1c2f4293f5b9"
+    },
+    {
+      "case": "own_test_000",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "098f852ed50b2312bcb8a0478c78eafbe837fbed24dcaa72fc9804e43d30d6e1",
+      "file": "data/repair/own_test_000/base.kicad_pcb",
+      "input_hash": "098f852ed50b2312bcb8a0478c78eafbe837fbed24dcaa72fc9804e43d30d6e1",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_001",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "9bfd59ea62d3e97b92f69244c43ec9a15481e35cde40ae4b7fe96a03dbc83431",
+      "file": "data/repair/own_test_001/base.kicad_pcb",
+      "input_hash": "9bfd59ea62d3e97b92f69244c43ec9a15481e35cde40ae4b7fe96a03dbc83431",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_002",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "ebfa12ec08bad3b3f15f10c984e0e2f3b78d14b93ccddceec845ead883e3743e",
+      "file": "data/repair/own_test_002/base.kicad_pcb",
+      "input_hash": "ebfa12ec08bad3b3f15f10c984e0e2f3b78d14b93ccddceec845ead883e3743e",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_003",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "81814fec7c4633f3b0477805ef139997917769074ebc768e49816c52d67d61f9",
+      "file": "data/repair/own_test_003/base.kicad_pcb",
+      "input_hash": "81814fec7c4633f3b0477805ef139997917769074ebc768e49816c52d67d61f9",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_005",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "cd9443cfe36018d0f8b389251bbe52a02d303f2a89f0dc753bca2ab50c3e7a0e",
+      "file": "data/repair/own_test_005/base.kicad_pcb",
+      "input_hash": "cd9443cfe36018d0f8b389251bbe52a02d303f2a89f0dc753bca2ab50c3e7a0e",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_006",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "1884c81f7ecb9b4639336a574ea0628554a710f16af9f1b90a67988fe6151942",
+      "file": "data/repair/own_test_006/base.kicad_pcb",
+      "input_hash": "1884c81f7ecb9b4639336a574ea0628554a710f16af9f1b90a67988fe6151942",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_007",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "69ca29fd8c788a6c663c090891c43f68a19d3c60db52a274c9d183561403f2ca",
+      "file": "data/repair/own_test_007/base.kicad_pcb",
+      "input_hash": "69ca29fd8c788a6c663c090891c43f68a19d3c60db52a274c9d183561403f2ca",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_008",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "bf835f4a412172e0012509926966d4df04cd6016fed334ab64b09a2d0686a5d0",
+      "file": "data/repair/own_test_008/base.kicad_pcb",
+      "input_hash": "bf835f4a412172e0012509926966d4df04cd6016fed334ab64b09a2d0686a5d0",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_010",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "f86492d38eef9cbf4911b19c78c85df4934b2c8b20396c5184684e3378aec242",
+      "file": "data/repair/own_test_010/base.kicad_pcb",
+      "input_hash": "f86492d38eef9cbf4911b19c78c85df4934b2c8b20396c5184684e3378aec242",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_011",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "05a725e3662ffbe78614cc902697c61ab7ed50e49c6da7198bc50e3bac5a6c67",
+      "file": "data/repair/own_test_011/base.kicad_pcb",
+      "input_hash": "05a725e3662ffbe78614cc902697c61ab7ed50e49c6da7198bc50e3bac5a6c67",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_013",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "df54ecd52f1577d000c7051f66aeabe9baefd79cfd59777d8883c4f3d4efd326",
+      "file": "data/repair/own_test_013/base.kicad_pcb",
+      "input_hash": "df54ecd52f1577d000c7051f66aeabe9baefd79cfd59777d8883c4f3d4efd326",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_014",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "a4c8bf9b74d284d29833c4a0e16dfac961203aa1cdd285424239cda0c862ba58",
+      "file": "data/repair/own_test_014/base.kicad_pcb",
+      "input_hash": "a4c8bf9b74d284d29833c4a0e16dfac961203aa1cdd285424239cda0c862ba58",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_015",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "25c413319d021f4368620a747f0433e9132a48bcca0f5c8754918259314cada3",
+      "file": "data/repair/own_test_015/base.kicad_pcb",
+      "input_hash": "25c413319d021f4368620a747f0433e9132a48bcca0f5c8754918259314cada3",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_017",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "7a448c520f4a97182599e3800b3b9c17969a765b68f92e044b6d0ac74a332240",
+      "file": "data/repair/own_test_017/base.kicad_pcb",
+      "input_hash": "7a448c520f4a97182599e3800b3b9c17969a765b68f92e044b6d0ac74a332240",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_018",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "8b9fb767eb26765dd3bc166ad0fb4462841bd0a0c3e403225902cd95539b3a9b",
+      "file": "data/repair/own_test_018/base.kicad_pcb",
+      "input_hash": "8b9fb767eb26765dd3bc166ad0fb4462841bd0a0c3e403225902cd95539b3a9b",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_019",
+      "kind": "via",
+      "source": "base.kicad_pcb",
+      "source_hash": "dd3bb350784f206edc9d2b915912de4dc41bd2295bf886a6d289b002a15ef42b",
+      "file": "data/repair/own_test_019/base.kicad_pcb",
+      "input_hash": "dd3bb350784f206edc9d2b915912de4dc41bd2295bf886a6d289b002a15ef42b",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_000_clean",
+      "kind": "clean",
+      "source": "tuned.kicad_pcb",
+      "source_hash": "7917351c11792164cce0a82aefa4799ec29bfeed719450afb27030f30bf2fe99",
+      "file": "data/repair/own_test_000_clean/tuned.kicad_pcb",
+      "input_hash": "7917351c11792164cce0a82aefa4799ec29bfeed719450afb27030f30bf2fe99",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_001_clean",
+      "kind": "clean",
+      "source": "tuned.kicad_pcb",
+      "source_hash": "84adfc6f25efb5bcc5c8f4d6a6b85f8e71ac5fef10bcc00e901812ad0862d123",
+      "file": "data/repair/own_test_001_clean/tuned.kicad_pcb",
+      "input_hash": "84adfc6f25efb5bcc5c8f4d6a6b85f8e71ac5fef10bcc00e901812ad0862d123",
+      "target_uid": null
+    },
+    {
+      "case": "own_test_002_clean",
+      "kind": "clean",
+      "source": "tuned.kicad_pcb",
+      "source_hash": "0d97a802976293638b81e6a08f4be6844c9b6f8c2c5eaa3e513a780d9a6603fc",
+      "file": "data/repair/own_test_002_clean/tuned.kicad_pcb",
+      "input_hash": "0d97a802976293638b81e6a08f4be6844c9b6f8c2c5eaa3e513a780d9a6603fc",
+      "target_uid": null
+    }
+  ]
+}

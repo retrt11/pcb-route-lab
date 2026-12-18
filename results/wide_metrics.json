@@ -1,0 +1,112 @@
+{
+  "single": {
+    "base": {
+      "n": 512,
+      "nll": 0.9538244966107496,
+      "acc": 0.634765625,
+      "right": 325,
+      "channel": 0.421875,
+      "channel_ok": 108,
+      "channel_total": 256,
+      "board": 0.0,
+      "board_ok": 0,
+      "board_total": 32
+    },
+    "tuned": {
+      "n": 512,
+      "nll": 0.15909005888144873,
+      "acc": 0.94140625,
+      "right": 482,
+      "channel": 0.8828125,
+      "channel_ok": 226,
+      "channel_total": 256,
+      "board": 0.3125,
+      "board_ok": 10,
+      "board_total": 32
+    },
+    "paired": {
+      "field": {
+        "delta": 0.306640625,
+        "ci95": [
+          0.267578125,
+          0.345703125
+        ],
+        "improved": 171,
+        "regressed": 14
+      },
+      "channel": {
+        "delta": 0.4609375,
+        "ci95": [
+          0.3984375,
+          0.5234375
+        ],
+        "improved": 126,
+        "regressed": 8
+      },
+      "board": {
+        "delta": 0.3125,
+        "ci95": [
+          0.15625,
+          0.46875
+        ],
+        "improved": 10,
+        "regressed": 0
+      }
+    }
+  },
+  "four": {
+    "base": {
+      "n": 512,
+      "nll": 0.5279897049529902,
+      "acc": 0.783203125,
+      "right": 401,
+      "channel": 0.61328125,
+      "channel_ok": 157,
+      "channel_total": 256,
+      "board": 0.0,
+      "board_ok": 0,
+      "board_total": 32
+    },
+    "tuned": {
+      "n": 512,
+      "nll": 0.0077158969363036525,
+      "acc": 0.998046875,
+      "right": 511,
+      "channel": 0.99609375,
+      "channel_ok": 255,
+      "channel_total": 256,
+      "board": 0.96875,
+      "board_ok": 31,
+      "board_total": 32
+    },
+    "paired": {
+      "field": {
+        "delta": 0.21484375,
+        "ci95": [
+          0.1796875,
+          0.25
+        ],
+        "improved": 111,
+        "regressed": 1
+      },
+      "channel": {
+        "delta": 0.3828125,
+        "ci95": [
+          0.32421875,
+          0.44140625
+        ],
+        "improved": 99,
+        "regressed": 1
+      },
+      "board": {
+        "delta": 0.96875,
+        "ci95": [
+          0.90625,
+          1.0
+        ],
+        "improved": 31,
+        "regressed": 0
+      }
+    }
+  }
+}

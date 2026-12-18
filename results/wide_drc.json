@@ -1,0 +1,3299 @@
+[
+  {
+    "id": "wide_000",
+    "version": "base",
+    "commands": "CBBCBCCCACBBCBBC",
+    "vias": 61,
+    "rear_pads": 131,
+    "via_hits": 5,
+    "blocked_fields": 5,
+    "affected_channels": 4,
+    "total_track_mm": 563.495,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 10,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 5,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        42.68
+      ],
+      [
+        42.075,
+        7.12
+      ],
+      [
+        44.775,
+        23.36
+      ],
+      [
+        46.125,
+        32.52
+      ],
+      [
+        50.175,
+        43.68
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 3,
+        "x": 42.075,
+        "y": 7.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 26,
+        "x": 44.775,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 39,
+        "x": 46.125,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 53,
+        "x": 24.075,
+        "y": 42.68,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 60,
+        "x": 50.175,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 10,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 5,
+        "hole_clearance": 5
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_000/base.kicad_pcb"
+  },
+  {
+    "id": "wide_000",
+    "version": "tuned",
+    "commands": "CABCBCCDACBDCBDD",
+    "vias": 61,
+    "rear_pads": 131,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 566.808,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_000/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_001",
+    "version": "base",
+    "commands": "CDCBAACCCDCBBDCD",
+    "vias": 63,
+    "rear_pads": 123,
+    "via_hits": 1,
+    "blocked_fields": 1,
+    "affected_channels": 1,
+    "total_track_mm": 565.566,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 2,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 1,
+    "independent_match": true,
+    "points": [
+      [
+        44.775,
+        32.52
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG6",
+        "via": 43,
+        "x": 44.775,
+        "y": 32.52,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 2,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 1,
+        "hole_clearance": 1
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_001/base.kicad_pcb"
+  },
+  {
+    "id": "wide_001",
+    "version": "tuned",
+    "commands": "CDCBAACCCDCABDCD",
+    "vias": 63,
+    "rear_pads": 123,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 566.394,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_001/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_002",
+    "version": "base",
+    "commands": "CBABCBDBAACAACDD",
+    "vias": 66,
+    "rear_pads": 118,
+    "via_hits": 4,
+    "blocked_fields": 3,
+    "affected_channels": 3,
+    "total_track_mm": 567.223,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        32.175,
+        33.52
+      ],
+      [
+        42.075,
+        38.6
+      ],
+      [
+        48.825,
+        7.12
+      ],
+      [
+        50.175,
+        7.12
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 6,
+        "x": 48.825,
+        "y": 7.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG1",
+        "via": 7,
+        "x": 50.175,
+        "y": 7.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 42,
+        "x": 32.175,
+        "y": 33.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 54,
+        "x": 42.075,
+        "y": 38.6,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_002/base.kicad_pcb"
+  },
+  {
+    "id": "wide_002",
+    "version": "tuned",
+    "commands": "CCABCBDBAADAADDD",
+    "vias": 66,
+    "rear_pads": 118,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 568.465,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_002/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_003",
+    "version": "base",
+    "commands": "BBCCBBBABDCBBDBB",
+    "vias": 63,
+    "rear_pads": 119,
+    "via_hits": 2,
+    "blocked_fields": 2,
+    "affected_channels": 2,
+    "total_track_mm": 563.909,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 4,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 2,
+    "independent_match": true,
+    "points": [
+      [
+        33.525,
+        42.68
+      ],
+      [
+        43.425,
+        13.2
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG2",
+        "via": 14,
+        "x": 43.425,
+        "y": 13.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 55,
+        "x": 33.525,
+        "y": 42.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 4,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 2,
+        "hole_clearance": 2
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_003/base.kicad_pcb"
+  },
+  {
+    "id": "wide_003",
+    "version": "tuned",
+    "commands": "BBCDBBBABDCBBDAB",
+    "vias": 63,
+    "rear_pads": 119,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 565.566,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_003/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_004",
+    "version": "base",
+    "commands": "CCCDBACCCBACBBCD",
+    "vias": 63,
+    "rear_pads": 140,
+    "via_hits": 6,
+    "blocked_fields": 6,
+    "affected_channels": 5,
+    "total_track_mm": 564.323,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 12,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 6,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        13.2
+      ],
+      [
+        28.125,
+        43.68
+      ],
+      [
+        29.475,
+        28.44
+      ],
+      [
+        33.525,
+        8.12
+      ],
+      [
+        47.475,
+        8.12
+      ],
+      [
+        48.825,
+        33.52
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 1,
+        "x": 33.525,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG1",
+        "via": 4,
+        "x": 47.475,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG2",
+        "via": 9,
+        "x": 24.075,
+        "y": 13.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 35,
+        "x": 29.475,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 47,
+        "x": 48.825,
+        "y": 33.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 57,
+        "x": 28.125,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 12,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 6,
+        "hole_clearance": 6
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_004/base.kicad_pcb"
+  },
+  {
+    "id": "wide_004",
+    "version": "tuned",
+    "commands": "AAADBACCABAABBDD",
+    "vias": 63,
+    "rear_pads": 140,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 566.394,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_004/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_005",
+    "version": "base",
+    "commands": "ADADBBCBCCCCDCBD",
+    "vias": 64,
+    "rear_pads": 141,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 3,
+    "total_track_mm": 566.808,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        23.36
+      ],
+      [
+        24.075,
+        33.52
+      ],
+      [
+        33.525,
+        17.28
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG3",
+        "via": 16,
+        "x": 33.525,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 23,
+        "x": 24.075,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 37,
+        "x": 24.075,
+        "y": 33.52,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_005/base.kicad_pcb"
+  },
+  {
+    "id": "wide_005",
+    "version": "tuned",
+    "commands": "ADADDBDBCCACDCBD",
+    "vias": 64,
+    "rear_pads": 141,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 570.122,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_005/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_006",
+    "version": "base",
+    "commands": "CCBBCDAADCBCABCB",
+    "vias": 61,
+    "rear_pads": 128,
+    "via_hits": 4,
+    "blocked_fields": 4,
+    "affected_channels": 3,
+    "total_track_mm": 564.323,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        30.825,
+        8.12
+      ],
+      [
+        33.525,
+        12.2
+      ],
+      [
+        43.425,
+        37.6
+      ],
+      [
+        48.825,
+        8.12
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 2,
+        "x": 30.825,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG1",
+        "via": 4,
+        "x": 48.825,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG2",
+        "via": 6,
+        "x": 33.525,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 48,
+        "x": 43.425,
+        "y": 37.6,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_006/base.kicad_pcb"
+  },
+  {
+    "id": "wide_006",
+    "version": "tuned",
+    "commands": "DAABCDAADCBCAACB",
+    "vias": 61,
+    "rear_pads": 128,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_006/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_007",
+    "version": "base",
+    "commands": "BCBBBCBCDDBCABBC",
+    "vias": 67,
+    "rear_pads": 127,
+    "via_hits": 6,
+    "blocked_fields": 6,
+    "affected_channels": 6,
+    "total_track_mm": 563.909,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 12,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 6,
+    "independent_match": true,
+    "points": [
+      [
+        28.125,
+        12.2
+      ],
+      [
+        29.475,
+        17.28
+      ],
+      [
+        46.125,
+        37.6
+      ],
+      [
+        46.125,
+        43.68
+      ],
+      [
+        47.475,
+        23.36
+      ],
+      [
+        48.825,
+        8.12
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 5,
+        "x": 48.825,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG2",
+        "via": 8,
+        "x": 28.125,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG3",
+        "via": 19,
+        "x": 29.475,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 31,
+        "x": 47.475,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 57,
+        "x": 46.125,
+        "y": 37.6,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 66,
+        "x": 46.125,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 12,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 6,
+        "hole_clearance": 6
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_007/base.kicad_pcb"
+  },
+  {
+    "id": "wide_007",
+    "version": "tuned",
+    "commands": "BADBDCBADDBCAABD",
+    "vias": 67,
+    "rear_pads": 127,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_007/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_008",
+    "version": "base",
+    "commands": "ACDBBBDACBCACCCD",
+    "vias": 66,
+    "rear_pads": 132,
+    "via_hits": 1,
+    "blocked_fields": 1,
+    "affected_channels": 1,
+    "total_track_mm": 567.223,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 2,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 1,
+    "independent_match": true,
+    "points": [
+      [
+        25.425,
+        28.44
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG5",
+        "via": 33,
+        "x": 25.425,
+        "y": 28.44,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 2,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 1,
+        "hole_clearance": 1
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_008/base.kicad_pcb"
+  },
+  {
+    "id": "wide_008",
+    "version": "tuned",
+    "commands": "ACDBBBDAABCACCCD",
+    "vias": 66,
+    "rear_pads": 132,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.637,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_008/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_009",
+    "version": "base",
+    "commands": "DBAACDCDBCBCCCBC",
+    "vias": 59,
+    "rear_pads": 138,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 2,
+    "total_track_mm": 565.152,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        25.425,
+        32.52
+      ],
+      [
+        42.075,
+        33.52
+      ],
+      [
+        44.775,
+        43.68
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG6",
+        "via": 39,
+        "x": 25.425,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 44,
+        "x": 42.075,
+        "y": 33.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 57,
+        "x": 44.775,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_009/base.kicad_pcb"
+  },
+  {
+    "id": "wide_009",
+    "version": "tuned",
+    "commands": "DBAACDCDBCADCCBA",
+    "vias": 59,
+    "rear_pads": 138,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_009/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_010",
+    "version": "base",
+    "commands": "DCBCAADBBBBBBCCB",
+    "vias": 64,
+    "rear_pads": 132,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 3,
+    "total_track_mm": 564.323,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        28.125,
+        43.68
+      ],
+      [
+        32.175,
+        27.44
+      ],
+      [
+        46.125,
+        8.12
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 5,
+        "x": 46.125,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 30,
+        "x": 32.175,
+        "y": 27.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 57,
+        "x": 28.125,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_010/base.kicad_pcb"
+  },
+  {
+    "id": "wide_010",
+    "version": "tuned",
+    "commands": "DDBCAADBDBBBBCAB",
+    "vias": 64,
+    "rear_pads": 132,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 565.98,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_010/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_011",
+    "version": "base",
+    "commands": "BBABABCBCCBBDCAC",
+    "vias": 65,
+    "rear_pads": 125,
+    "via_hits": 2,
+    "blocked_fields": 2,
+    "affected_channels": 2,
+    "total_track_mm": 564.323,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 4,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 2,
+    "independent_match": true,
+    "points": [
+      [
+        33.525,
+        28.44
+      ],
+      [
+        42.075,
+        12.2
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG2",
+        "via": 14,
+        "x": 42.075,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 33,
+        "x": 33.525,
+        "y": 28.44,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 4,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 2,
+        "hole_clearance": 2
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_011/base.kicad_pcb"
+  },
+  {
+    "id": "wide_011",
+    "version": "tuned",
+    "commands": "BBAAABCBACBBDCAC",
+    "vias": 65,
+    "rear_pads": 125,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 565.566,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_011/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_012",
+    "version": "base",
+    "commands": "ACCCBDCCACBCBABC",
+    "vias": 65,
+    "rear_pads": 132,
+    "via_hits": 4,
+    "blocked_fields": 4,
+    "affected_channels": 4,
+    "total_track_mm": 565.566,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        23.36
+      ],
+      [
+        28.125,
+        17.28
+      ],
+      [
+        28.125,
+        32.52
+      ],
+      [
+        48.825,
+        43.68
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG3",
+        "via": 14,
+        "x": 28.125,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 23,
+        "x": 24.075,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 43,
+        "x": 28.125,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 64,
+        "x": 48.825,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_012/base.kicad_pcb"
+  },
+  {
+    "id": "wide_012",
+    "version": "tuned",
+    "commands": "ACCCADACACACBABD",
+    "vias": 65,
+    "rear_pads": 132,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 569.294,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_012/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_013",
+    "version": "base",
+    "commands": "BDCBCBABCCCBCBBB",
+    "vias": 66,
+    "rear_pads": 132,
+    "via_hits": 5,
+    "blocked_fields": 5,
+    "affected_channels": 5,
+    "total_track_mm": 563.909,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 10,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 5,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        28.44
+      ],
+      [
+        33.525,
+        38.6
+      ],
+      [
+        46.125,
+        22.36
+      ],
+      [
+        47.475,
+        12.2
+      ],
+      [
+        47.475,
+        42.68
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG2",
+        "via": 13,
+        "x": 47.475,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 31,
+        "x": 46.125,
+        "y": 22.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 41,
+        "x": 24.075,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 53,
+        "x": 33.525,
+        "y": 38.6,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 64,
+        "x": 47.475,
+        "y": 42.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 10,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 5,
+        "hole_clearance": 5
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_013/base.kicad_pcb"
+  },
+  {
+    "id": "wide_013",
+    "version": "tuned",
+    "commands": "BDCACBAADCCBABBD",
+    "vias": 66,
+    "rear_pads": 132,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_013/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_014",
+    "version": "base",
+    "commands": "DCDBCBCACBBCDCCC",
+    "vias": 60,
+    "rear_pads": 126,
+    "via_hits": 4,
+    "blocked_fields": 4,
+    "affected_channels": 4,
+    "total_track_mm": 565.566,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        29.475,
+        23.36
+      ],
+      [
+        32.175,
+        32.52
+      ],
+      [
+        44.775,
+        17.28
+      ],
+      [
+        46.125,
+        12.2
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG2",
+        "via": 11,
+        "x": 46.125,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG3",
+        "via": 20,
+        "x": 44.775,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 23,
+        "x": 29.475,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 39,
+        "x": 32.175,
+        "y": 32.52,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_014/base.kicad_pcb"
+  },
+  {
+    "id": "wide_014",
+    "version": "tuned",
+    "commands": "DCDACDAACBDCDCCC",
+    "vias": 60,
+    "rear_pads": 126,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 566.808,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_014/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_015",
+    "version": "base",
+    "commands": "CABCDBCBCCACBBBB",
+    "vias": 74,
+    "rear_pads": 128,
+    "via_hits": 4,
+    "blocked_fields": 3,
+    "affected_channels": 3,
+    "total_track_mm": 564.737,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        30.825,
+        23.36
+      ],
+      [
+        43.425,
+        28.44
+      ],
+      [
+        44.775,
+        28.44
+      ],
+      [
+        46.125,
+        42.68
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG4",
+        "via": 34,
+        "x": 30.825,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 48,
+        "x": 43.425,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 49,
+        "x": 44.775,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 69,
+        "x": 46.125,
+        "y": 42.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_015/base.kicad_pcb"
+  },
+  {
+    "id": "wide_015",
+    "version": "tuned",
+    "commands": "CADCDBABCAACBBBA",
+    "vias": 74,
+    "rear_pads": 128,
+    "via_hits": 1,
+    "blocked_fields": 1,
+    "affected_channels": 1,
+    "total_track_mm": 567.637,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 2,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 1,
+    "independent_match": true,
+    "points": [
+      [
+        26.775,
+        14.2
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG2",
+        "via": 10,
+        "x": 26.775,
+        "y": 14.2,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 2,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 1,
+        "hole_clearance": 1
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_015/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_016",
+    "version": "base",
+    "commands": "CCBCCABCCBCBBDAC",
+    "vias": 64,
+    "rear_pads": 133,
+    "via_hits": 4,
+    "blocked_fields": 4,
+    "affected_channels": 4,
+    "total_track_mm": 565.566,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        26.775,
+        18.28
+      ],
+      [
+        30.825,
+        28.44
+      ],
+      [
+        42.075,
+        32.52
+      ],
+      [
+        43.425,
+        43.68
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG3",
+        "via": 19,
+        "x": 26.775,
+        "y": 18.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 33,
+        "x": 30.825,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 44,
+        "x": 42.075,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 63,
+        "x": 43.425,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_016/base.kicad_pcb"
+  },
+  {
+    "id": "wide_016",
+    "version": "tuned",
+    "commands": "CCBCDABCBBCABDAD",
+    "vias": 64,
+    "rear_pads": 133,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.637,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_016/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_017",
+    "version": "base",
+    "commands": "BADCBDBDBABBCABA",
+    "vias": 62,
+    "rear_pads": 121,
+    "via_hits": 5,
+    "blocked_fields": 4,
+    "affected_channels": 3,
+    "total_track_mm": 567.223,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 10,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 5,
+    "independent_match": true,
+    "points": [
+      [
+        26.775,
+        22.36
+      ],
+      [
+        26.775,
+        27.44
+      ],
+      [
+        29.475,
+        32.52
+      ],
+      [
+        32.175,
+        32.52
+      ],
+      [
+        48.825,
+        32.52
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG4",
+        "via": 23,
+        "x": 26.775,
+        "y": 22.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 32,
+        "x": 26.775,
+        "y": 27.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 38,
+        "x": 29.475,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 39,
+        "x": 32.175,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 41,
+        "x": 48.825,
+        "y": 32.52,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 10,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 5,
+        "hole_clearance": 5
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_017/base.kicad_pcb"
+  },
+  {
+    "id": "wide_017",
+    "version": "tuned",
+    "commands": "BADCBDADDADACABA",
+    "vias": 62,
+    "rear_pads": 121,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 571.365,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_017/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_018",
+    "version": "base",
+    "commands": "CDBDDBDDBABBCABB",
+    "vias": 66,
+    "rear_pads": 113,
+    "via_hits": 1,
+    "blocked_fields": 1,
+    "affected_channels": 1,
+    "total_track_mm": 566.394,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 2,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 1,
+    "independent_match": true,
+    "points": [
+      [
+        44.775,
+        17.28
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG3",
+        "via": 21,
+        "x": 44.775,
+        "y": 17.28,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 2,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 1,
+        "hole_clearance": 1
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_018/base.kicad_pcb"
+  },
+  {
+    "id": "wide_018",
+    "version": "tuned",
+    "commands": "CDBDDADDBABBCABB",
+    "vias": 66,
+    "rear_pads": 113,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_018/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_019",
+    "version": "base",
+    "commands": "CCBBBACCBACABCDD",
+    "vias": 61,
+    "rear_pads": 126,
+    "via_hits": 2,
+    "blocked_fields": 2,
+    "affected_channels": 2,
+    "total_track_mm": 564.323,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 4,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 2,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        23.36
+      ],
+      [
+        24.075,
+        27.44
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG4",
+        "via": 25,
+        "x": 24.075,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 29,
+        "x": 24.075,
+        "y": 27.44,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 4,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 2,
+        "hole_clearance": 2
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_019/base.kicad_pcb"
+  },
+  {
+    "id": "wide_019",
+    "version": "tuned",
+    "commands": "CCBBBADCAACABCDD",
+    "vias": 61,
+    "rear_pads": 126,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 565.152,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_019/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_020",
+    "version": "base",
+    "commands": "CDCDCDBDCCDBBCBC",
+    "vias": 58,
+    "rear_pads": 138,
+    "via_hits": 4,
+    "blocked_fields": 4,
+    "affected_channels": 4,
+    "total_track_mm": 565.98,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        30.825,
+        8.12
+      ],
+      [
+        30.825,
+        22.36
+      ],
+      [
+        43.425,
+        38.6
+      ],
+      [
+        44.775,
+        28.44
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 1,
+        "x": 30.825,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 23,
+        "x": 30.825,
+        "y": 22.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 33,
+        "x": 44.775,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 49,
+        "x": 43.425,
+        "y": 38.6,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_020/base.kicad_pcb"
+  },
+  {
+    "id": "wide_020",
+    "version": "tuned",
+    "commands": "ADCDCDDDCADBBDBC",
+    "vias": 58,
+    "rear_pads": 138,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 568.879,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_020/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_021",
+    "version": "base",
+    "commands": "CBBCBBABCDCBCCDA",
+    "vias": 56,
+    "rear_pads": 122,
+    "via_hits": 8,
+    "blocked_fields": 7,
+    "affected_channels": 6,
+    "total_track_mm": 565.152,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 16,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 8,
+    "independent_match": true,
+    "points": [
+      [
+        28.125,
+        38.6
+      ],
+      [
+        29.475,
+        12.2
+      ],
+      [
+        29.475,
+        17.28
+      ],
+      [
+        30.825,
+        28.44
+      ],
+      [
+        32.175,
+        28.44
+      ],
+      [
+        46.125,
+        22.36
+      ],
+      [
+        48.825,
+        32.52
+      ],
+      [
+        50.175,
+        38.6
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG2",
+        "via": 9,
+        "x": 29.475,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG3",
+        "via": 16,
+        "x": 29.475,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 27,
+        "x": 46.125,
+        "y": 22.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 30,
+        "x": 30.825,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 31,
+        "x": 32.175,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 41,
+        "x": 48.825,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 44,
+        "x": 28.125,
+        "y": 38.6,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 48,
+        "x": 50.175,
+        "y": 38.6,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 16,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 8,
+        "hole_clearance": 8
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_021/base.kicad_pcb"
+  },
+  {
+    "id": "wide_021",
+    "version": "tuned",
+    "commands": "CBDCDBADADCDADDA",
+    "vias": 56,
+    "rear_pads": 122,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 571.779,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_021/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_022",
+    "version": "base",
+    "commands": "CCABBBCBAAACADCD",
+    "vias": 64,
+    "rear_pads": 127,
+    "via_hits": 4,
+    "blocked_fields": 4,
+    "affected_channels": 4,
+    "total_track_mm": 566.394,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 8,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 4,
+    "independent_match": true,
+    "points": [
+      [
+        26.775,
+        17.28
+      ],
+      [
+        26.775,
+        36.6
+      ],
+      [
+        42.075,
+        8.12
+      ],
+      [
+        44.775,
+        12.2
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 4,
+        "x": 42.075,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG2",
+        "via": 12,
+        "x": 44.775,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG3",
+        "via": 15,
+        "x": 26.775,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 46,
+        "x": 26.775,
+        "y": 36.6,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 8,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 4,
+        "hole_clearance": 4
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_022/base.kicad_pcb"
+  },
+  {
+    "id": "wide_022",
+    "version": "tuned",
+    "commands": "CAAAABCBAAACDDCD",
+    "vias": 64,
+    "rear_pads": 127,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_022/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_023",
+    "version": "base",
+    "commands": "BBCACCCDDACBACCA",
+    "vias": 61,
+    "rear_pads": 137,
+    "via_hits": 6,
+    "blocked_fields": 6,
+    "affected_channels": 3,
+    "total_track_mm": 567.223,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 12,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 6,
+    "independent_match": true,
+    "points": [
+      [
+        30.825,
+        7.12
+      ],
+      [
+        30.825,
+        18.28
+      ],
+      [
+        32.175,
+        33.52
+      ],
+      [
+        46.125,
+        7.12
+      ],
+      [
+        51.525,
+        18.28
+      ],
+      [
+        51.525,
+        32.52
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 0,
+        "x": 30.825,
+        "y": 7.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG1",
+        "via": 4,
+        "x": 46.125,
+        "y": 7.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG3",
+        "via": 18,
+        "x": 30.825,
+        "y": 18.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG3",
+        "via": 20,
+        "x": 51.525,
+        "y": 18.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 39,
+        "x": 32.175,
+        "y": 33.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 44,
+        "x": 51.525,
+        "y": 32.52,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 12,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 6,
+        "hole_clearance": 6
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_023/base.kicad_pcb"
+  },
+  {
+    "id": "wide_023",
+    "version": "tuned",
+    "commands": "AACADACDDAADACCA",
+    "vias": 61,
+    "rear_pads": 137,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 571.779,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_023/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_024",
+    "version": "base",
+    "commands": "ACCCBCCCDDBCBBCA",
+    "vias": 66,
+    "rear_pads": 129,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 2,
+    "total_track_mm": 564.323,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        17.28
+      ],
+      [
+        24.075,
+        23.36
+      ],
+      [
+        44.775,
+        23.36
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG3",
+        "via": 17,
+        "x": 24.075,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 31,
+        "x": 24.075,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 33,
+        "x": 44.775,
+        "y": 23.36,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_024/base.kicad_pcb"
+  },
+  {
+    "id": "wide_024",
+    "version": "tuned",
+    "commands": "ACCCDCDADDBCBBCA",
+    "vias": 66,
+    "rear_pads": 129,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 566.808,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_024/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_025",
+    "version": "base",
+    "commands": "BCBADCCCBCCDDBBC",
+    "vias": 63,
+    "rear_pads": 143,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 2,
+    "total_track_mm": 565.152,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        32.175,
+        27.44
+      ],
+      [
+        43.425,
+        43.68
+      ],
+      [
+        48.825,
+        28.44
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG5",
+        "via": 32,
+        "x": 32.175,
+        "y": 27.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 37,
+        "x": 48.825,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 61,
+        "x": 43.425,
+        "y": 43.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_025/base.kicad_pcb"
+  },
+  {
+    "id": "wide_025",
+    "version": "tuned",
+    "commands": "BCBADCCCDACDDBBA",
+    "vias": 63,
+    "rear_pads": 143,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_025/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_026",
+    "version": "base",
+    "commands": "DBBBBBDCBCBDDCDC",
+    "vias": 67,
+    "rear_pads": 124,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 3,
+    "total_track_mm": 565.566,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        32.175,
+        27.44
+      ],
+      [
+        47.475,
+        7.12
+      ],
+      [
+        47.475,
+        23.36
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 6,
+        "x": 47.475,
+        "y": 7.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 32,
+        "x": 47.475,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 33,
+        "x": 32.175,
+        "y": 27.44,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_026/base.kicad_pcb"
+  },
+  {
+    "id": "wide_026",
+    "version": "tuned",
+    "commands": "DDBBBBDDACBDDCDC",
+    "vias": 67,
+    "rear_pads": 124,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 565.98,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_026/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_027",
+    "version": "base",
+    "commands": "DBCBBBACBCBBCBBB",
+    "vias": 62,
+    "rear_pads": 131,
+    "via_hits": 6,
+    "blocked_fields": 6,
+    "affected_channels": 5,
+    "total_track_mm": 563.909,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 12,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 6,
+    "independent_match": true,
+    "points": [
+      [
+        30.825,
+        42.68
+      ],
+      [
+        32.175,
+        27.44
+      ],
+      [
+        43.425,
+        12.2
+      ],
+      [
+        44.775,
+        28.44
+      ],
+      [
+        47.475,
+        32.52
+      ],
+      [
+        50.175,
+        17.28
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG2",
+        "via": 14,
+        "x": 43.425,
+        "y": 12.2,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG3",
+        "via": 22,
+        "x": 50.175,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 33,
+        "x": 32.175,
+        "y": 27.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 37,
+        "x": 44.775,
+        "y": 28.44,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 45,
+        "x": 47.475,
+        "y": 32.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 55,
+        "x": 30.825,
+        "y": 42.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 12,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 6,
+        "hole_clearance": 6
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_027/base.kicad_pcb"
+  },
+  {
+    "id": "wide_027",
+    "version": "tuned",
+    "commands": "DBCABAACABBDCBDB",
+    "vias": 62,
+    "rear_pads": 131,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 568.465,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_027/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_028",
+    "version": "base",
+    "commands": "CDDCCDCACCDCBBBA",
+    "vias": 66,
+    "rear_pads": 126,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 3,
+    "total_track_mm": 565.566,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        24.075,
+        23.36
+      ],
+      [
+        32.175,
+        8.12
+      ],
+      [
+        46.125,
+        28.44
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 3,
+        "x": 32.175,
+        "y": 8.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG4",
+        "via": 33,
+        "x": 24.075,
+        "y": 23.36,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG5",
+        "via": 46,
+        "x": 46.125,
+        "y": 28.44,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_028/base.kicad_pcb"
+  },
+  {
+    "id": "wide_028",
+    "version": "tuned",
+    "commands": "ADDCCDDACADCBBBA",
+    "vias": 66,
+    "rear_pads": 126,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 568.879,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_028/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_029",
+    "version": "base",
+    "commands": "ABBBBCBADBDCCBBB",
+    "vias": 67,
+    "rear_pads": 123,
+    "via_hits": 3,
+    "blocked_fields": 3,
+    "affected_channels": 3,
+    "total_track_mm": 564.737,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 6,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 3,
+    "independent_match": true,
+    "points": [
+      [
+        42.075,
+        7.12
+      ],
+      [
+        47.475,
+        33.52
+      ],
+      [
+        47.475,
+        42.68
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG1",
+        "via": 4,
+        "x": 42.075,
+        "y": 7.12,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG6",
+        "via": 52,
+        "x": 47.475,
+        "y": 33.52,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG8",
+        "via": 65,
+        "x": 47.475,
+        "y": 42.68,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 6,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 3,
+        "hole_clearance": 3
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_029/base.kicad_pcb"
+  },
+  {
+    "id": "wide_029",
+    "version": "tuned",
+    "commands": "AABBBCBADBDDCBBD",
+    "vias": 67,
+    "rear_pads": 123,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 565.98,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_029/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_030",
+    "version": "base",
+    "commands": "BDDCBBCCBAADABCC",
+    "vias": 62,
+    "rear_pads": 131,
+    "via_hits": 2,
+    "blocked_fields": 2,
+    "affected_channels": 2,
+    "total_track_mm": 565.98,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 4,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 2,
+    "independent_match": true,
+    "points": [
+      [
+        44.775,
+        17.28
+      ],
+      [
+        48.825,
+        37.6
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG3",
+        "via": 21,
+        "x": 44.775,
+        "y": 17.28,
+        "gap": -0.47
+      },
+      {
+        "net": "SIG7",
+        "via": 51,
+        "x": 48.825,
+        "y": 37.6,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 4,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 2,
+        "hole_clearance": 2
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_030/base.kicad_pcb"
+  },
+  {
+    "id": "wide_030",
+    "version": "tuned",
+    "commands": "BDDCBDCCBAADAACC",
+    "vias": 62,
+    "rear_pads": 131,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.223,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_030/tuned.kicad_pcb"
+  },
+  {
+    "id": "wide_031",
+    "version": "base",
+    "commands": "CBBBDABBCDADCCCA",
+    "vias": 60,
+    "rear_pads": 127,
+    "via_hits": 1,
+    "blocked_fields": 1,
+    "affected_channels": 1,
+    "total_track_mm": 566.808,
+    "analytic_pass": false,
+    "kicad_pass": false,
+    "errors": 2,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 1,
+    "independent_match": true,
+    "points": [
+      [
+        32.175,
+        38.6
+      ]
+    ],
+    "collisions": [
+      {
+        "net": "SIG7",
+        "via": 48,
+        "x": 32.175,
+        "y": 38.6,
+        "gap": -0.47
+      }
+    ],
+    "drc": {
+      "errors": 2,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {
+        "shorting_items": 1,
+        "hole_clearance": 1
+      },
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_031/base.kicad_pcb"
+  },
+  {
+    "id": "wide_031",
+    "version": "tuned",
+    "commands": "CBBBDABBCDADDCCA",
+    "vias": 60,
+    "rear_pads": 127,
+    "via_hits": 0,
+    "blocked_fields": 0,
+    "affected_channels": 0,
+    "total_track_mm": 567.637,
+    "analytic_pass": true,
+    "kicad_pass": true,
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "shorts": 0,
+    "independent_match": true,
+    "points": [],
+    "collisions": [],
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "board": "results/boards/wide_031/tuned.kicad_pcb"
+  }
+]

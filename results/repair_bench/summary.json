@@ -1,0 +1,657 @@
+{
+  "by_kind": {
+    "clean": {
+      "n": 9,
+      "corrected": 0,
+      "clean": 9,
+      "manual": 0,
+      "one_pass": 0
+    },
+    "gap": {
+      "n": 12,
+      "corrected": 12,
+      "clean": 0,
+      "manual": 0,
+      "one_pass": 12
+    },
+    "width": {
+      "n": 12,
+      "corrected": 12,
+      "clean": 0,
+      "manual": 0,
+      "one_pass": 12
+    },
+    "drill": {
+      "n": 12,
+      "corrected": 8,
+      "clean": 0,
+      "manual": 4,
+      "one_pass": 8
+    },
+    "via": {
+      "n": 16,
+      "corrected": 16,
+      "clean": 0,
+      "manual": 0,
+      "one_pass": 16
+    }
+  },
+  "cases": 61,
+  "preserved": 61,
+  "raw_rank_legal": 42,
+  "rank_total": 42,
+  "distinct_rasters": 29,
+  "model_corrected": 24,
+  "records": [
+    {
+      "case": "ext01_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 17,
+      "result_warnings": null
+    },
+    {
+      "case": "ext01_gap1",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 19,
+      "result_warnings": 17
+    },
+    {
+      "case": "ext01_width1",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 17,
+      "result_warnings": 17
+    },
+    {
+      "case": "ext01_drill1",
+      "kind": "drill",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 19,
+      "result_warnings": 19
+    },
+    {
+      "case": "ext01_gap2",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 19,
+      "result_warnings": 17
+    },
+    {
+      "case": "ext01_width2",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 17,
+      "result_warnings": 17
+    },
+    {
+      "case": "ext01_drill2",
+      "kind": "drill",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 20,
+      "result_warnings": 20
+    },
+    {
+      "case": "ext02_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 15,
+      "result_warnings": null
+    },
+    {
+      "case": "ext02_gap1",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 17,
+      "result_warnings": 15
+    },
+    {
+      "case": "ext02_width1",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 15,
+      "result_warnings": 15
+    },
+    {
+      "case": "ext02_drill1",
+      "kind": "drill",
+      "before": 1,
+      "status": "manual",
+      "after": null,
+      "attempts": 1,
+      "warnings": 17,
+      "result_warnings": null
+    },
+    {
+      "case": "ext02_gap2",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 17,
+      "result_warnings": 15
+    },
+    {
+      "case": "ext02_width2",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 15,
+      "result_warnings": 15
+    },
+    {
+      "case": "ext02_drill2",
+      "kind": "drill",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 17,
+      "result_warnings": 17
+    },
+    {
+      "case": "ext03_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 160,
+      "result_warnings": null
+    },
+    {
+      "case": "ext03_gap1",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 162,
+      "result_warnings": 160
+    },
+    {
+      "case": "ext03_width1",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 160,
+      "result_warnings": 160
+    },
+    {
+      "case": "ext03_drill1",
+      "kind": "drill",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 163,
+      "result_warnings": 163
+    },
+    {
+      "case": "ext03_gap2",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 162,
+      "result_warnings": 160
+    },
+    {
+      "case": "ext03_width2",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 160,
+      "result_warnings": 160
+    },
+    {
+      "case": "ext03_drill2",
+      "kind": "drill",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 162,
+      "result_warnings": 162
+    },
+    {
+      "case": "ext04_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 63,
+      "result_warnings": null
+    },
+    {
+      "case": "ext04_gap1",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 65,
+      "result_warnings": 63
+    },
+    {
+      "case": "ext04_width1",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 63,
+      "result_warnings": 63
+    },
+    {
+      "case": "ext04_drill1",
+      "kind": "drill",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 65,
+      "result_warnings": 65
+    },
+    {
+      "case": "ext04_gap2",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 65,
+      "result_warnings": 63
+    },
+    {
+      "case": "ext04_width2",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 63,
+      "result_warnings": 63
+    },
+    {
+      "case": "ext04_drill2",
+      "kind": "drill",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 65,
+      "result_warnings": 65
+    },
+    {
+      "case": "ext05_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 25,
+      "result_warnings": null
+    },
+    {
+      "case": "ext05_gap1",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 27,
+      "result_warnings": 25
+    },
+    {
+      "case": "ext05_width1",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 25,
+      "result_warnings": 25
+    },
+    {
+      "case": "ext05_drill1",
+      "kind": "drill",
+      "before": 3,
+      "status": "manual",
+      "after": null,
+      "attempts": 2,
+      "warnings": 29,
+      "result_warnings": null
+    },
+    {
+      "case": "ext05_gap2",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 27,
+      "result_warnings": 25
+    },
+    {
+      "case": "ext05_width2",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 25,
+      "result_warnings": 25
+    },
+    {
+      "case": "ext05_drill2",
+      "kind": "drill",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 28,
+      "result_warnings": 28
+    },
+    {
+      "case": "ext06_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 94,
+      "result_warnings": null
+    },
+    {
+      "case": "ext06_gap1",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 96,
+      "result_warnings": 94
+    },
+    {
+      "case": "ext06_width1",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 94,
+      "result_warnings": 94
+    },
+    {
+      "case": "ext06_drill1",
+      "kind": "drill",
+      "before": 4,
+      "status": "manual",
+      "after": null,
+      "attempts": 0,
+      "warnings": 95,
+      "result_warnings": null
+    },
+    {
+      "case": "ext06_gap2",
+      "kind": "gap",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 96,
+      "result_warnings": 94
+    },
+    {
+      "case": "ext06_width2",
+      "kind": "width",
+      "before": 1,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 94,
+      "result_warnings": 94
+    },
+    {
+      "case": "ext06_drill2",
+      "kind": "drill",
+      "before": 6,
+      "status": "manual",
+      "after": null,
+      "attempts": 1,
+      "warnings": 95,
+      "result_warnings": null
+    },
+    {
+      "case": "own_test_000",
+      "kind": "via",
+      "before": 6,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_001",
+      "kind": "via",
+      "before": 8,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_002",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_003",
+      "kind": "via",
+      "before": 4,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_005",
+      "kind": "via",
+      "before": 6,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_006",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_007",
+      "kind": "via",
+      "before": 6,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_008",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_010",
+      "kind": "via",
+      "before": 4,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_011",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_013",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_014",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_015",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_017",
+      "kind": "via",
+      "before": 8,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_018",
+      "kind": "via",
+      "before": 4,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_019",
+      "kind": "via",
+      "before": 2,
+      "status": "corrected",
+      "after": 0,
+      "attempts": 1,
+      "warnings": 0,
+      "result_warnings": 0
+    },
+    {
+      "case": "own_test_000_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 0,
+      "result_warnings": null
+    },
+    {
+      "case": "own_test_001_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 0,
+      "result_warnings": null
+    },
+    {
+      "case": "own_test_002_clean",
+      "kind": "clean",
+      "before": 0,
+      "status": "clean",
+      "after": null,
+      "attempts": 0,
+      "warnings": 0,
+      "result_warnings": null
+    }
+  ]
+}

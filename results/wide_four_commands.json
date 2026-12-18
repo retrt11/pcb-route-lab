@@ -1,0 +1,162 @@
+[
+  {
+    "id": "wide_000",
+    "base": "CBBCBCCCACBBCBBC",
+    "tuned": "CABCBCCDACBDCBDD"
+  },
+  {
+    "id": "wide_001",
+    "base": "CDCBAACCCDCBBDCD",
+    "tuned": "CDCBAACCCDCABDCD"
+  },
+  {
+    "id": "wide_002",
+    "base": "CBABCBDBAACAACDD",
+    "tuned": "CCABCBDBAADAADDD"
+  },
+  {
+    "id": "wide_003",
+    "base": "BBCCBBBABDCBBDBB",
+    "tuned": "BBCDBBBABDCBBDAB"
+  },
+  {
+    "id": "wide_004",
+    "base": "CCCDBACCCBACBBCD",
+    "tuned": "AAADBACCABAABBDD"
+  },
+  {
+    "id": "wide_005",
+    "base": "ADADBBCBCCCCDCBD",
+    "tuned": "ADADDBDBCCACDCBD"
+  },
+  {
+    "id": "wide_006",
+    "base": "CCBBCDAADCBCABCB",
+    "tuned": "DAABCDAADCBCAACB"
+  },
+  {
+    "id": "wide_007",
+    "base": "BCBBBCBCDDBCABBC",
+    "tuned": "BADBDCBADDBCAABD"
+  },
+  {
+    "id": "wide_008",
+    "base": "ACDBBBDACBCACCCD",
+    "tuned": "ACDBBBDAABCACCCD"
+  },
+  {
+    "id": "wide_009",
+    "base": "DBAACDCDBCBCCCBC",
+    "tuned": "DBAACDCDBCADCCBA"
+  },
+  {
+    "id": "wide_010",
+    "base": "DCBCAADBBBBBBCCB",
+    "tuned": "DDBCAADBDBBBBCAB"
+  },
+  {
+    "id": "wide_011",
+    "base": "BBABABCBCCBBDCAC",
+    "tuned": "BBAAABCBACBBDCAC"
+  },
+  {
+    "id": "wide_012",
+    "base": "ACCCBDCCACBCBABC",
+    "tuned": "ACCCADACACACBABD"
+  },
+  {
+    "id": "wide_013",
+    "base": "BDCBCBABCCCBCBBB",
+    "tuned": "BDCACBAADCCBABBD"
+  },
+  {
+    "id": "wide_014",
+    "base": "DCDBCBCACBBCDCCC",
+    "tuned": "DCDACDAACBDCDCCC"
+  },
+  {
+    "id": "wide_015",
+    "base": "CABCDBCBCCACBBBB",
+    "tuned": "CADCDBABCAACBBBA"
+  },
+  {
+    "id": "wide_016",
+    "base": "CCBCCABCCBCBBDAC",
+    "tuned": "CCBCDABCBBCABDAD"
+  },
+  {
+    "id": "wide_017",
+    "base": "BADCBDBDBABBCABA",
+    "tuned": "BADCBDADDADACABA"
+  },
+  {
+    "id": "wide_018",
+    "base": "CDBDDBDDBABBCABB",
+    "tuned": "CDBDDADDBABBCABB"
+  },
+  {
+    "id": "wide_019",
+    "base": "CCBBBACCBACABCDD",
+    "tuned": "CCBBBADCAACABCDD"
+  },
+  {
+    "id": "wide_020",
+    "base": "CDCDCDBDCCDBBCBC",
+    "tuned": "ADCDCDDDCADBBDBC"
+  },
+  {
+    "id": "wide_021",
+    "base": "CBBCBBABCDCBCCDA",
+    "tuned": "CBDCDBADADCDADDA"
+  },
+  {
+    "id": "wide_022",
+    "base": "CCABBBCBAAACADCD",
+    "tuned": "CAAAABCBAAACDDCD"
+  },
+  {
+    "id": "wide_023",
+    "base": "BBCACCCDDACBACCA",
+    "tuned": "AACADACDDAADACCA"
+  },
+  {
+    "id": "wide_024",
+    "base": "ACCCBCCCDDBCBBCA",
+    "tuned": "ACCCDCDADDBCBBCA"
+  },
+  {
+    "id": "wide_025",
+    "base": "BCBADCCCBCCDDBBC",
+    "tuned": "BCBADCCCDACDDBBA"
+  },
+  {
+    "id": "wide_026",
+    "base": "DBBBBBDCBCBDDCDC",
+    "tuned": "DDBBBBDDACBDDCDC"
+  },
+  {
+    "id": "wide_027",
+    "base": "DBCBBBACBCBBCBBB",
+    "tuned": "DBCABAACABBDCBDB"
+  },
+  {
+    "id": "wide_028",
+    "base": "CDDCCDCACCDCBBBA",
+    "tuned": "ADDCCDDACADCBBBA"
+  },
+  {
+    "id": "wide_029",
+    "base": "ABBBBCBADBDCCBBB",
+    "tuned": "AABBBCBADBDDCBBD"
+  },
+  {
+    "id": "wide_030",
+    "base": "BDDCBBCCBAADABCC",
+    "tuned": "BDDCBDCCBAADAACC"
+  },
+  {
+    "id": "wide_031",
+    "base": "CBBBDABBCDADCCCA",
+    "tuned": "CBBBDABBCDADDCCA"
+  }
+]

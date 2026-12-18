@@ -1,0 +1,10 @@
+{
+  "name": "pcb-route-lab-weights-v1.0.0.zip",
+  "bytes": 46963308,
+  "sha256": "9c4bd56cf5a9ce81c74a32e54c189db5610a0e27f7690c1f7e033c4f30888ec4",
+  "files": {
+    "results/Qwen4-35B-A3B-PCB.safetensors": "a37db991a14add5a68d321dbac331ae85fe1564cb434cd67c944509b619e0f37",
+    "results/instructions/PCB-instruction.safetensors": "4682aac713d14afce5aadcb7975b9caef14dabb77ce4ea3f45e3922105f4cfc9",
+    "results/instructions/PCB-router.safetensors": "a0f69ae1690f51480be74b2e8df08d7792769ef622282cf0ab881e89b4e17099"
+  }
+}

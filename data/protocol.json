@@ -1,0 +1,36 @@
+{
+  "sha256": "a03224fe37f9488f5790560b8b0f822c67f0d6342bfff8ac8cdcb6fff89c2cda",
+  "seed": 351217,
+  "metrics": [
+    "gate hit-free fraction",
+    "fully clear two-window channels",
+    "all eight channels clear",
+    "KiCad DRC errors and unconnected items"
+  ],
+  "splits": [
+    [
+      "train",
+      384,
+      6
+    ],
+    [
+      "valid",
+      24,
+      6
+    ],
+    [
+      "test",
+      64,
+      6
+    ],
+    [
+      "wide",
+      32,
+      8
+    ]
+  ],
+  "selection": "Choose the valid checkpoint with lowest validation cross-entropy, never on test. Representative test example: earliest board with tuned DRC pass and base error count nearest to median across all test boards.",
+  "display_gate": "show only when in-distribution test >= 90% clean channels, >= 75% fully clean boards, at least 10 pp higher clean-board rate, and example KiCad DRC has no errors",
+  "protocol": "No retry, no routing repair. A/B/C/D give the four possible transverse coordinates, one inference per window. A via at the predicted row is a collision; upper and lower pad centers are 1 mm apart. All F.Cu signal traces are 0.24 mm. Same vertices generator for both models.",
+  "template": "PCB F.Cu routing. X = plated GND via (blocked), o = back pad (safe), . = empty. Route straight across this field without hitting a via. Output only the row letter.\nA: {A}\nB: {B}\nC: {C}\nD: {D}"
+}

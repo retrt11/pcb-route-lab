@@ -1,0 +1,23 @@
+{
+  "seed": 9620517,
+  "splits": {
+    "train": 3072,
+    "valid": 320,
+    "boards": 32,
+    "test": 1024,
+    "unknown": 64
+  },
+  "no_overlap": "No shared project, instruction template, or via field (even with horizontal/vertical mirrors) between held-out and training. Within each test channel only the request or retrieved note changes.",
+  "selection": "Train the same five-way Qwen suffix on 3072 prompts. Pick lowest validation NLL before testing. Report paired 32-board bootstrap, raw, exact and char 2/3-gram retrieval plus cross-checks. No test labels in inference.",
+  "intent": "A northmost, B southmost, C avoid rear pads, D shortest 45-degree path, E ask/stop. Explicit commands override memory. Unavailable required knowledge or incompatible requirements mean stop.",
+  "physical": "The instruction study fixes deterministic mask for through-vias for every variant. Choose a pair of coordinates per network constrained by predicted intent, break ties with the same tuned route head. Assess intent separately from layout. Do not silently screen out whole-board failures.",
+  "hash": {
+    "train.json": "3f7b6d88fff643d8411b0415ab6d1f5af2a18f461a9aff55992d048d6fa68bac",
+    "valid.json": "40e0def0ef18648f4d8fc1c572364a6edb32a9ae9f1be2fae2ac91f274974f30",
+    "geometry.json": "e74b4be263d3cb7bd758ec323e1cf9f5f45b91476f6dd8cdea2cd3b795117f77",
+    "requests.json": "b74a00a39645b857b30c8c542ba555a616cb0e190f4fd141a121a2b982527a30",
+    "revision.json": "1805a512621d0abff7e3a03d98f226d9adb8941da51635331e67a7bde32fb02e",
+    "unknown.json": "4afa28dbb4b449b88f42b8c3538b55c3c9de533488fe036ef4077a10d33dcc42"
+  },
+  "memory": "ea742d241f1044547e9a21ea2037585df08af28ddb220dacb82ad044dcb34138"
+}

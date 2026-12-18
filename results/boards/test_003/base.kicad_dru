@@ -1,0 +1,3 @@
+(version 1)
+(rule "Benchmark copper clearance" (constraint clearance (min 0.20mm)))
+(rule "Benchmark track width" (constraint track_width (min 0.20mm)))

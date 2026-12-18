@@ -1,0 +1,83 @@
+{
+  "base_hash": "8f2ee55fe78b42653909e2d21caa8a120e7e9cf055b4af30506b2beca1340be7",
+  "pack_hash": "3482a44ac6a4a7addf252d97009a7fd638e56dad20904b244bf4c2dfe30704ee",
+  "pack_file": "Qwen4-35B-A3B-PCB.strata",
+  "checkpoint": "Qwen4-35B-A3B-PCB.safetensors",
+  "checkpoint_sha256": "a37db991a14add5a68d321dbac331ae85fe1564cb434cd67c944509b619e0f37",
+  "tokens": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "sections": [
+    {
+      "section": 1,
+      "sha256": "9910d027f23b5c9ffbf5ecd79d1e3dbe3b4b0f89ed92873d9ffb39b57b0f2fa6",
+      "bytes": 2921283584
+    },
+    {
+      "section": 2,
+      "sha256": "7d6f2299b777bab628b62cb74745d4b6f33d151abab5ae1beb5548b8c5689a35",
+      "bytes": 169050112
+    },
+    {
+      "section": 4,
+      "sha256": "fb4409fef32f97d674986630b0a20abad88d67bf9883de30f14117ccdd54e1b6",
+      "bytes": 19545456640
+    },
+    {
+      "section": 3,
+      "sha256": "a2d6b1f9a4315e7256c05f1c58c2b37581a0f08169897cc4b437a2a50f8cde72",
+      "bytes": 327680
+    },
+    {
+      "section": 5,
+      "sha256": "1ee7c7f320be9da689ab6d57ff09b44542e02cabd944c5b4b240976f99407092",
+      "bytes": 49152
+    },
+    {
+      "section": 0,
+      "sha256": "7bd3afe15bb34dd6caf7a586d622920f65267885c683034e9ba27708e1a56df0",
+      "bytes": 16384
+    }
+  ],
+  "changed": [
+    {
+      "offset": 270080,
+      "nbytes": 2096,
+      "tensor": "lm_head.weight[32]"
+    },
+    {
+      "offset": 272176,
+      "nbytes": 2096,
+      "tensor": "lm_head.weight[33]"
+    },
+    {
+      "offset": 274272,
+      "nbytes": 2096,
+      "tensor": "lm_head.weight[34]"
+    },
+    {
+      "offset": 276368,
+      "nbytes": 2096,
+      "tensor": "lm_head.weight[35]"
+    },
+    {
+      "offset": 1041160448,
+      "nbytes": 32768,
+      "tensor": "model.language_model.hyper_connection_mixer.hc_norm.weight"
+    },
+    {
+      "offset": 1041193216,
+      "nbytes": 2146304,
+      "tensor": "model.language_model.hyper_connection_mixer.input_mix_weight_down.weight"
+    },
+    {
+      "offset": 1043339520,
+      "nbytes": 2146304,
+      "tensor": "model.language_model.hyper_connection_mixer.input_mix_weight_up.weight"
+    }
+  ],
+  "elapsed": 47.88614470002358
+}

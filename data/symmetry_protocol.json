@@ -1,0 +1,8 @@
+{
+  "registered_before_heldout_inference": true,
+  "rationale": "A board can be read from either end and from either transverse direction. A single fixed four-view policy can reduce orientation bias. No test label or rule check participates.",
+  "primary": "Retain the original one-pass evaluation without changes, including any errors.",
+  "fixed_four_view_policy": "Score the original field, reversed columns, reversed rows and a 180-degree rotation for every input. Invert row labels where needed then average raw logits with equal weights. Both the original and tuned model use the identical views. Argmax once. No filtering, no retries, no DRC feedback.",
+  "selection": "Compare one-pass and four-view policies on validation only after choosing the lowest validation cross-entropy checkpoint. Prefer four-view only for lower validation cross-entropy without a decrease in validation board pass rate. Freeze the policy, model and weights before measuring held-out performance. Always publish single-pass metrics.",
+  "quality": "Same minimum test requirements as in protocol.json apply to the policy chosen on validation. The remaining stress set is always disclosed separately."
+}

@@ -1,0 +1,28 @@
+{
+  "base": {
+    "boards": 64,
+    "pass_count": 6,
+    "errors": 286,
+    "warnings": 0,
+    "shorts": 143,
+    "unconnected": 0,
+    "median_errors": 4.0,
+    "median_hits": 2.0,
+    "matched": 64
+  },
+  "tuned": {
+    "boards": 64,
+    "pass_count": 64,
+    "errors": 0,
+    "warnings": 0,
+    "shorts": 0,
+    "unconnected": 0,
+    "median_errors": 0.0,
+    "median_hits": 0.0,
+    "matched": 64
+  },
+  "representative": "test_003",
+  "selection": "four",
+  "all_agree": true,
+  "quality_gate": true
+}

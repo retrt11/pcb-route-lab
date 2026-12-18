@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "instruction_000",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 567.223
+    },
+    "file": "results/instructions/boards/instruction_000/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_001",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_002",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_003",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_004",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_005",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 567.637
+    },
+    "file": "results/instructions/boards/instruction_005/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_006",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.808
+    },
+    "file": "results/instructions/boards/instruction_006/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_007",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_008",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_009",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_010",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_011",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.394
+    },
+    "file": "results/instructions/boards/instruction_011/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_012",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.98
+    },
+    "file": "results/instructions/boards/instruction_012/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_013",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_014",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_015",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_016",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_017",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_018",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_019",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_020",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.323
+    },
+    "file": "results/instructions/boards/instruction_020/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_021",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_022",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_023",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_024",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.808
+    },
+    "file": "results/instructions/boards/instruction_024/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_025",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_026",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.152
+    },
+    "file": "results/instructions/boards/instruction_026/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_027",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.98
+    },
+    "file": "results/instructions/boards/instruction_027/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_028",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.394
+    },
+    "file": "results/instructions/boards/instruction_028/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_029",
+    "group": "typed_default",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_030",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.808
+    },
+    "file": "results/instructions/boards/instruction_030/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_031",
+    "group": "typed_default",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.737
+    },
+    "file": "results/instructions/boards/instruction_031/typed_default.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_000",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.323
+    },
+    "file": "results/instructions/boards/instruction_000/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_001",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.323
+    },
+    "file": "results/instructions/boards/instruction_001/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_002",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.394
+    },
+    "file": "results/instructions/boards/instruction_002/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_003",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 563.495
+    },
+    "file": "results/instructions/boards/instruction_003/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_004",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_005",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_006",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.98
+    },
+    "file": "results/instructions/boards/instruction_006/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_007",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_008",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_009",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_010",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_011",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_012",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_013",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_014",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_015",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.808
+    },
+    "file": "results/instructions/boards/instruction_015/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_016",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.152
+    },
+    "file": "results/instructions/boards/instruction_016/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_017",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.323
+    },
+    "file": "results/instructions/boards/instruction_017/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_018",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.808
+    },
+    "file": "results/instructions/boards/instruction_018/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_019",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_020",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_021",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.737
+    },
+    "file": "results/instructions/boards/instruction_021/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_022",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_023",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_024",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_025",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_026",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 567.223
+    },
+    "file": "results/instructions/boards/instruction_026/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_027",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_028",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 567.223
+    },
+    "file": "results/instructions/boards/instruction_028/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_029",
+    "group": "typed_override",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_030",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 563.909
+    },
+    "file": "results/instructions/boards/instruction_030/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_031",
+    "group": "typed_override",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.394
+    },
+    "file": "results/instructions/boards/instruction_031/typed_override.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_000",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 563.495
+    },
+    "file": "results/instructions/boards/instruction_000/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_001",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.98
+    },
+    "file": "results/instructions/boards/instruction_001/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_002",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_003",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.152
+    },
+    "file": "results/instructions/boards/instruction_003/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_004",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 567.223
+    },
+    "file": "results/instructions/boards/instruction_004/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_005",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_006",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_007",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_008",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.566
+    },
+    "file": "results/instructions/boards/instruction_008/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_009",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_010",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.394
+    },
+    "file": "results/instructions/boards/instruction_010/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_011",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 567.223
+    },
+    "file": "results/instructions/boards/instruction_011/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_012",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.737
+    },
+    "file": "results/instructions/boards/instruction_012/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_013",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_014",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.152
+    },
+    "file": "results/instructions/boards/instruction_014/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_015",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_016",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_017",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.98
+    },
+    "file": "results/instructions/boards/instruction_017/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_018",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.152
+    },
+    "file": "results/instructions/boards/instruction_018/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_019",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.98
+    },
+    "file": "results/instructions/boards/instruction_019/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_020",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 563.495
+    },
+    "file": "results/instructions/boards/instruction_020/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_021",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.98
+    },
+    "file": "results/instructions/boards/instruction_021/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_022",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.737
+    },
+    "file": "results/instructions/boards/instruction_022/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_023",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_024",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.394
+    },
+    "file": "results/instructions/boards/instruction_024/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_025",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 566.808
+    },
+    "file": "results/instructions/boards/instruction_025/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_026",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 563.495
+    },
+    "file": "results/instructions/boards/instruction_026/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_027",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.323
+    },
+    "file": "results/instructions/boards/instruction_027/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_028",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.566
+    },
+    "file": "results/instructions/boards/instruction_028/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_029",
+    "group": "typed_alternate",
+    "submitted": false,
+    "width_and_route_compliant": false,
+    "intents_correct": false
+  },
+  {
+    "id": "instruction_030",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": true,
+    "intents_correct": true,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 564.323
+    },
+    "file": "results/instructions/boards/instruction_030/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  },
+  {
+    "id": "instruction_031",
+    "group": "typed_alternate",
+    "submitted": true,
+    "width_and_route_compliant": false,
+    "intents_correct": false,
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "unconnected": 0,
+      "error_types": {},
+      "warning_types": {},
+      "version": "10.0.9"
+    },
+    "analytic": {
+      "collisions": [],
+      "other": [],
+      "valid": true,
+      "touched_nets": [],
+      "length_mm": 565.152
+    },
+    "file": "results/instructions/boards/instruction_031/typed_alternate.kicad_pcb",
+    "saved_widths_ok": true
+  }
+]
