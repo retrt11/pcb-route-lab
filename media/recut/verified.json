@@ -1,0 +1,12 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 3203,
+  "video_seconds": 106.76666666666667,
+  "audio_seconds": 106.76666666666667,
+  "true_peak_dbtp": -1.355041346633595,
+  "integrated_lufs": -15.890734461560342,
+  "subtitle_count": 39,
+  "sha256": "84796cfcc6634c10198e80d7407443d34d18bba37a487e64c343c89310e71cc3"
+}
