@@ -1,0 +1,20 @@
+{
+  "queries_sha256": "53e00b44fd4c61f6f0ca77572bcec0b91b61a27e2e13d1054200510b90ead178",
+  "cases_sha256": "0dacf1a021fb933ea158c38970961963f9580fb7c23472427b557289e424950e",
+  "tokenizer_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+  "n": 3104,
+  "unique": 3046,
+  "tokens": 289258,
+  "max_len": 128,
+  "counts": {
+    "challenge_ngram": 144,
+    "challenge_raw": 144,
+    "geo_single": 1536,
+    "legacy_ngram": 512,
+    "legacy_raw": 512,
+    "flip_plain": 128,
+    "flip_swapped": 128
+  },
+  "method": "One unconstrained greedy output token per unique prompt. No retries on invalid outputs. Both checkpoints share Qwen3.8 tokenizer and native no-thinking suffix. Input order matched. Geometry is single-view.",
+  "order": "challenge lookup/raw, first 8 standard and 8 wide geometry boards, 512 legacy lookup, remaining geometry, 512 legacy raw, paired intervention."
+}

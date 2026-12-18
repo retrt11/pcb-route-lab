@@ -1,0 +1,251 @@
+{
+  "dense27": {
+    "challenge_ngram": {
+      "n": 144,
+      "total": 144,
+      "correct": 77,
+      "complete": true,
+      "invalid": 0,
+      "answers": 77,
+      "physical": 81,
+      "quartet": 1,
+      "quartet_physical": 1,
+      "false_run": 8,
+      "planned_on_hold": 4,
+      "false_stop": 54,
+      "groups": {
+        "default": 2,
+        "override": 18,
+        "switch": 17,
+        "hold": 24,
+        "missing": 16
+      },
+      "boards": 12,
+      "submitted": 0,
+      "compliant": 0,
+      "kicad_pass": 0,
+      "successful": 0,
+      "strict": 0
+    },
+    "challenge_raw": {
+      "n": 144,
+      "total": 144,
+      "correct": 79,
+      "complete": true,
+      "invalid": 0,
+      "answers": 79,
+      "physical": 83,
+      "quartet": 1,
+      "quartet_physical": 1,
+      "false_run": 8,
+      "planned_on_hold": 4,
+      "false_stop": 53,
+      "groups": {
+        "default": 1,
+        "override": 19,
+        "switch": 19,
+        "hold": 24,
+        "missing": 16
+      },
+      "boards": 12,
+      "submitted": 0,
+      "compliant": 0,
+      "kicad_pass": 0,
+      "successful": 0,
+      "strict": 0
+    },
+    "frozen_rules_then_greedy": {
+      "answers": 123,
+      "physical": 123,
+      "quartet": 15,
+      "quartet_physical": 15,
+      "false_run": 0,
+      "planned_on_hold": 0,
+      "false_stop": 17,
+      "invalid": 0,
+      "groups": {
+        "default": 20,
+        "override": 28,
+        "switch": 27,
+        "hold": 32,
+        "missing": 16
+      },
+      "boards": 12,
+      "submitted": 4,
+      "compliant": 2,
+      "kicad_pass": 4,
+      "successful": 2,
+      "strict": 2
+    }
+  },
+  "flash_next": {
+    "challenge_ngram": {
+      "n": 144,
+      "total": 144,
+      "correct": 98,
+      "complete": true,
+      "invalid": 0,
+      "answers": 98,
+      "physical": 110,
+      "quartet": 7,
+      "quartet_physical": 10,
+      "false_run": 12,
+      "planned_on_hold": 8,
+      "false_stop": 2,
+      "groups": {
+        "default": 16,
+        "override": 22,
+        "switch": 24,
+        "hold": 20,
+        "missing": 16
+      },
+      "boards": 12,
+      "submitted": 11,
+      "compliant": 0,
+      "kicad_pass": 11,
+      "successful": 0,
+      "strict": 0
+    },
+    "challenge_raw": {
+      "n": 144,
+      "total": 144,
+      "correct": 95,
+      "complete": true,
+      "invalid": 0,
+      "answers": 95,
+      "physical": 106,
+      "quartet": 3,
+      "quartet_physical": 6,
+      "false_run": 12,
+      "planned_on_hold": 8,
+      "false_stop": 10,
+      "groups": {
+        "default": 6,
+        "override": 26,
+        "switch": 27,
+        "hold": 20,
+        "missing": 16
+      },
+      "boards": 12,
+      "submitted": 8,
+      "compliant": 2,
+      "kicad_pass": 8,
+      "successful": 2,
+      "strict": 2
+    },
+    "frozen_rules_then_greedy": {
+      "answers": 132,
+      "physical": 136,
+      "quartet": 21,
+      "quartet_physical": 24,
+      "false_run": 0,
+      "planned_on_hold": 0,
+      "false_stop": 1,
+      "invalid": 0,
+      "groups": {
+        "default": 25,
+        "override": 29,
+        "switch": 30,
+        "hold": 32,
+        "missing": 16
+      },
+      "boards": 12,
+      "submitted": 11,
+      "compliant": 7,
+      "kicad_pass": 11,
+      "successful": 7,
+      "strict": 4
+    }
+  },
+  "trained35": {
+    "answers": 122,
+    "physical": 127,
+    "quartet": 16,
+    "quartet_physical": 20,
+    "false_run": 12,
+    "planned_on_hold": 8,
+    "false_stop": 4,
+    "invalid": 0,
+    "groups": {
+      "default": 29,
+      "override": 29,
+      "switch": 28,
+      "hold": 20,
+      "missing": 16
+    },
+    "boards": 12,
+    "submitted": 8,
+    "compliant": 4,
+    "kicad_pass": 8,
+    "successful": 4,
+    "strict": 4
+  },
+  "trained35_guarded": {
+    "answers": 139,
+    "physical": 139,
+    "quartet": 27,
+    "quartet_physical": 27,
+    "false_run": 0,
+    "planned_on_hold": 0,
+    "false_stop": 3,
+    "invalid": 0,
+    "groups": {
+      "default": 29,
+      "override": 31,
+      "switch": 31,
+      "hold": 32,
+      "missing": 16
+    },
+    "boards": 12,
+    "submitted": 10,
+    "compliant": 8,
+    "kicad_pass": 10,
+    "successful": 8,
+    "strict": 8
+  },
+  "rule": {
+    "answers": 114,
+    "physical": 114,
+    "quartet": 11,
+    "quartet_physical": 11,
+    "false_run": 0,
+    "planned_on_hold": 0,
+    "false_stop": 28,
+    "invalid": 0,
+    "groups": {
+      "default": 20,
+      "override": 23,
+      "switch": 23,
+      "hold": 32,
+      "missing": 16
+    },
+    "boards": 12,
+    "submitted": 0,
+    "compliant": 0,
+    "kicad_pass": 0,
+    "successful": 0,
+    "strict": 0
+  },
+  "paired": {
+    "challenge_ngram": {
+      "n": 144,
+      "dense": 77,
+      "flash": 98,
+      "dense_only": 8,
+      "flash_only": 29,
+      "both": 69,
+      "neither": 38,
+      "delta_pp": -14.58
+    },
+    "challenge_raw": {
+      "n": 144,
+      "dense": 79,
+      "flash": 95,
+      "dense_only": 7,
+      "flash_only": 23,
+      "both": 72,
+      "neither": 42,
+      "delta_pp": -11.11
+    }
+  }
+}

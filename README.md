@@ -15,6 +15,7 @@
 ```bash
 python -X utf8 src/benchmark.py
 python -X utf8 reference/ablation/replay.py
+python -X utf8 reference/qwen38/replay.py
 ```
 
 安装 [KiCad 10](https://www.kicad.org/download/)，让系统能找到 `kicad-cli`，或将环境变量 `KICAD_CLI` 设为可执行文件的绝对路径。随后可直接修复视频里的自建样板。
@@ -61,6 +62,8 @@ Windows 用户也可以运行 `python -X utf8 src/desktop.py`，点击“载入�
 512 条指令与早期开发组共享项目和部分表述，存在 64 条相同的模型输入。144 条挑战采用新卡片，仍来自脚本和少量底板。样本相关性使这些成绩不能推算到任意工程。冻结组合先处理明确要求，只对未识别项调用模型，逐项决策不变，冷缓存下去重提示从 136 个减到 31 个，输入从 15,869 减到 3,671 token。这里衡量的是调用需求，未测得等比例的运行时间改善。
 
 ![经验查表前后的实测结果](results/pcb_instruction.png)
+
+**同一批中文要求，换两款本地部署。** [Qwen3.8-Flash-Next 与 27B 的配对实测](reference/qwen38/)中，读取相同项目备注后，两款模型分别答对 98/144 和 77/144。加入同一套冻结规则后升至 132/144 和 123/144。若要求整板上八路动作、路径、线宽和 KiCad 检查全部正确，分别完成 4/12 与 2/12。两种量化与引擎不同，结果仅适用于本次部署。可查看[分组图](reference/qwen38/comparison.png)、[逐题 CSV](reference/qwen38/paired.csv) 与关闭查表的对照。
 
 **固定八通道布线。** 自建 504 块板，每板 16 个窗口，共 8,064 个不同窗口。端点固定，模型给每个窗口选 A–D 行，程序拼接 45° 折线。Qwen4‑35B‑A3B 主干冻结，只更新末端混合器、归一化和 4 个输出词表行，共 4,210,688 个参数。验证损失第 13 轮最低，第 25 轮早停。
 

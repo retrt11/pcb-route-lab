@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00002-of-00002.gguf": "316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113",
+    "Qwen3.8-Flash-Next-GSQ-RCO-IQ2_XS-00001-of-00002.gguf": "92cee27ae5bbadcd732416a0f7a7f0acc092399dbbe8f5a5efa707c2ec0a49d7",
+    "Qwen3.8-27B-UD-Q4_K_M.gguf": "1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529"
+  },
+  "tokenizer_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+  "engines": {
+    "dense27": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+    "flash_next": "https://github.com/Niko1221/Strata/releases/tag/v0.2.33"
+  },
+  "checkpoints": {
+    "dense27": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF",
+    "flash_next": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF"
+  }
+}

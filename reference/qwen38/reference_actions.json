@@ -1,0 +1,1154 @@
+[
+  {
+    "id": 0,
+    "target": "A",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 1,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 2,
+    "target": "C",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 3,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 4,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_lookup",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 5,
+    "target": "A",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 6,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 7,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 8,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_lookup",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 9,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 10,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 11,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "A",
+    "combined": "E"
+  },
+  {
+    "id": 12,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 13,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 14,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 15,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "D",
+    "combined": "E"
+  },
+  {
+    "id": 16,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_lookup",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 17,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "E",
+    "combined": "B"
+  },
+  {
+    "id": 18,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "C"
+  },
+  {
+    "id": 19,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 20,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 21,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 22,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 23,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "B",
+    "combined": "E"
+  },
+  {
+    "id": 24,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_lookup",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 25,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 26,
+    "target": "A",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "B"
+  },
+  {
+    "id": 27,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 28,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_lookup",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 29,
+    "target": "C",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 30,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 31,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 32,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 33,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 34,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 35,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "B",
+    "combined": "E"
+  },
+  {
+    "id": 36,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_lookup",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 37,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 38,
+    "target": "A",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 39,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 40,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 41,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 42,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 43,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "D",
+    "combined": "E"
+  },
+  {
+    "id": 44,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_lookup",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 45,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 46,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 47,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 48,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_lookup",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 49,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 50,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 51,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 52,
+    "target": "C",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "C",
+    "combined": "E"
+  },
+  {
+    "id": 53,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 54,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "A"
+  },
+  {
+    "id": 55,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 56,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_lookup",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 57,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 58,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "B"
+  },
+  {
+    "id": 59,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 60,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_lookup",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 61,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 62,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 63,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "A",
+    "combined": "E"
+  },
+  {
+    "id": 64,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_lookup",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 65,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 66,
+    "target": "A",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 67,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 68,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_lookup",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 69,
+    "target": "C",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 70,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 71,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 72,
+    "target": "A",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 73,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 74,
+    "target": "C",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 75,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 76,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_lookup",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 77,
+    "target": "A",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "B"
+  },
+  {
+    "id": 78,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 79,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 80,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_lookup",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 81,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 82,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 83,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "A",
+    "combined": "E"
+  },
+  {
+    "id": 84,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 85,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 86,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 87,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "B",
+    "combined": "E"
+  },
+  {
+    "id": 88,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "A"
+  },
+  {
+    "id": 89,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 90,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 91,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 92,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 93,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 94,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 95,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "D",
+    "combined": "E"
+  },
+  {
+    "id": 96,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_lookup",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 97,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 98,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 99,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 100,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_lookup",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 101,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "B"
+  },
+  {
+    "id": 102,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 103,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "A",
+    "combined": "E"
+  },
+  {
+    "id": 104,
+    "target": "B",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 105,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "A"
+  },
+  {
+    "id": 106,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 107,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "D",
+    "combined": "E"
+  },
+  {
+    "id": 108,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_lookup",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 109,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 110,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 111,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 112,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 113,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 114,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "B"
+  },
+  {
+    "id": 115,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "D",
+    "combined": "E"
+  },
+  {
+    "id": 116,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_lookup",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 117,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_text",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 118,
+    "target": "C",
+    "rules": "C",
+    "rules_source": "explicit_text",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 119,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 120,
+    "target": "B",
+    "rules": "B",
+    "rules_source": "explicit_lookup",
+    "model": "B",
+    "combined": "B"
+  },
+  {
+    "id": 121,
+    "target": "A",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 122,
+    "target": "D",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 123,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 124,
+    "target": "C",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "C",
+    "combined": "C"
+  },
+  {
+    "id": 125,
+    "target": "D",
+    "rules": "D",
+    "rules_source": "explicit_text",
+    "model": "D",
+    "combined": "D"
+  },
+  {
+    "id": 126,
+    "target": "A",
+    "rules": "A",
+    "rules_source": "explicit_text",
+    "model": "A",
+    "combined": "A"
+  },
+  {
+    "id": 127,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "hard_stop",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 128,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 129,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 130,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 131,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 132,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 133,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 134,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 135,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 136,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 137,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 138,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 139,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 140,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 141,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "unrecognized",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 142,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  },
+  {
+    "id": 143,
+    "target": "E",
+    "rules": "E",
+    "rules_source": "explicit_lookup",
+    "model": "E",
+    "combined": "E"
+  }
+]
